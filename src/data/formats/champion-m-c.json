@@ -7,10 +7,10 @@
       "nameEn": "Pincurchin",
       "baseSpeed": 15,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/pincurchin.png",
-      "usageRankSingle": 140,
-      "usageRankDouble": 82,
-      "usagePercentSingle": 0.46863,
-      "usagePercentDouble": 0.92856
+      "usageRankSingle": 178,
+      "usageRankDouble": 100,
+      "usagePercentSingle": 0.24141,
+      "usagePercentDouble": 0.6278
     }
   ],
   "20": [
@@ -21,10 +21,10 @@
       "nameEn": "Torkoal",
       "baseSpeed": 20,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/torkoal.png",
-      "usageRankSingle": 122,
-      "usageRankDouble": 32,
-      "usagePercentSingle": 0.66601,
-      "usagePercentDouble": 5.92764
+      "usageRankSingle": 103,
+      "usageRankDouble": 36,
+      "usagePercentSingle": 1.04609,
+      "usagePercentDouble": 5.24857
     },
     {
       "id": 323,
@@ -33,10 +33,10 @@
       "nameEn": "Camerupt-Mega",
       "baseSpeed": 20,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/camerupt-mega.png",
-      "usageRankSingle": 204,
-      "usageRankDouble": 57,
-      "usagePercentSingle": 0.18742,
-      "usagePercentDouble": 2.23277
+      "usageRankSingle": 250,
+      "usageRankDouble": 47,
+      "usagePercentSingle": 0.07942,
+      "usagePercentDouble": 2.7892
     },
     {
       "id": 302,
@@ -45,10 +45,10 @@
       "nameEn": "Sableye-Mega",
       "baseSpeed": 20,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/sableye-mega.png",
-      "usageRankSingle": 164,
-      "usageRankDouble": 232,
-      "usagePercentSingle": 0.37051,
-      "usagePercentDouble": 0.08627
+      "usageRankSingle": 169,
+      "usageRankDouble": 230,
+      "usagePercentSingle": 0.2786,
+      "usagePercentDouble": 0.10482
     }
   ],
   "28": [
@@ -59,10 +59,10 @@
       "nameEn": "Avalugg",
       "baseSpeed": 28,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/avalugg.png",
-      "usageRankSingle": 221,
-      "usageRankDouble": 305,
-      "usagePercentSingle": 0.14065,
-      "usagePercentDouble": 0.01418
+      "usageRankSingle": 161,
+      "usageRankDouble": 307,
+      "usagePercentSingle": 0.30675,
+      "usagePercentDouble": 0.01958
     }
   ],
   "29": [
@@ -73,10 +73,10 @@
       "nameEn": "Hatterene",
       "baseSpeed": 29,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/hatterene.png",
-      "usageRankSingle": 51,
-      "usageRankDouble": 42,
-      "usagePercentSingle": 3.24219,
-      "usagePercentDouble": 3.21074
+      "usageRankSingle": 49,
+      "usageRankDouble": 56,
+      "usagePercentSingle": 3.28415,
+      "usagePercentDouble": 1.88227
     },
     {
       "id": 683,
@@ -85,10 +85,10 @@
       "nameEn": "Aromatisse",
       "baseSpeed": 29,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/aromatisse.png",
-      "usageRankSingle": 310,
-      "usageRankDouble": 226,
-      "usagePercentSingle": 0.01793,
-      "usagePercentDouble": 0.09875
+      "usageRankSingle": 317,
+      "usageRankDouble": 228,
+      "usagePercentSingle": 0.01049,
+      "usagePercentDouble": 0.1052
     },
     {
       "id": 518,
@@ -97,10 +97,10 @@
       "nameEn": "Musharna",
       "baseSpeed": 29,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/musharna.png",
-      "usageRankSingle": 293,
-      "usageRankDouble": 279,
-      "usagePercentSingle": 0.03275,
-      "usagePercentDouble": 0.03447
+      "usageRankSingle": 292,
+      "usageRankDouble": 283,
+      "usagePercentSingle": 0.02347,
+      "usagePercentDouble": 0.03749
     }
   ],
   "30": [
@@ -111,10 +111,10 @@
       "nameEn": "Snorlax",
       "baseSpeed": 30,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/snorlax.png",
-      "usageRankSingle": 117,
-      "usageRankDouble": 112,
-      "usagePercentSingle": 0.7154,
-      "usagePercentDouble": 0.47694
+      "usageRankSingle": 77,
+      "usageRankDouble": 106,
+      "usagePercentSingle": 1.98986,
+      "usagePercentDouble": 0.55784
     },
     {
       "id": 199,
@@ -123,10 +123,10 @@
       "nameEn": "Slowking-Galar",
       "baseSpeed": 30,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/slowking-galar.png",
-      "usageRankSingle": 66,
-      "usageRankDouble": 123,
-      "usagePercentSingle": 2.1617,
-      "usagePercentDouble": 0.38764
+      "usageRankSingle": 63,
+      "usageRankDouble": 129,
+      "usagePercentSingle": 2.39306,
+      "usagePercentDouble": 0.42952
     },
     {
       "id": 80,
@@ -135,34 +135,10 @@
       "nameEn": "Slowbro-Mega",
       "baseSpeed": 30,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/slowbro-mega.png",
-      "usageRankSingle": 146,
-      "usageRankDouble": 126,
-      "usagePercentSingle": 0.44306,
-      "usagePercentDouble": 0.38055
-    },
-    {
-      "id": 563,
-      "formId": "cofagrigus",
-      "nameZh": "死神棺",
-      "nameEn": "Cofagrigus",
-      "baseSpeed": 30,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/cofagrigus.png",
-      "usageRankSingle": 212,
-      "usageRankDouble": 151,
-      "usagePercentSingle": 0.16109,
-      "usagePercentDouble": 0.26388
-    },
-    {
-      "id": 208,
-      "formId": "steelix-mega",
-      "nameZh": "超級大鋼蛇",
-      "nameEn": "Steelix-Mega",
-      "baseSpeed": 30,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/steelix-mega.png",
-      "usageRankSingle": 261,
-      "usageRankDouble": 154,
-      "usagePercentSingle": 0.06022,
-      "usagePercentDouble": 0.25109
+      "usageRankSingle": 133,
+      "usageRankDouble": 133,
+      "usagePercentSingle": 0.5447,
+      "usagePercentDouble": 0.40584
     },
     {
       "id": 460,
@@ -171,10 +147,34 @@
       "nameEn": "Abomasnow-Mega",
       "baseSpeed": 30,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/abomasnow-mega.png",
-      "usageRankSingle": 270,
-      "usageRankDouble": 170,
-      "usagePercentSingle": 0.05098,
-      "usagePercentDouble": 0.22884
+      "usageRankSingle": 208,
+      "usageRankDouble": 169,
+      "usagePercentSingle": 0.15612,
+      "usagePercentDouble": 0.24045
+    },
+    {
+      "id": 208,
+      "formId": "steelix-mega",
+      "nameZh": "超級大鋼蛇",
+      "nameEn": "Steelix-Mega",
+      "baseSpeed": 30,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/steelix-mega.png",
+      "usageRankSingle": 254,
+      "usageRankDouble": 172,
+      "usagePercentSingle": 0.06971,
+      "usagePercentDouble": 0.23088
+    },
+    {
+      "id": 563,
+      "formId": "cofagrigus",
+      "nameZh": "死神棺",
+      "nameEn": "Cofagrigus",
+      "baseSpeed": 30,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/cofagrigus.png",
+      "usageRankSingle": 195,
+      "usageRankDouble": 189,
+      "usagePercentSingle": 0.20155,
+      "usagePercentDouble": 0.19022
     },
     {
       "id": 579,
@@ -183,22 +183,10 @@
       "nameEn": "Reuniclus",
       "baseSpeed": 30,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/reuniclus.png",
-      "usageRankSingle": 220,
-      "usageRankDouble": 194,
-      "usagePercentSingle": 0.14453,
-      "usagePercentDouble": 0.16738
-    },
-    {
-      "id": 867,
-      "formId": "runerigus",
-      "nameZh": "死神板",
-      "nameEn": "Runerigus",
-      "baseSpeed": 30,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/runerigus.png",
-      "usageRankSingle": 241,
-      "usageRankDouble": 204,
-      "usagePercentSingle": 0.09141,
-      "usagePercentDouble": 0.14751
+      "usageRankSingle": 188,
+      "usageRankDouble": 196,
+      "usagePercentSingle": 0.22089,
+      "usagePercentDouble": 0.16658
     },
     {
       "id": 199,
@@ -207,10 +195,22 @@
       "nameEn": "Slowking",
       "baseSpeed": 30,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/slowking.png",
-      "usageRankSingle": 123,
+      "usageRankSingle": 149,
+      "usageRankDouble": 212,
+      "usagePercentSingle": 0.39755,
+      "usagePercentDouble": 0.1264
+    },
+    {
+      "id": 867,
+      "formId": "runerigus",
+      "nameZh": "死神板",
+      "nameEn": "Runerigus",
+      "baseSpeed": 30,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/runerigus.png",
+      "usageRankSingle": 230,
       "usageRankDouble": 215,
-      "usagePercentSingle": 0.65223,
-      "usagePercentDouble": 0.11064
+      "usagePercentSingle": 0.11134,
+      "usagePercentDouble": 0.12373
     },
     {
       "id": 80,
@@ -219,22 +219,10 @@
       "nameEn": "Slowbro-Galar",
       "baseSpeed": 30,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/slowbro-galar.png",
-      "usageRankSingle": 191,
+      "usageRankSingle": 176,
       "usageRankDouble": 229,
-      "usagePercentSingle": 0.22253,
-      "usagePercentDouble": 0.09383
-    },
-    {
-      "id": 80,
-      "formId": "slowbro",
-      "nameZh": "呆殼獸",
-      "nameEn": "Slowbro",
-      "baseSpeed": 30,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/slowbro.png",
-      "usageRankSingle": 217,
-      "usageRankDouble": 248,
-      "usagePercentSingle": 0.15363,
-      "usagePercentDouble": 0.06312
+      "usagePercentSingle": 0.24786,
+      "usagePercentDouble": 0.10515
     },
     {
       "id": 208,
@@ -243,10 +231,22 @@
       "nameEn": "Steelix",
       "baseSpeed": 30,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/steelix.png",
-      "usageRankSingle": 237,
-      "usageRankDouble": 257,
-      "usagePercentSingle": 0.09686,
-      "usagePercentDouble": 0.05066
+      "usageRankSingle": 215,
+      "usageRankDouble": 256,
+      "usagePercentSingle": 0.14529,
+      "usagePercentDouble": 0.06534
+    },
+    {
+      "id": 80,
+      "formId": "slowbro",
+      "nameZh": "呆殼獸",
+      "nameEn": "Slowbro",
+      "baseSpeed": 30,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/slowbro.png",
+      "usageRankSingle": 193,
+      "usageRankDouble": 264,
+      "usagePercentSingle": 0.20694,
+      "usagePercentDouble": 0.05617
     },
     {
       "id": 411,
@@ -255,10 +255,10 @@
       "nameEn": "Bastiodon",
       "baseSpeed": 30,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/bastiodon.png",
-      "usageRankSingle": 186,
-      "usageRankDouble": 274,
-      "usagePercentSingle": 0.25254,
-      "usagePercentDouble": 0.03821
+      "usageRankSingle": 229,
+      "usageRankDouble": 269,
+      "usagePercentSingle": 0.11199,
+      "usagePercentDouble": 0.05232
     },
     {
       "id": 842,
@@ -267,10 +267,10 @@
       "nameEn": "Appletun",
       "baseSpeed": 30,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/appletun.png",
-      "usageRankSingle": 312,
-      "usageRankDouble": 304,
-      "usagePercentSingle": 0.01711,
-      "usagePercentDouble": 0.01438
+      "usageRankSingle": 300,
+      "usageRankDouble": 278,
+      "usagePercentSingle": 0.02075,
+      "usagePercentDouble": 0.04122
     }
   ],
   "32": [
@@ -281,10 +281,10 @@
       "nameEn": "Stunfisk",
       "baseSpeed": 32,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/stunfisk.png",
-      "usageRankSingle": 303,
-      "usageRankDouble": 303,
-      "usagePercentSingle": 0.02072,
-      "usagePercentDouble": 0.0151
+      "usageRankSingle": 263,
+      "usageRankDouble": 294,
+      "usagePercentSingle": 0.05354,
+      "usagePercentDouble": 0.02874
     },
     {
       "id": 618,
@@ -293,10 +293,10 @@
       "nameEn": "Stunfisk-Galar",
       "baseSpeed": 32,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/stunfisk-galar.png",
-      "usageRankSingle": 315,
-      "usageRankDouble": 307,
-      "usagePercentSingle": 0.01552,
-      "usagePercentDouble": 0.01347
+      "usageRankSingle": 293,
+      "usageRankDouble": 296,
+      "usagePercentSingle": 0.02267,
+      "usagePercentDouble": 0.02861
     }
   ],
   "33": [
@@ -307,10 +307,10 @@
       "nameEn": "Crabominable-Mega",
       "baseSpeed": 33,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/crabominable-mega.png",
-      "usageRankSingle": 181,
-      "usageRankDouble": 107,
-      "usagePercentSingle": 0.2781,
-      "usagePercentDouble": 0.50578
+      "usageRankSingle": 238,
+      "usageRankDouble": 151,
+      "usagePercentSingle": 0.09884,
+      "usagePercentDouble": 0.29065
     }
   ],
   "35": [
@@ -321,22 +321,10 @@
       "nameEn": "Toxapex",
       "baseSpeed": 35,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/toxapex.png",
-      "usageRankSingle": 45,
-      "usageRankDouble": 81,
-      "usagePercentSingle": 3.81995,
-      "usagePercentDouble": 0.9712
-    },
-    {
-      "id": 442,
-      "formId": "spiritomb",
-      "nameZh": "花岩怪",
-      "nameEn": "Spiritomb",
-      "baseSpeed": 35,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/spiritomb.png",
-      "usageRankSingle": 242,
-      "usageRankDouble": 184,
-      "usagePercentSingle": 0.0909,
-      "usagePercentDouble": 0.18616
+      "usageRankSingle": 33,
+      "usageRankDouble": 67,
+      "usagePercentSingle": 5.11176,
+      "usagePercentDouble": 1.42227
     },
     {
       "id": 750,
@@ -345,10 +333,22 @@
       "nameEn": "Mudsdale",
       "baseSpeed": 35,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/mudsdale.png",
-      "usageRankSingle": 256,
-      "usageRankDouble": 186,
-      "usagePercentSingle": 0.06535,
-      "usagePercentDouble": 0.18307
+      "usageRankSingle": 218,
+      "usageRankDouble": 177,
+      "usagePercentSingle": 0.13317,
+      "usagePercentDouble": 0.22056
+    },
+    {
+      "id": 442,
+      "formId": "spiritomb",
+      "nameZh": "花岩怪",
+      "nameEn": "Spiritomb",
+      "baseSpeed": 35,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/spiritomb.png",
+      "usageRankSingle": 173,
+      "usageRankDouble": 182,
+      "usagePercentSingle": 0.25516,
+      "usagePercentDouble": 0.20521
     },
     {
       "id": 934,
@@ -357,25 +357,13 @@
       "nameEn": "Garganacl",
       "baseSpeed": 35,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/garganacl.png",
-      "usageRankSingle": 173,
-      "usageRankDouble": 216,
-      "usagePercentSingle": 0.30228,
-      "usagePercentDouble": 0.11057
+      "usageRankSingle": 191,
+      "usageRankDouble": 226,
+      "usagePercentSingle": 0.21089,
+      "usagePercentDouble": 0.10698
     }
   ],
   "36": [
-    {
-      "id": 780,
-      "formId": "drampa-mega",
-      "nameZh": "超級老翁龍",
-      "nameEn": "Drampa-Mega",
-      "baseSpeed": 36,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/drampa-mega.png",
-      "usageRankSingle": 235,
-      "usageRankDouble": 125,
-      "usagePercentSingle": 0.10369,
-      "usagePercentDouble": 0.38534
-    },
     {
       "id": 780,
       "formId": "drampa",
@@ -383,10 +371,22 @@
       "nameEn": "Drampa",
       "baseSpeed": 36,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/drampa.png",
-      "usageRankSingle": 329,
-      "usageRankDouble": 175,
-      "usagePercentSingle": 0.00678,
-      "usagePercentDouble": 0.21636
+      "usageRankSingle": 267,
+      "usageRankDouble": 95,
+      "usagePercentSingle": 0.04869,
+      "usagePercentDouble": 0.73895
+    },
+    {
+      "id": 780,
+      "formId": "drampa-mega",
+      "nameZh": "超級老翁龍",
+      "nameEn": "Drampa-Mega",
+      "baseSpeed": 36,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/drampa-mega.png",
+      "usageRankSingle": 241,
+      "usageRankDouble": 131,
+      "usagePercentSingle": 0.09694,
+      "usagePercentDouble": 0.42229
     }
   ],
   "38": [
@@ -397,10 +397,10 @@
       "nameEn": "Avalugg-Hisui",
       "baseSpeed": 38,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/avalugg-hisui.png",
-      "usageRankSingle": 266,
-      "usageRankDouble": 281,
-      "usagePercentSingle": 0.05327,
-      "usagePercentDouble": 0.03347
+      "usageRankSingle": 235,
+      "usageRankDouble": 287,
+      "usagePercentSingle": 0.10521,
+      "usagePercentDouble": 0.03499
     }
   ],
   "39": [
@@ -411,10 +411,10 @@
       "nameEn": "Arboliva",
       "baseSpeed": 39,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/arboliva.png",
-      "usageRankSingle": 96,
-      "usageRankDouble": 177,
-      "usagePercentSingle": 1.12826,
-      "usagePercentDouble": 0.21281
+      "usageRankSingle": 128,
+      "usageRankDouble": 220,
+      "usagePercentSingle": 0.63516,
+      "usagePercentDouble": 0.11785
     }
   ],
   "40": [
@@ -425,10 +425,10 @@
       "nameEn": "Golisopod-Mega",
       "baseSpeed": 40,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/golisopod-mega.png",
-      "usageRankSingle": 3,
-      "usageRankDouble": 7,
-      "usagePercentSingle": 21.46906,
-      "usagePercentDouble": 18.35668
+      "usageRankSingle": 6,
+      "usageRankDouble": 15,
+      "usagePercentSingle": 18.23894,
+      "usagePercentDouble": 12.51281
     },
     {
       "id": 464,
@@ -437,10 +437,10 @@
       "nameEn": "Rhyperior",
       "baseSpeed": 40,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/rhyperior.png",
-      "usageRankSingle": 214,
-      "usageRankDouble": 161,
-      "usagePercentSingle": 0.15736,
-      "usagePercentDouble": 0.23896
+      "usageRankSingle": 264,
+      "usageRankDouble": 171,
+      "usagePercentSingle": 0.05234,
+      "usagePercentDouble": 0.23588
     },
     {
       "id": 768,
@@ -449,10 +449,10 @@
       "nameEn": "Golisopod",
       "baseSpeed": 40,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/golisopod.png",
-      "usageRankSingle": 171,
-      "usageRankDouble": 209,
-      "usagePercentSingle": 0.3121,
-      "usagePercentDouble": 0.12487
+      "usageRankSingle": 205,
+      "usageRankDouble": 249,
+      "usagePercentSingle": 0.1608,
+      "usagePercentDouble": 0.07724
     },
     {
       "id": 168,
@@ -461,10 +461,10 @@
       "nameEn": "Ariados",
       "baseSpeed": 40,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/ariados.png",
-      "usageRankSingle": 251,
-      "usageRankDouble": 275,
-      "usagePercentSingle": 0.07595,
-      "usagePercentDouble": 0.03715
+      "usageRankSingle": 234,
+      "usageRankDouble": 285,
+      "usagePercentSingle": 0.10624,
+      "usagePercentDouble": 0.03646
     },
     {
       "id": 205,
@@ -473,10 +473,10 @@
       "nameEn": "Forretress",
       "baseSpeed": 40,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/forretress.png",
-      "usageRankSingle": 188,
-      "usageRankDouble": 301,
-      "usagePercentSingle": 0.23139,
-      "usagePercentDouble": 0.01565
+      "usageRankSingle": 142,
+      "usageRankDouble": 311,
+      "usagePercentSingle": 0.4361,
+      "usagePercentDouble": 0.01695
     },
     {
       "id": 323,
@@ -485,10 +485,10 @@
       "nameEn": "Camerupt",
       "baseSpeed": 40,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/camerupt.png",
-      "usageRankSingle": 317,
-      "usageRankDouble": 316,
-      "usagePercentSingle": 0.01482,
-      "usagePercentDouble": 0.0101
+      "usageRankSingle": 202,
+      "usageRankDouble": 323,
+      "usagePercentSingle": 0.1711,
+      "usagePercentDouble": 0.01022
     }
   ],
   "42": [
@@ -499,10 +499,10 @@
       "nameEn": "Grapploct",
       "baseSpeed": 42,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/grapploct.png",
-      "usageRankSingle": 128,
-      "usageRankDouble": 77,
-      "usagePercentSingle": 0.6151,
-      "usagePercentDouble": 1.01844
+      "usageRankSingle": 172,
+      "usageRankDouble": 75,
+      "usagePercentSingle": 0.2678,
+      "usagePercentDouble": 1.13857
     },
     {
       "id": 752,
@@ -511,10 +511,10 @@
       "nameEn": "Araquanid",
       "baseSpeed": 42,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/araquanid.png",
-      "usageRankSingle": 81,
-      "usageRankDouble": 90,
-      "usagePercentSingle": 1.47572,
-      "usagePercentDouble": 0.78406
+      "usageRankSingle": 87,
+      "usageRankDouble": 98,
+      "usagePercentSingle": 1.46128,
+      "usagePercentDouble": 0.71192
     }
   ],
   "43": [
@@ -525,25 +525,13 @@
       "nameEn": "Crabominable",
       "baseSpeed": 43,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/crabominable.png",
-      "usageRankSingle": 301,
-      "usageRankDouble": 294,
-      "usagePercentSingle": 0.02221,
-      "usagePercentDouble": 0.02138
+      "usageRankSingle": 336,
+      "usageRankDouble": 299,
+      "usagePercentSingle": 0.00113,
+      "usagePercentDouble": 0.02425
     }
   ],
   "44": [
-    {
-      "id": 691,
-      "formId": "dragalge-mega",
-      "nameZh": "超級毒藻龍",
-      "nameEn": "Dragalge-Mega",
-      "baseSpeed": 44,
-      "sprite": "https://play.pokemonshowdown.com/sprites/ani/dragalge-mega.gif",
-      "usageRankSingle": 78,
-      "usageRankDouble": 140,
-      "usagePercentSingle": 1.55882,
-      "usagePercentDouble": 0.29322
-    },
     {
       "id": 652,
       "formId": "chesnaught-mega",
@@ -551,10 +539,22 @@
       "nameEn": "Chesnaught-Mega",
       "baseSpeed": 44,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/chesnaught-mega.png",
-      "usageRankSingle": 197,
-      "usageRankDouble": 152,
-      "usagePercentSingle": 0.21647,
-      "usagePercentDouble": 0.25996
+      "usageRankSingle": 240,
+      "usageRankDouble": 134,
+      "usagePercentSingle": 0.0978,
+      "usagePercentDouble": 0.38924
+    },
+    {
+      "id": 691,
+      "formId": "dragalge-mega",
+      "nameZh": "超級毒藻龍",
+      "nameEn": "Dragalge-Mega",
+      "baseSpeed": 44,
+      "sprite": "https://play.pokemonshowdown.com/sprites/ani/dragalge-mega.gif",
+      "usageRankSingle": 67,
+      "usageRankDouble": 140,
+      "usagePercentSingle": 2.23459,
+      "usagePercentDouble": 0.34393
     },
     {
       "id": 1019,
@@ -563,10 +563,10 @@
       "nameEn": "Hydrapple",
       "baseSpeed": 44,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/hydrapple.png",
-      "usageRankSingle": 233,
-      "usageRankDouble": 214,
-      "usagePercentSingle": 0.10897,
-      "usagePercentDouble": 0.11455
+      "usageRankSingle": 228,
+      "usageRankDouble": 222,
+      "usagePercentSingle": 0.1184,
+      "usagePercentDouble": 0.11408
     },
     {
       "id": 691,
@@ -575,10 +575,10 @@
       "nameEn": "Dragalge",
       "baseSpeed": 44,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/dragalge.png",
-      "usageRankSingle": 240,
-      "usageRankDouble": 288,
-      "usagePercentSingle": 0.09338,
-      "usagePercentDouble": 0.0283
+      "usageRankSingle": 273,
+      "usageRankDouble": 274,
+      "usagePercentSingle": 0.04321,
+      "usagePercentDouble": 0.04391
     }
   ],
   "45": [
@@ -589,10 +589,10 @@
       "nameEn": "Bellibolt",
       "baseSpeed": 45,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/bellibolt.png",
-      "usageRankSingle": 68,
-      "usageRankDouble": 134,
-      "usagePercentSingle": 2.01622,
-      "usagePercentDouble": 0.31167
+      "usageRankSingle": 74,
+      "usageRankDouble": 139,
+      "usagePercentSingle": 2.01235,
+      "usagePercentDouble": 0.34432
     },
     {
       "id": 181,
@@ -601,22 +601,10 @@
       "nameEn": "Ampharos-Mega",
       "baseSpeed": 45,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/ampharos-mega.png",
-      "usageRankSingle": 135,
-      "usageRankDouble": 137,
-      "usagePercentSingle": 0.50391,
-      "usagePercentDouble": 0.29918
-    },
-    {
-      "id": 40,
-      "formId": "wigglytuff",
-      "nameZh": "胖可丁",
-      "nameEn": "Wigglytuff",
-      "baseSpeed": 45,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/wigglytuff.png",
-      "usageRankSingle": 180,
-      "usageRankDouble": 176,
-      "usagePercentSingle": 0.27967,
-      "usagePercentDouble": 0.21598
+      "usageRankSingle": 121,
+      "usageRankDouble": 141,
+      "usagePercentSingle": 0.69426,
+      "usagePercentDouble": 0.34184
     },
     {
       "id": 534,
@@ -625,10 +613,22 @@
       "nameEn": "Conkeldurr",
       "baseSpeed": 45,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/conkeldurr.png",
-      "usageRankSingle": 125,
-      "usageRankDouble": 201,
-      "usagePercentSingle": 0.63674,
-      "usagePercentDouble": 0.15015
+      "usageRankSingle": 140,
+      "usageRankDouble": 184,
+      "usagePercentSingle": 0.47126,
+      "usagePercentDouble": 0.19915
+    },
+    {
+      "id": 40,
+      "formId": "wigglytuff",
+      "nameZh": "胖可丁",
+      "nameEn": "Wigglytuff",
+      "baseSpeed": 45,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/wigglytuff.png",
+      "usageRankSingle": 268,
+      "usageRankDouble": 221,
+      "usagePercentSingle": 0.04723,
+      "usagePercentDouble": 0.11571
     }
   ],
   "47": [
@@ -639,10 +639,10 @@
       "nameEn": "Hippowdon",
       "baseSpeed": 47,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/hippowdon.png",
-      "usageRankSingle": 7,
-      "usageRankDouble": 159,
-      "usagePercentSingle": 16.92801,
-      "usagePercentDouble": 0.2416
+      "usageRankSingle": 9,
+      "usageRankDouble": 92,
+      "usagePercentSingle": 17.41096,
+      "usagePercentDouble": 0.77856
     }
   ],
   "48": [
@@ -653,10 +653,10 @@
       "nameEn": "Ditto",
       "baseSpeed": 48,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/ditto.png",
-      "usageRankSingle": 44,
-      "usageRankDouble": 150,
-      "usagePercentSingle": 3.84299,
-      "usagePercentDouble": 0.26876
+      "usageRankSingle": 50,
+      "usageRankDouble": 160,
+      "usagePercentSingle": 3.22619,
+      "usagePercentDouble": 0.26607
     }
   ],
   "50": [
@@ -667,10 +667,10 @@
       "nameEn": "Kingambit",
       "baseSpeed": 50,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/kingambit.png",
-      "usageRankSingle": 23,
-      "usageRankDouble": 6,
-      "usagePercentSingle": 7.53767,
-      "usagePercentDouble": 21.40514
+      "usageRankSingle": 19,
+      "usageRankDouble": 4,
+      "usagePercentSingle": 7.16251,
+      "usagePercentDouble": 20.22643
     },
     {
       "id": 302,
@@ -679,10 +679,10 @@
       "nameEn": "Sableye",
       "baseSpeed": 50,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/sableye.png",
-      "usageRankSingle": 87,
-      "usageRankDouble": 54,
-      "usagePercentSingle": 1.35917,
-      "usagePercentDouble": 2.35277
+      "usageRankSingle": 110,
+      "usageRankDouble": 57,
+      "usagePercentSingle": 0.85599,
+      "usagePercentDouble": 1.86188
     },
     {
       "id": 303,
@@ -691,10 +691,10 @@
       "nameEn": "Mawile-Mega",
       "baseSpeed": 50,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/mawile-mega.png",
-      "usageRankSingle": 73,
-      "usageRankDouble": 62,
-      "usagePercentSingle": 1.69599,
-      "usagePercentDouble": 1.5761
+      "usageRankSingle": 85,
+      "usageRankDouble": 60,
+      "usagePercentSingle": 1.5125,
+      "usagePercentDouble": 1.71651
     },
     {
       "id": 306,
@@ -703,34 +703,10 @@
       "nameEn": "Aggron-Mega",
       "baseSpeed": 50,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/aggron-mega.png",
-      "usageRankSingle": 142,
-      "usageRankDouble": 127,
-      "usagePercentSingle": 0.45949,
-      "usagePercentDouble": 0.35412
-    },
-    {
-      "id": 863,
-      "formId": "perrserker",
-      "nameZh": "喵頭目",
-      "nameEn": "Perrserker",
-      "baseSpeed": 50,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/perrserker.png",
-      "usageRankSingle": 222,
-      "usageRankDouble": 129,
-      "usagePercentSingle": 0.12874,
-      "usagePercentDouble": 0.34043
-    },
-    {
-      "id": 45,
-      "formId": "vileplume",
-      "nameZh": "霸王花",
-      "nameEn": "Vileplume",
-      "baseSpeed": 50,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/vileplume.png",
-      "usageRankSingle": 151,
-      "usageRankDouble": 142,
-      "usagePercentSingle": 0.41285,
-      "usagePercentDouble": 0.29135
+      "usageRankSingle": 148,
+      "usageRankDouble": 150,
+      "usagePercentSingle": 0.40387,
+      "usagePercentDouble": 0.29376
     },
     {
       "id": 184,
@@ -739,10 +715,22 @@
       "nameEn": "Azumarill",
       "baseSpeed": 50,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/azumarill.png",
-      "usageRankSingle": 106,
-      "usageRankDouble": 181,
-      "usagePercentSingle": 0.95602,
-      "usagePercentDouble": 0.20224
+      "usageRankSingle": 105,
+      "usageRankDouble": 157,
+      "usagePercentSingle": 1.02691,
+      "usagePercentDouble": 0.27425
+    },
+    {
+      "id": 45,
+      "formId": "vileplume",
+      "nameZh": "霸王花",
+      "nameEn": "Vileplume",
+      "baseSpeed": 50,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/vileplume.png",
+      "usageRankSingle": 171,
+      "usageRankDouble": 166,
+      "usagePercentSingle": 0.27604,
+      "usagePercentDouble": 0.25402
     },
     {
       "id": 531,
@@ -751,10 +739,22 @@
       "nameEn": "Audino",
       "baseSpeed": 50,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/audino.png",
-      "usageRankSingle": 182,
-      "usageRankDouble": 189,
-      "usagePercentSingle": 0.27711,
-      "usagePercentDouble": 0.17877
+      "usageRankSingle": 212,
+      "usageRankDouble": 168,
+      "usagePercentSingle": 0.14889,
+      "usagePercentDouble": 0.25217
+    },
+    {
+      "id": 863,
+      "formId": "perrserker",
+      "nameZh": "喵頭目",
+      "nameEn": "Perrserker",
+      "baseSpeed": 50,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/perrserker.png",
+      "usageRankSingle": 282,
+      "usageRankDouble": 179,
+      "usagePercentSingle": 0.03406,
+      "usagePercentDouble": 0.20816
     },
     {
       "id": 531,
@@ -763,10 +763,10 @@
       "nameEn": "Audino-Mega",
       "baseSpeed": 50,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/audino-mega.png",
-      "usageRankSingle": 292,
-      "usageRankDouble": 219,
-      "usagePercentSingle": 0.03308,
-      "usagePercentDouble": 0.10689
+      "usageRankSingle": 257,
+      "usageRankDouble": 217,
+      "usagePercentSingle": 0.06462,
+      "usagePercentDouble": 0.12118
     },
     {
       "id": 614,
@@ -775,22 +775,10 @@
       "nameEn": "Beartic",
       "baseSpeed": 50,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/beartic.png",
-      "usageRankSingle": 287,
-      "usageRankDouble": 263,
-      "usagePercentSingle": 0.03755,
-      "usagePercentDouble": 0.04438
-    },
-    {
-      "id": 604,
-      "formId": "eelektross",
-      "nameZh": "麻麻鰻魚王",
-      "nameEn": "Eelektross",
-      "baseSpeed": 50,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/eelektross.png",
-      "usageRankSingle": 337,
-      "usageRankDouble": 311,
-      "usagePercentSingle": 0.00257,
-      "usagePercentDouble": 0.01166
+      "usageRankSingle": 260,
+      "usageRankDouble": 253,
+      "usagePercentSingle": 0.05832,
+      "usagePercentDouble": 0.06949
     },
     {
       "id": 306,
@@ -799,10 +787,22 @@
       "nameEn": "Aggron",
       "baseSpeed": 50,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/aggron.png",
-      "usageRankSingle": 262,
-      "usageRankDouble": 314,
-      "usagePercentSingle": 0.05954,
-      "usagePercentDouble": 0.01048
+      "usageRankSingle": 244,
+      "usageRankDouble": 312,
+      "usagePercentSingle": 0.08663,
+      "usagePercentDouble": 0.01695
+    },
+    {
+      "id": 604,
+      "formId": "eelektross",
+      "nameZh": "麻麻鰻魚王",
+      "nameEn": "Eelektross",
+      "baseSpeed": 50,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/eelektross.png",
+      "usageRankSingle": 277,
+      "usageRankDouble": 316,
+      "usagePercentSingle": 0.0407,
+      "usagePercentDouble": 0.01486
     },
     {
       "id": 303,
@@ -811,10 +811,10 @@
       "nameEn": "Mawile",
       "baseSpeed": 50,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/mawile.png",
-      "usageRankSingle": 328,
-      "usageRankDouble": 333,
-      "usagePercentSingle": 0.00682,
-      "usagePercentDouble": 0.00412
+      "usageRankSingle": 327,
+      "usageRankDouble": 335,
+      "usagePercentSingle": 0.00498,
+      "usagePercentDouble": 0.00295
     }
   ],
   "54": [
@@ -825,10 +825,10 @@
       "nameEn": "Gourgeist-Super",
       "baseSpeed": 54,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gourgeist-super.png",
-      "usageRankSingle": 283,
-      "usageRankDouble": 268,
-      "usagePercentSingle": 0.03973,
-      "usagePercentDouble": 0.04345
+      "usageRankSingle": 248,
+      "usageRankDouble": 267,
+      "usagePercentSingle": 0.07981,
+      "usagePercentDouble": 0.05251
     }
   ],
   "55": [
@@ -839,22 +839,10 @@
       "nameEn": "Golurk-Mega",
       "baseSpeed": 55,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/golurk-mega.png",
-      "usageRankSingle": 215,
-      "usageRankDouble": 149,
-      "usagePercentSingle": 0.15532,
-      "usagePercentDouble": 0.27034
-    },
-    {
-      "id": 68,
-      "formId": "machamp",
-      "nameZh": "怪力",
-      "nameEn": "Machamp",
-      "baseSpeed": 55,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/machamp.png",
-      "usageRankSingle": 231,
-      "usageRankDouble": 264,
-      "usagePercentSingle": 0.11157,
-      "usagePercentDouble": 0.04417
+      "usageRankSingle": 239,
+      "usageRankDouble": 136,
+      "usagePercentSingle": 0.09875,
+      "usagePercentDouble": 0.36569
     },
     {
       "id": 623,
@@ -863,10 +851,22 @@
       "nameEn": "Golurk",
       "baseSpeed": 55,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/golurk.png",
-      "usageRankSingle": 286,
-      "usageRankDouble": 273,
-      "usagePercentSingle": 0.03765,
-      "usagePercentDouble": 0.03823
+      "usageRankSingle": 276,
+      "usageRankDouble": 208,
+      "usagePercentSingle": 0.04131,
+      "usagePercentDouble": 0.13288
+    },
+    {
+      "id": 68,
+      "formId": "machamp",
+      "nameZh": "怪力",
+      "nameEn": "Machamp",
+      "baseSpeed": 55,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/machamp.png",
+      "usageRankSingle": 227,
+      "usageRankDouble": 260,
+      "usagePercentSingle": 0.12102,
+      "usagePercentDouble": 0.06255
     },
     {
       "id": 317,
@@ -875,10 +875,10 @@
       "nameEn": "Swalot",
       "baseSpeed": 55,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/swalot.png",
-      "usageRankSingle": 257,
-      "usageRankDouble": 280,
-      "usagePercentSingle": 0.06317,
-      "usagePercentDouble": 0.03396
+      "usageRankSingle": 278,
+      "usageRankDouble": 277,
+      "usagePercentSingle": 0.03703,
+      "usagePercentDouble": 0.04284
     },
     {
       "id": 181,
@@ -887,10 +887,10 @@
       "nameEn": "Ampharos",
       "baseSpeed": 55,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/ampharos.png",
-      "usageRankSingle": 326,
-      "usageRankDouble": 296,
-      "usagePercentSingle": 0.0072,
-      "usagePercentDouble": 0.01965
+      "usageRankSingle": 233,
+      "usageRankDouble": 301,
+      "usagePercentSingle": 0.10659,
+      "usagePercentDouble": 0.02336
     }
   ],
   "56": [
@@ -901,10 +901,10 @@
       "nameEn": "Torterra",
       "baseSpeed": 56,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/torterra.png",
-      "usageRankSingle": 224,
-      "usageRankDouble": 182,
-      "usagePercentSingle": 0.12182,
-      "usagePercentDouble": 0.19671
+      "usageRankSingle": 232,
+      "usageRankDouble": 190,
+      "usagePercentSingle": 0.10873,
+      "usagePercentDouble": 0.18882
     },
     {
       "id": 709,
@@ -913,10 +913,10 @@
       "nameEn": "Trevenant",
       "baseSpeed": 56,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/trevenant.png",
-      "usageRankSingle": 258,
-      "usageRankDouble": 253,
-      "usagePercentSingle": 0.06256,
-      "usagePercentDouble": 0.05367
+      "usageRankSingle": 272,
+      "usageRankDouble": 240,
+      "usagePercentSingle": 0.04381,
+      "usagePercentDouble": 0.08975
     }
   ],
   "58": [
@@ -927,22 +927,10 @@
       "nameEn": "Scrafty",
       "baseSpeed": 58,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/scrafty.png",
-      "usageRankSingle": 322,
-      "usageRankDouble": 155,
-      "usagePercentSingle": 0.01065,
-      "usagePercentDouble": 0.24921
-    },
-    {
-      "id": 699,
-      "formId": "aurorus",
-      "nameZh": "冰雪巨龍",
-      "nameEn": "Aurorus",
-      "baseSpeed": 58,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/aurorus.png",
-      "usageRankSingle": 268,
-      "usageRankDouble": 224,
-      "usagePercentSingle": 0.05259,
-      "usagePercentDouble": 0.09914
+      "usageRankSingle": 308,
+      "usageRankDouble": 192,
+      "usagePercentSingle": 0.01518,
+      "usagePercentDouble": 0.18339
     },
     {
       "id": 409,
@@ -951,10 +939,22 @@
       "nameEn": "Rampardos",
       "baseSpeed": 58,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/rampardos.png",
-      "usageRankSingle": 282,
-      "usageRankDouble": 246,
-      "usagePercentSingle": 0.0402,
-      "usagePercentDouble": 0.06726
+      "usageRankSingle": 246,
+      "usageRankDouble": 206,
+      "usagePercentSingle": 0.08366,
+      "usagePercentDouble": 0.14027
+    },
+    {
+      "id": 699,
+      "formId": "aurorus",
+      "nameZh": "冰雪巨龍",
+      "nameEn": "Aurorus",
+      "baseSpeed": 58,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/aurorus.png",
+      "usageRankSingle": 209,
+      "usageRankDouble": 224,
+      "usagePercentSingle": 0.15521,
+      "usagePercentDouble": 0.11111
     },
     {
       "id": 675,
@@ -963,10 +963,10 @@
       "nameEn": "Pangoro",
       "baseSpeed": 58,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/pangoro.png",
-      "usageRankSingle": 223,
-      "usageRankDouble": 271,
-      "usagePercentSingle": 0.1279,
-      "usagePercentDouble": 0.04082
+      "usageRankSingle": 186,
+      "usageRankDouble": 258,
+      "usagePercentSingle": 0.22607,
+      "usagePercentDouble": 0.06266
     }
   ],
   "59": [
@@ -977,10 +977,10 @@
       "nameEn": "Clawitzer",
       "baseSpeed": 59,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/clawitzer.png",
-      "usageRankSingle": 250,
-      "usageRankDouble": 183,
-      "usagePercentSingle": 0.07753,
-      "usagePercentDouble": 0.19224
+      "usageRankSingle": 164,
+      "usageRankDouble": 176,
+      "usagePercentSingle": 0.2985,
+      "usagePercentDouble": 0.2214
     }
   ],
   "60": [
@@ -991,10 +991,10 @@
       "nameEn": "Incineroar",
       "baseSpeed": 60,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/incineroar.png",
-      "usageRankSingle": 72,
+      "usageRankSingle": 96,
       "usageRankDouble": 3,
-      "usagePercentSingle": 1.70011,
-      "usagePercentDouble": 28.71544
+      "usagePercentSingle": 1.21721,
+      "usagePercentDouble": 29.40368
     },
     {
       "id": 981,
@@ -1003,10 +1003,10 @@
       "nameEn": "Farigiraf",
       "baseSpeed": 60,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/farigiraf.png",
-      "usageRankSingle": 150,
-      "usageRankDouble": 9,
-      "usagePercentSingle": 0.41504,
-      "usagePercentDouble": 16.77557
+      "usageRankSingle": 162,
+      "usageRankDouble": 7,
+      "usagePercentSingle": 0.30307,
+      "usagePercentDouble": 16.61666
     },
     {
       "id": 700,
@@ -1015,10 +1015,10 @@
       "nameEn": "Sylveon",
       "baseSpeed": 60,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/sylveon.png",
-      "usageRankSingle": 39,
-      "usageRankDouble": 22,
-      "usagePercentSingle": 4.12149,
-      "usagePercentDouble": 8.03685
+      "usageRankSingle": 64,
+      "usageRankDouble": 21,
+      "usagePercentSingle": 2.3595,
+      "usagePercentDouble": 8.56969
     },
     {
       "id": 861,
@@ -1027,10 +1027,10 @@
       "nameEn": "Grimmsnarl",
       "baseSpeed": 60,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/grimmsnarl.png",
-      "usageRankSingle": 38,
-      "usageRankDouble": 33,
-      "usagePercentSingle": 4.36877,
-      "usagePercentDouble": 5.03734
+      "usageRankSingle": 45,
+      "usageRankDouble": 28,
+      "usagePercentSingle": 3.77182,
+      "usagePercentDouble": 6.65118
     },
     {
       "id": 730,
@@ -1039,22 +1039,10 @@
       "nameEn": "Primarina",
       "baseSpeed": 60,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/primarina.png",
-      "usageRankSingle": 2,
-      "usageRankDouble": 39,
-      "usagePercentSingle": 27.0267,
-      "usagePercentDouble": 3.87316
-    },
-    {
-      "id": 681,
-      "formId": "aegislash",
-      "nameZh": "堅盾劍怪",
-      "nameEn": "Aegislash",
-      "baseSpeed": 60,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/aegislash.png",
-      "usageRankSingle": 16,
-      "usageRankDouble": 79,
-      "usagePercentSingle": 9.18639,
-      "usagePercentDouble": 0.99146
+      "usageRankSingle": 1,
+      "usageRankDouble": 34,
+      "usagePercentSingle": 29.6263,
+      "usagePercentDouble": 5.51493
     },
     {
       "id": 36,
@@ -1064,9 +1052,21 @@
       "baseSpeed": 60,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/clefable.png",
       "usageRankSingle": 79,
-      "usageRankDouble": 83,
-      "usagePercentSingle": 1.53915,
-      "usagePercentDouble": 0.89677
+      "usageRankDouble": 91,
+      "usagePercentSingle": 1.78205,
+      "usagePercentDouble": 0.7929
+    },
+    {
+      "id": 681,
+      "formId": "aegislash",
+      "nameZh": "堅盾劍怪",
+      "nameEn": "Aegislash",
+      "baseSpeed": 60,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/aegislash.png",
+      "usageRankSingle": 24,
+      "usageRankDouble": 93,
+      "usagePercentSingle": 6.41582,
+      "usagePercentDouble": 0.76306
     },
     {
       "id": 395,
@@ -1075,22 +1075,10 @@
       "nameEn": "Empoleon",
       "baseSpeed": 60,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/empoleon.png",
-      "usageRankSingle": 50,
-      "usageRankDouble": 85,
-      "usagePercentSingle": 3.3582,
-      "usagePercentDouble": 0.84404
-    },
-    {
-      "id": 765,
-      "formId": "oranguru",
-      "nameZh": "智揮猩",
-      "nameEn": "Oranguru",
-      "baseSpeed": 60,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/oranguru.png",
-      "usageRankSingle": 308,
-      "usageRankDouble": 110,
-      "usagePercentSingle": 0.01927,
-      "usagePercentDouble": 0.48612
+      "usageRankSingle": 57,
+      "usageRankDouble": 99,
+      "usagePercentSingle": 2.83262,
+      "usagePercentDouble": 0.63487
     },
     {
       "id": 706,
@@ -1099,10 +1087,22 @@
       "nameEn": "Goodra-Hisui",
       "baseSpeed": 60,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/goodra-hisui.png",
-      "usageRankSingle": 98,
-      "usageRankDouble": 116,
-      "usagePercentSingle": 1.12189,
-      "usagePercentDouble": 0.42931
+      "usageRankSingle": 122,
+      "usageRankDouble": 111,
+      "usagePercentSingle": 0.69159,
+      "usagePercentDouble": 0.52865
+    },
+    {
+      "id": 765,
+      "formId": "oranguru",
+      "nameZh": "智揮猩",
+      "nameEn": "Oranguru",
+      "baseSpeed": 60,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/oranguru.png",
+      "usageRankSingle": 297,
+      "usageRankDouble": 127,
+      "usagePercentSingle": 0.02127,
+      "usagePercentDouble": 0.43968
     },
     {
       "id": 260,
@@ -1111,10 +1111,10 @@
       "nameEn": "Swampert",
       "baseSpeed": 60,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/swampert.png",
-      "usageRankSingle": 80,
-      "usageRankDouble": 124,
-      "usagePercentSingle": 1.50497,
-      "usagePercentDouble": 0.38699
+      "usageRankSingle": 81,
+      "usageRankDouble": 135,
+      "usagePercentSingle": 1.59586,
+      "usagePercentDouble": 0.36838
     },
     {
       "id": 724,
@@ -1123,10 +1123,10 @@
       "nameEn": "Decidueye-Hisui",
       "baseSpeed": 60,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/decidueye-hisui.png",
-      "usageRankSingle": 185,
-      "usageRankDouble": 190,
-      "usagePercentSingle": 0.25601,
-      "usagePercentDouble": 0.17691
+      "usageRankSingle": 160,
+      "usageRankDouble": 178,
+      "usagePercentSingle": 0.31615,
+      "usagePercentDouble": 0.21035
     },
     {
       "id": 83,
@@ -1135,10 +1135,10 @@
       "nameEn": "Farfetch’d",
       "baseSpeed": 60,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/farfetchd.png",
-      "usageRankSingle": 263,
-      "usageRankDouble": 234,
-      "usagePercentSingle": 0.05796,
-      "usagePercentDouble": 0.08219
+      "usageRankSingle": 284,
+      "usageRankDouble": 254,
+      "usagePercentSingle": 0.0334,
+      "usagePercentDouble": 0.06841
     },
     {
       "id": 733,
@@ -1147,10 +1147,10 @@
       "nameEn": "Toucannon",
       "baseSpeed": 60,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/toucannon.png",
-      "usageRankSingle": 163,
-      "usageRankDouble": 269,
-      "usagePercentSingle": 0.37246,
-      "usagePercentDouble": 0.04322
+      "usageRankSingle": 145,
+      "usageRankDouble": 284,
+      "usagePercentSingle": 0.43393,
+      "usagePercentDouble": 0.03656
     },
     {
       "id": 460,
@@ -1159,10 +1159,10 @@
       "nameEn": "Abomasnow",
       "baseSpeed": 60,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/abomasnow.png",
-      "usageRankSingle": 247,
-      "usageRankDouble": 283,
-      "usagePercentSingle": 0.0809,
-      "usagePercentDouble": 0.03222
+      "usageRankSingle": 287,
+      "usageRankDouble": 289,
+      "usagePercentSingle": 0.02818,
+      "usagePercentDouble": 0.03178
     },
     {
       "id": 681,
@@ -1185,10 +1185,10 @@
       "nameEn": "Tyranitar",
       "baseSpeed": 61,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/tyranitar.png",
-      "usageRankSingle": 84,
-      "usageRankDouble": 56,
-      "usagePercentSingle": 1.45449,
-      "usagePercentDouble": 2.24379
+      "usageRankSingle": 68,
+      "usageRankDouble": 58,
+      "usagePercentSingle": 2.1744,
+      "usagePercentDouble": 1.79772
     }
   ],
   "62": [
@@ -1199,10 +1199,10 @@
       "nameEn": "Scolipede-Mega",
       "baseSpeed": 62,
       "sprite": "https://play.pokemonshowdown.com/sprites/ani/scolipede-mega.gif",
-      "usageRankSingle": 172,
-      "usageRankDouble": 236,
-      "usagePercentSingle": 0.31043,
-      "usagePercentDouble": 0.07977
+      "usageRankSingle": 166,
+      "usageRankDouble": 246,
+      "usagePercentSingle": 0.29414,
+      "usagePercentDouble": 0.08158
     }
   ],
   "64": [
@@ -1213,10 +1213,10 @@
       "nameEn": "Alcremie",
       "baseSpeed": 64,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/alcremie.png",
-      "usageRankSingle": 304,
-      "usageRankDouble": 178,
-      "usagePercentSingle": 0.0207,
-      "usagePercentDouble": 0.2125
+      "usageRankSingle": 294,
+      "usageRankDouble": 119,
+      "usagePercentSingle": 0.02243,
+      "usagePercentDouble": 0.47156
     },
     {
       "id": 652,
@@ -1225,10 +1225,10 @@
       "nameEn": "Chesnaught",
       "baseSpeed": 64,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/chesnaught.png",
-      "usageRankSingle": 218,
-      "usageRankDouble": 238,
-      "usagePercentSingle": 0.15207,
-      "usagePercentDouble": 0.0756
+      "usageRankSingle": 281,
+      "usageRankDouble": 227,
+      "usagePercentSingle": 0.03577,
+      "usagePercentDouble": 0.10558
     }
   ],
   "65": [
@@ -1239,10 +1239,10 @@
       "nameEn": "Pelipper",
       "baseSpeed": 65,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/pelipper.png",
-      "usageRankSingle": 25,
-      "usageRankDouble": 11,
-      "usagePercentSingle": 6.97471,
-      "usagePercentDouble": 13.97349
+      "usageRankSingle": 32,
+      "usageRankDouble": 9,
+      "usagePercentSingle": 5.12379,
+      "usagePercentDouble": 15.51461
     },
     {
       "id": 865,
@@ -1251,10 +1251,10 @@
       "nameEn": "Sirfetch’d",
       "baseSpeed": 65,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/sirfetchd.png",
-      "usageRankSingle": 99,
-      "usageRankDouble": 69,
-      "usagePercentSingle": 1.10697,
-      "usagePercentDouble": 1.20228
+      "usageRankSingle": 113,
+      "usageRankDouble": 122,
+      "usagePercentSingle": 0.78564,
+      "usagePercentDouble": 0.45032
     },
     {
       "id": 212,
@@ -1263,10 +1263,10 @@
       "nameEn": "Scizor",
       "baseSpeed": 65,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/scizor.png",
-      "usageRankSingle": 57,
-      "usageRankDouble": 105,
-      "usagePercentSingle": 2.47048,
-      "usagePercentDouble": 0.5092
+      "usageRankSingle": 53,
+      "usageRankDouble": 142,
+      "usagePercentSingle": 3.14239,
+      "usagePercentDouble": 0.33203
     },
     {
       "id": 197,
@@ -1275,10 +1275,10 @@
       "nameEn": "Umbreon",
       "baseSpeed": 65,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/umbreon.png",
-      "usageRankSingle": 30,
-      "usageRankDouble": 163,
-      "usagePercentSingle": 5.87945,
-      "usagePercentDouble": 0.23666
+      "usageRankSingle": 23,
+      "usageRankDouble": 149,
+      "usagePercentSingle": 6.70989,
+      "usagePercentDouble": 0.29598
     },
     {
       "id": 899,
@@ -1287,10 +1287,10 @@
       "nameEn": "Wyrdeer",
       "baseSpeed": 65,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/wyrdeer.png",
-      "usageRankSingle": 246,
-      "usageRankDouble": 173,
-      "usagePercentSingle": 0.08128,
-      "usagePercentDouble": 0.2189
+      "usageRankSingle": 271,
+      "usageRankDouble": 154,
+      "usagePercentSingle": 0.04389,
+      "usagePercentDouble": 0.28079
     },
     {
       "id": 471,
@@ -1299,10 +1299,10 @@
       "nameEn": "Glaceon",
       "baseSpeed": 65,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/glaceon.png",
-      "usageRankSingle": 131,
-      "usageRankDouble": 198,
-      "usagePercentSingle": 0.53988,
-      "usagePercentDouble": 0.15741
+      "usageRankSingle": 120,
+      "usageRankDouble": 193,
+      "usagePercentSingle": 0.69724,
+      "usagePercentDouble": 0.17852
     },
     {
       "id": 358,
@@ -1311,10 +1311,10 @@
       "nameEn": "Chimecho-Mega",
       "baseSpeed": 65,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/chimecho-mega.png",
-      "usageRankSingle": 226,
-      "usageRankDouble": 208,
-      "usagePercentSingle": 0.12004,
-      "usagePercentDouble": 0.13256
+      "usageRankSingle": 206,
+      "usageRankDouble": 202,
+      "usagePercentSingle": 0.15726,
+      "usagePercentDouble": 0.1588
     },
     {
       "id": 968,
@@ -1323,10 +1323,10 @@
       "nameEn": "Orthworm",
       "baseSpeed": 65,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/orthworm.png",
-      "usageRankSingle": 118,
-      "usageRankDouble": 211,
-      "usagePercentSingle": 0.68454,
-      "usagePercentDouble": 0.12328
+      "usageRankSingle": 135,
+      "usageRankDouble": 218,
+      "usagePercentSingle": 0.50462,
+      "usagePercentDouble": 0.12047
     },
     {
       "id": 134,
@@ -1335,22 +1335,10 @@
       "nameEn": "Vaporeon",
       "baseSpeed": 65,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/vaporeon.png",
-      "usageRankSingle": 91,
-      "usageRankDouble": 227,
-      "usagePercentSingle": 1.28324,
-      "usagePercentDouble": 0.09823
-    },
-    {
-      "id": 136,
-      "formId": "flareon",
-      "nameZh": "火伊布",
-      "nameEn": "Flareon",
-      "baseSpeed": 65,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/flareon.png",
-      "usageRankSingle": 124,
-      "usageRankDouble": 298,
-      "usagePercentSingle": 0.64663,
-      "usagePercentDouble": 0.01854
+      "usageRankSingle": 100,
+      "usageRankDouble": 239,
+      "usagePercentSingle": 1.10755,
+      "usagePercentDouble": 0.09111
     },
     {
       "id": 500,
@@ -1359,10 +1347,22 @@
       "nameEn": "Emboar",
       "baseSpeed": 65,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/emboar.png",
-      "usageRankSingle": 325,
-      "usageRankDouble": 302,
-      "usagePercentSingle": 0.00898,
-      "usagePercentDouble": 0.01522
+      "usageRankSingle": 295,
+      "usageRankDouble": 293,
+      "usagePercentSingle": 0.0223,
+      "usagePercentDouble": 0.02935
+    },
+    {
+      "id": 136,
+      "formId": "flareon",
+      "nameZh": "火伊布",
+      "nameEn": "Flareon",
+      "baseSpeed": 65,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/flareon.png",
+      "usageRankSingle": 154,
+      "usageRankDouble": 304,
+      "usagePercentSingle": 0.36151,
+      "usagePercentDouble": 0.02234
     },
     {
       "id": 358,
@@ -1371,10 +1371,10 @@
       "nameEn": "Chimecho",
       "baseSpeed": 65,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/chimecho.png",
-      "usageRankSingle": 239,
-      "usageRankDouble": 325,
-      "usagePercentSingle": 0.09474,
-      "usagePercentDouble": 0.0057
+      "usageRankSingle": 337,
+      "usageRankDouble": 332,
+      "usagePercentSingle": 0.0009,
+      "usagePercentDouble": 0.00392
     },
     {
       "id": 354,
@@ -1383,10 +1383,10 @@
       "nameEn": "Banette",
       "baseSpeed": 65,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/banette.png",
-      "usageRankSingle": 334,
+      "usageRankSingle": 335,
       "usageRankDouble": 337,
-      "usagePercentSingle": 0.00319,
-      "usagePercentDouble": 0.00264
+      "usagePercentSingle": 0.00134,
+      "usagePercentDouble": 0.00212
     }
   ],
   "66": [
@@ -1397,10 +1397,10 @@
       "nameEn": "Skeledirge",
       "baseSpeed": 66,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/skeledirge.png",
-      "usageRankSingle": 34,
-      "usageRankDouble": 153,
-      "usagePercentSingle": 4.60588,
-      "usagePercentDouble": 0.25194
+      "usageRankSingle": 43,
+      "usageRankDouble": 159,
+      "usagePercentSingle": 3.82609,
+      "usagePercentDouble": 0.26991
     }
   ],
   "67": [
@@ -1411,10 +1411,10 @@
       "nameEn": "Corviknight",
       "baseSpeed": 67,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/corviknight.png",
-      "usageRankSingle": 13,
-      "usageRankDouble": 44,
-      "usagePercentSingle": 10.96224,
-      "usagePercentDouble": 3.04965
+      "usageRankSingle": 8,
+      "usageRankDouble": 45,
+      "usagePercentSingle": 17.56191,
+      "usagePercentDouble": 3.15699
     }
   ],
   "68": [
@@ -1425,10 +1425,10 @@
       "nameEn": "Scrafty-Mega",
       "baseSpeed": 68,
       "sprite": "https://play.pokemonshowdown.com/sprites/ani/scrafty-mega.gif",
-      "usageRankSingle": 174,
-      "usageRankDouble": 104,
-      "usagePercentSingle": 0.30015,
-      "usagePercentDouble": 0.52015
+      "usageRankSingle": 151,
+      "usageRankDouble": 105,
+      "usagePercentSingle": 0.38474,
+      "usagePercentDouble": 0.55797
     },
     {
       "id": 972,
@@ -1437,10 +1437,10 @@
       "nameEn": "Houndstone",
       "baseSpeed": 68,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/houndstone.png",
-      "usageRankSingle": 184,
-      "usageRankDouble": 160,
-      "usagePercentSingle": 0.25627,
-      "usagePercentDouble": 0.24152
+      "usageRankSingle": 168,
+      "usageRankDouble": 147,
+      "usagePercentSingle": 0.28222,
+      "usagePercentDouble": 0.31829
     },
     {
       "id": 673,
@@ -1449,10 +1449,10 @@
       "nameEn": "Gogoat",
       "baseSpeed": 68,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gogoat.png",
-      "usageRankSingle": 243,
-      "usageRankDouble": 218,
-      "usagePercentSingle": 0.08663,
-      "usagePercentDouble": 0.10847
+      "usageRankSingle": 318,
+      "usageRankDouble": 280,
+      "usagePercentSingle": 0.00982,
+      "usagePercentDouble": 0.04001
     },
     {
       "id": 689,
@@ -1461,10 +1461,10 @@
       "nameEn": "Barbaracle",
       "baseSpeed": 68,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/barbaracle.png",
-      "usageRankSingle": 327,
-      "usageRankDouble": 323,
-      "usagePercentSingle": 0.00687,
-      "usagePercentDouble": 0.00603
+      "usageRankSingle": 329,
+      "usageRankDouble": 317,
+      "usagePercentSingle": 0.00383,
+      "usagePercentDouble": 0.01141
     }
   ],
   "69": [
@@ -1475,10 +1475,10 @@
       "nameEn": "Gourgeist-Large",
       "baseSpeed": 69,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gourgeist-large.png",
-      "usageRankSingle": 338,
-      "usageRankDouble": 341,
-      "usagePercentSingle": 0.00235,
-      "usagePercentDouble": 0.00088
+      "usageRankSingle": 339,
+      "usageRankDouble": 336,
+      "usagePercentSingle": 0.00011,
+      "usagePercentDouble": 0.00263
     }
   ],
   "70": [
@@ -1489,10 +1489,10 @@
       "nameEn": "Sinistcha",
       "baseSpeed": 70,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/sinistcha.png",
-      "usageRankSingle": 121,
-      "usageRankDouble": 19,
-      "usagePercentSingle": 0.66735,
-      "usagePercentDouble": 8.85891
+      "usageRankSingle": 131,
+      "usageRankDouble": 22,
+      "usagePercentSingle": 0.58804,
+      "usagePercentDouble": 8.16609
     },
     {
       "id": 186,
@@ -1501,10 +1501,10 @@
       "nameEn": "Politoed",
       "baseSpeed": 70,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/politoed.png",
-      "usageRankSingle": 114,
-      "usageRankDouble": 28,
-      "usagePercentSingle": 0.75201,
-      "usagePercentDouble": 6.54587
+      "usageRankSingle": 95,
+      "usageRankDouble": 26,
+      "usagePercentSingle": 1.22307,
+      "usagePercentDouble": 6.97044
     },
     {
       "id": 260,
@@ -1513,10 +1513,10 @@
       "nameEn": "Swampert-Mega",
       "baseSpeed": 70,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/swampert-mega.png",
-      "usageRankSingle": 36,
-      "usageRankDouble": 41,
-      "usagePercentSingle": 4.50231,
-      "usagePercentDouble": 3.62464
+      "usageRankSingle": 52,
+      "usageRankDouble": 44,
+      "usagePercentSingle": 3.15592,
+      "usagePercentDouble": 3.81604
     },
     {
       "id": 376,
@@ -1525,10 +1525,10 @@
       "nameEn": "Metagross",
       "baseSpeed": 70,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/metagross.png",
-      "usageRankSingle": 161,
-      "usageRankDouble": 138,
-      "usagePercentSingle": 0.38654,
-      "usagePercentDouble": 0.29425
+      "usageRankSingle": 134,
+      "usageRankDouble": 156,
+      "usagePercentSingle": 0.51234,
+      "usagePercentDouble": 0.27821
     },
     {
       "id": 36,
@@ -1537,10 +1537,10 @@
       "nameEn": "Clefable-Mega",
       "baseSpeed": 70,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/clefable-mega.png",
-      "usageRankSingle": 47,
-      "usageRankDouble": 203,
-      "usagePercentSingle": 3.55606,
-      "usagePercentDouble": 0.14795
+      "usageRankSingle": 39,
+      "usageRankDouble": 165,
+      "usagePercentSingle": 4.15369,
+      "usagePercentDouble": 0.25845
     },
     {
       "id": 866,
@@ -1549,10 +1549,10 @@
       "nameEn": "Mr. Rime",
       "baseSpeed": 70,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/mrrime.png",
-      "usageRankSingle": 284,
-      "usageRankDouble": 213,
-      "usagePercentSingle": 0.03936,
-      "usagePercentDouble": 0.1169
+      "usageRankSingle": 283,
+      "usageRankDouble": 200,
+      "usagePercentSingle": 0.03385,
+      "usagePercentDouble": 0.16041
     },
     {
       "id": 71,
@@ -1561,10 +1561,10 @@
       "nameEn": "Victreebel-Mega",
       "baseSpeed": 70,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/victreebel-mega.png",
-      "usageRankSingle": 76,
-      "usageRankDouble": 235,
-      "usagePercentSingle": 1.57593,
-      "usagePercentDouble": 0.08181
+      "usageRankSingle": 102,
+      "usageRankDouble": 232,
+      "usagePercentSingle": 1.04751,
+      "usagePercentDouble": 0.10284
     },
     {
       "id": 405,
@@ -1573,10 +1573,10 @@
       "nameEn": "Luxray",
       "baseSpeed": 70,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/luxray.png",
-      "usageRankSingle": 277,
-      "usageRankDouble": 244,
-      "usagePercentSingle": 0.04302,
-      "usagePercentDouble": 0.06827
+      "usageRankSingle": 325,
+      "usageRankDouble": 255,
+      "usagePercentSingle": 0.00533,
+      "usagePercentDouble": 0.06741
     },
     {
       "id": 841,
@@ -1585,10 +1585,10 @@
       "nameEn": "Flapple",
       "baseSpeed": 70,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/flapple.png",
-      "usageRankSingle": 331,
-      "usageRankDouble": 278,
-      "usagePercentSingle": 0.00638,
-      "usagePercentDouble": 0.03478
+      "usageRankSingle": 290,
+      "usageRankDouble": 262,
+      "usagePercentSingle": 0.02635,
+      "usagePercentDouble": 0.05829
     },
     {
       "id": 227,
@@ -1597,10 +1597,10 @@
       "nameEn": "Skarmory",
       "baseSpeed": 70,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/skarmory.png",
-      "usageRankSingle": 97,
-      "usageRankDouble": 286,
-      "usagePercentSingle": 1.12233,
-      "usagePercentDouble": 0.03028
+      "usageRankSingle": 109,
+      "usageRankDouble": 279,
+      "usagePercentSingle": 0.92274,
+      "usagePercentDouble": 0.04004
     },
     {
       "id": 855,
@@ -1609,10 +1609,10 @@
       "nameEn": "Polteageist",
       "baseSpeed": 70,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/polteageist.png",
-      "usageRankSingle": 127,
-      "usageRankDouble": 290,
-      "usagePercentSingle": 0.6168,
-      "usagePercentDouble": 0.02703
+      "usageRankSingle": 93,
+      "usageRankDouble": 281,
+      "usagePercentSingle": 1.25462,
+      "usagePercentDouble": 0.03927
     },
     {
       "id": 724,
@@ -1621,22 +1621,10 @@
       "nameEn": "Decidueye",
       "baseSpeed": 70,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/decidueye.png",
-      "usageRankSingle": 296,
-      "usageRankDouble": 295,
-      "usagePercentSingle": 0.02591,
-      "usagePercentDouble": 0.02064
-    },
-    {
-      "id": 351,
-      "formId": "castform",
-      "nameZh": "飄浮泡泡",
-      "nameEn": "Castform",
-      "baseSpeed": 70,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/castform.png",
-      "usageRankSingle": 318,
-      "usageRankDouble": 300,
-      "usagePercentSingle": 0.01297,
-      "usagePercentDouble": 0.01623
+      "usageRankSingle": 258,
+      "usageRankDouble": 290,
+      "usagePercentSingle": 0.06314,
+      "usagePercentDouble": 0.03132
     },
     {
       "id": 71,
@@ -1645,10 +1633,22 @@
       "nameEn": "Victreebel",
       "baseSpeed": 70,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/victreebel.png",
-      "usageRankSingle": 177,
+      "usageRankSingle": 309,
+      "usageRankDouble": 302,
+      "usagePercentSingle": 0.01432,
+      "usagePercentDouble": 0.02281
+    },
+    {
+      "id": 351,
+      "formId": "castform",
+      "nameZh": "飄浮泡泡",
+      "nameEn": "Castform",
+      "baseSpeed": 70,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/castform.png",
+      "usageRankSingle": 328,
       "usageRankDouble": 306,
-      "usagePercentSingle": 0.29012,
-      "usagePercentDouble": 0.01348
+      "usagePercentSingle": 0.00479,
+      "usagePercentDouble": 0.02024
     },
     {
       "id": 503,
@@ -1657,10 +1657,10 @@
       "nameEn": "Samurott",
       "baseSpeed": 70,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/samurott.png",
-      "usageRankSingle": 324,
-      "usageRankDouble": 335,
-      "usagePercentSingle": 0.00939,
-      "usagePercentDouble": 0.00307
+      "usageRankSingle": 320,
+      "usageRankDouble": 325,
+      "usagePercentSingle": 0.00925,
+      "usagePercentDouble": 0.00907
     },
     {
       "id": 351,
@@ -1707,10 +1707,10 @@
       "nameEn": "Tyranitar-Mega",
       "baseSpeed": 71,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/tyranitar-mega.png",
-      "usageRankSingle": 83,
-      "usageRankDouble": 26,
-      "usagePercentSingle": 1.45598,
-      "usagePercentDouble": 6.72933
+      "usageRankSingle": 82,
+      "usageRankDouble": 25,
+      "usagePercentSingle": 1.58116,
+      "usagePercentDouble": 7.454
     },
     {
       "id": 697,
@@ -1719,10 +1719,10 @@
       "nameEn": "Tyrantrum",
       "baseSpeed": 71,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/tyrantrum.png",
-      "usageRankSingle": 309,
-      "usageRankDouble": 272,
-      "usagePercentSingle": 0.0191,
-      "usagePercentDouble": 0.04024
+      "usageRankSingle": 259,
+      "usageRankDouble": 275,
+      "usagePercentSingle": 0.06143,
+      "usagePercentDouble": 0.0439
     },
     {
       "id": 844,
@@ -1731,10 +1731,10 @@
       "nameEn": "Sandaconda",
       "baseSpeed": 71,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/sandaconda.png",
-      "usageRankSingle": 206,
-      "usageRankDouble": 284,
-      "usagePercentSingle": 0.18121,
-      "usagePercentDouble": 0.03153
+      "usageRankSingle": 231,
+      "usageRankDouble": 297,
+      "usagePercentSingle": 0.11125,
+      "usagePercentDouble": 0.02791
     }
   ],
   "72": [
@@ -1745,10 +1745,10 @@
       "nameEn": "Tsareena",
       "baseSpeed": 72,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/tsareena.png",
-      "usageRankSingle": 198,
-      "usageRankDouble": 74,
-      "usagePercentSingle": 0.20543,
-      "usagePercentDouble": 1.12169
+      "usageRankSingle": 251,
+      "usageRankDouble": 78,
+      "usagePercentSingle": 0.07697,
+      "usagePercentDouble": 1.06028
     },
     {
       "id": 685,
@@ -1757,10 +1757,10 @@
       "nameEn": "Slurpuff",
       "baseSpeed": 72,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/slurpuff.png",
-      "usageRankSingle": 144,
-      "usageRankDouble": 221,
-      "usagePercentSingle": 0.45534,
-      "usagePercentDouble": 0.10666
+      "usageRankSingle": 115,
+      "usageRankDouble": 201,
+      "usagePercentSingle": 0.78408,
+      "usagePercentDouble": 0.15935
     }
   ],
   "73": [
@@ -1771,10 +1771,10 @@
       "nameEn": "Malamar",
       "baseSpeed": 73,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/malamar.png",
-      "usageRankSingle": 252,
-      "usageRankDouble": 136,
-      "usagePercentSingle": 0.07006,
-      "usagePercentDouble": 0.30043
+      "usageRankSingle": 143,
+      "usageRankDouble": 164,
+      "usagePercentSingle": 0.43447,
+      "usagePercentDouble": 0.26077
     }
   ],
   "75": [
@@ -1785,10 +1785,10 @@
       "nameEn": "Armarouge",
       "baseSpeed": 75,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/armarouge.png",
-      "usageRankSingle": 58,
-      "usageRankDouble": 27,
-      "usagePercentSingle": 2.42215,
-      "usagePercentDouble": 6.55176
+      "usageRankSingle": 88,
+      "usageRankDouble": 38,
+      "usagePercentSingle": 1.41047,
+      "usagePercentDouble": 4.86608
     },
     {
       "id": 952,
@@ -1797,22 +1797,10 @@
       "nameEn": "Scovillain-Mega",
       "baseSpeed": 75,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/scovillain-mega.png",
-      "usageRankSingle": 92,
-      "usageRankDouble": 73,
-      "usagePercentSingle": 1.27319,
-      "usagePercentDouble": 1.1319
-    },
-    {
-      "id": 849,
-      "formId": "toxtricity",
-      "nameZh": "顫弦蠑螈",
-      "nameEn": "Toxtricity",
-      "baseSpeed": 75,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/toxtricity.png",
-      "usageRankSingle": 104,
-      "usageRankDouble": 84,
-      "usagePercentSingle": 0.98364,
-      "usagePercentDouble": 0.88768
+      "usageRankSingle": 119,
+      "usageRankDouble": 79,
+      "usagePercentSingle": 0.70639,
+      "usagePercentDouble": 1.04307
     },
     {
       "id": 707,
@@ -1821,10 +1809,22 @@
       "nameEn": "Klefki",
       "baseSpeed": 75,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/klefki.png",
-      "usageRankSingle": 175,
-      "usageRankDouble": 103,
-      "usagePercentSingle": 0.29717,
-      "usagePercentDouble": 0.52045
+      "usageRankSingle": 220,
+      "usageRankDouble": 113,
+      "usagePercentSingle": 0.12495,
+      "usagePercentDouble": 0.50417
+    },
+    {
+      "id": 849,
+      "formId": "toxtricity",
+      "nameZh": "顫弦蠑螈",
+      "nameEn": "Toxtricity",
+      "baseSpeed": 75,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/toxtricity.png",
+      "usageRankSingle": 99,
+      "usageRankDouble": 115,
+      "usagePercentSingle": 1.118,
+      "usagePercentDouble": 0.4885
     },
     {
       "id": 212,
@@ -1833,10 +1833,10 @@
       "nameEn": "Scizor-Mega",
       "baseSpeed": 75,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/scizor-mega.png",
-      "usageRankSingle": 70,
-      "usageRankDouble": 130,
-      "usagePercentSingle": 1.74848,
-      "usagePercentDouble": 0.33736
+      "usageRankSingle": 83,
+      "usageRankDouble": 146,
+      "usagePercentSingle": 1.53683,
+      "usagePercentDouble": 0.31932
     },
     {
       "id": 214,
@@ -1845,10 +1845,10 @@
       "nameEn": "Heracross-Mega",
       "baseSpeed": 75,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/heracross-mega.png",
-      "usageRankSingle": 153,
-      "usageRankDouble": 217,
-      "usagePercentSingle": 0.4043,
-      "usagePercentDouble": 0.10943
+      "usageRankSingle": 125,
+      "usageRankDouble": 180,
+      "usagePercentSingle": 0.65399,
+      "usagePercentDouble": 0.20784
     },
     {
       "id": 354,
@@ -1857,10 +1857,10 @@
       "nameEn": "Banette-Mega",
       "baseSpeed": 75,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/banette-mega.png",
-      "usageRankSingle": 49,
-      "usageRankDouble": 222,
-      "usagePercentSingle": 3.48857,
-      "usagePercentDouble": 0.10618
+      "usageRankSingle": 54,
+      "usageRankDouble": 195,
+      "usagePercentSingle": 3.07543,
+      "usagePercentDouble": 0.16987
     },
     {
       "id": 500,
@@ -1869,22 +1869,10 @@
       "nameEn": "Emboar-Mega",
       "baseSpeed": 75,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/emboar-mega.png",
-      "usageRankSingle": 264,
-      "usageRankDouble": 250,
-      "usagePercentSingle": 0.05556,
-      "usagePercentDouble": 0.05946
-    },
-    {
-      "id": 671,
-      "formId": "florges",
-      "nameZh": "花潔夫人",
-      "nameEn": "Florges",
-      "baseSpeed": 75,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/florges.png",
-      "usageRankSingle": 298,
-      "usageRankDouble": 261,
-      "usagePercentSingle": 0.02411,
-      "usagePercentDouble": 0.04621
+      "usageRankSingle": 117,
+      "usageRankDouble": 235,
+      "usagePercentSingle": 0.73173,
+      "usagePercentDouble": 0.09536
     },
     {
       "id": 952,
@@ -1893,10 +1881,22 @@
       "nameEn": "Scovillain",
       "baseSpeed": 75,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/scovillain.png",
-      "usageRankSingle": 159,
-      "usageRankDouble": 270,
-      "usagePercentSingle": 0.39029,
-      "usagePercentDouble": 0.04203
+      "usageRankSingle": 141,
+      "usageRankDouble": 272,
+      "usagePercentSingle": 0.46798,
+      "usagePercentDouble": 0.04931
+    },
+    {
+      "id": 671,
+      "formId": "florges",
+      "nameZh": "花潔夫人",
+      "nameEn": "Florges",
+      "baseSpeed": 75,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/florges.png",
+      "usageRankSingle": 245,
+      "usageRankDouble": 273,
+      "usagePercentSingle": 0.08575,
+      "usagePercentDouble": 0.04709
     },
     {
       "id": 359,
@@ -1905,10 +1905,10 @@
       "nameEn": "Absol",
       "baseSpeed": 75,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/absol.png",
-      "usageRankSingle": 319,
-      "usageRankDouble": 308,
-      "usagePercentSingle": 0.01265,
-      "usagePercentDouble": 0.0123
+      "usageRankSingle": 280,
+      "usageRankDouble": 318,
+      "usagePercentSingle": 0.03585,
+      "usagePercentDouble": 0.01122
     },
     {
       "id": 870,
@@ -1917,10 +1917,10 @@
       "nameEn": "Falinks",
       "baseSpeed": 75,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/falinks.png",
-      "usageRankSingle": 341,
-      "usageRankDouble": 329,
-      "usagePercentSingle": 0.0011,
-      "usagePercentDouble": 0.00475
+      "usageRankSingle": 311,
+      "usageRankDouble": 331,
+      "usagePercentSingle": 0.0128,
+      "usagePercentDouble": 0.00498
     },
     {
       "id": 569,
@@ -1929,10 +1929,10 @@
       "nameEn": "Garbodor",
       "baseSpeed": 75,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/garbodor.png",
-      "usageRankSingle": 267,
-      "usageRankDouble": 334,
-      "usagePercentSingle": 0.05315,
-      "usagePercentDouble": 0.00411
+      "usageRankSingle": 324,
+      "usageRankDouble": 333,
+      "usagePercentSingle": 0.00599,
+      "usagePercentDouble": 0.00366
     },
     {
       "id": 15,
@@ -1941,10 +1941,10 @@
       "nameEn": "Beedrill",
       "baseSpeed": 75,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/beedrill.png",
-      "usageRankSingle": 336,
-      "usageRankDouble": 339,
-      "usagePercentSingle": 0.00262,
-      "usagePercentDouble": 0.0014
+      "usageRankSingle": 0,
+      "usageRankDouble": 340,
+      "usagePercentSingle": 0,
+      "usagePercentDouble": 0.00148
     },
     {
       "id": 849,
@@ -1967,10 +1967,10 @@
       "nameEn": "Watchog",
       "baseSpeed": 77,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/watchog.png",
-      "usageRankSingle": 289,
-      "usageRankDouble": 321,
-      "usagePercentSingle": 0.03572,
-      "usagePercentDouble": 0.00736
+      "usageRankSingle": 316,
+      "usageRankDouble": 319,
+      "usagePercentSingle": 0.01109,
+      "usagePercentDouble": 0.01109
     }
   ],
   "78": [
@@ -1981,22 +1981,10 @@
       "nameEn": "Basculegion",
       "baseSpeed": 78,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/basculegion.png",
-      "usageRankSingle": 12,
-      "usageRankDouble": 8,
-      "usagePercentSingle": 11.42466,
-      "usagePercentDouble": 17.99642
-    },
-    {
-      "id": 9,
-      "formId": "blastoise-mega",
-      "nameZh": "超級水箭龜",
-      "nameEn": "Blastoise-Mega",
-      "baseSpeed": 78,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/blastoise-mega.png",
-      "usageRankSingle": 29,
-      "usageRankDouble": 46,
-      "usagePercentSingle": 6.0278,
-      "usagePercentDouble": 2.73737
+      "usageRankSingle": 10,
+      "usageRankDouble": 13,
+      "usagePercentSingle": 13.86127,
+      "usagePercentDouble": 13.70641
     },
     {
       "id": 902,
@@ -2005,10 +1993,22 @@
       "nameEn": "Basculegion-F",
       "baseSpeed": 78,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/basculegion-f.png",
-      "usageRankSingle": 149,
-      "usageRankDouble": 109,
-      "usagePercentSingle": 0.41551,
-      "usagePercentDouble": 0.48946
+      "usageRankSingle": 137,
+      "usageRankDouble": 40,
+      "usagePercentSingle": 0.47861,
+      "usagePercentDouble": 4.39411
+    },
+    {
+      "id": 9,
+      "formId": "blastoise-mega",
+      "nameZh": "超級水箭龜",
+      "nameEn": "Blastoise-Mega",
+      "baseSpeed": 78,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/blastoise-mega.png",
+      "usageRankSingle": 28,
+      "usageRankDouble": 51,
+      "usagePercentSingle": 5.92625,
+      "usagePercentDouble": 2.23282
     },
     {
       "id": 160,
@@ -2017,10 +2017,10 @@
       "nameEn": "Feraligatr-Mega",
       "baseSpeed": 78,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/feraligatr-mega.png",
-      "usageRankSingle": 155,
-      "usageRankDouble": 188,
-      "usagePercentSingle": 0.39982,
-      "usagePercentDouble": 0.17943
+      "usageRankSingle": 185,
+      "usageRankDouble": 162,
+      "usagePercentSingle": 0.2282,
+      "usagePercentDouble": 0.26302
     },
     {
       "id": 9,
@@ -2029,10 +2029,10 @@
       "nameEn": "Blastoise",
       "baseSpeed": 78,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/blastoise.png",
-      "usageRankSingle": 168,
-      "usageRankDouble": 220,
-      "usagePercentSingle": 0.32916,
-      "usagePercentDouble": 0.10684
+      "usageRankSingle": 177,
+      "usageRankDouble": 234,
+      "usagePercentSingle": 0.24523,
+      "usagePercentDouble": 0.09799
     },
     {
       "id": 660,
@@ -2041,10 +2041,10 @@
       "nameEn": "Diggersby",
       "baseSpeed": 78,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/diggersby.png",
-      "usageRankSingle": 179,
-      "usageRankDouble": 252,
-      "usagePercentSingle": 0.2819,
-      "usagePercentDouble": 0.05387
+      "usageRankSingle": 155,
+      "usageRankDouble": 271,
+      "usagePercentSingle": 0.35756,
+      "usagePercentDouble": 0.04948
     },
     {
       "id": 160,
@@ -2053,10 +2053,10 @@
       "nameEn": "Feraligatr",
       "baseSpeed": 78,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/feraligatr.png",
-      "usageRankSingle": 199,
-      "usageRankDouble": 256,
-      "usagePercentSingle": 0.20343,
-      "usagePercentDouble": 0.05148
+      "usageRankSingle": 247,
+      "usageRankDouble": 286,
+      "usagePercentSingle": 0.08112,
+      "usagePercentDouble": 0.03527
     }
   ],
   "79": [
@@ -2067,10 +2067,10 @@
       "nameEn": "Vanilluxe",
       "baseSpeed": 79,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/vanilluxe.png",
-      "usageRankSingle": 108,
-      "usageRankDouble": 108,
-      "usagePercentSingle": 0.94746,
-      "usagePercentDouble": 0.49399
+      "usageRankSingle": 86,
+      "usageRankDouble": 128,
+      "usagePercentSingle": 1.4707,
+      "usagePercentDouble": 0.43289
     }
   ],
   "80": [
@@ -2081,22 +2081,10 @@
       "nameEn": "Venusaur",
       "baseSpeed": 80,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/venusaur.png",
-      "usageRankSingle": 169,
-      "usageRankDouble": 58,
-      "usagePercentSingle": 0.32627,
-      "usagePercentDouble": 2.20783
-    },
-    {
-      "id": 475,
-      "formId": "gallade",
-      "nameZh": "艾路雷朵",
-      "nameEn": "Gallade",
-      "baseSpeed": 80,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gallade.png",
-      "usageRankSingle": 109,
-      "usageRankDouble": 68,
-      "usagePercentSingle": 0.93436,
-      "usagePercentDouble": 1.23609
+      "usageRankSingle": 106,
+      "usageRankDouble": 32,
+      "usagePercentSingle": 1.02023,
+      "usagePercentDouble": 5.63633
     },
     {
       "id": 154,
@@ -2105,10 +2093,22 @@
       "nameEn": "Meganium-Mega",
       "baseSpeed": 80,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/meganium-mega.png",
-      "usageRankSingle": 63,
-      "usageRankDouble": 75,
-      "usagePercentSingle": 2.33367,
-      "usagePercentDouble": 1.11185
+      "usageRankSingle": 56,
+      "usageRankDouble": 72,
+      "usagePercentSingle": 2.96314,
+      "usagePercentDouble": 1.2402
+    },
+    {
+      "id": 475,
+      "formId": "gallade",
+      "nameZh": "艾路雷朵",
+      "nameEn": "Gallade",
+      "baseSpeed": 80,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gallade.png",
+      "usageRankSingle": 84,
+      "usageRankDouble": 81,
+      "usagePercentSingle": 1.53568,
+      "usagePercentDouble": 1.00594
     },
     {
       "id": 149,
@@ -2117,10 +2117,10 @@
       "nameEn": "Dragonite",
       "baseSpeed": 80,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/dragonite.png",
-      "usageRankSingle": 77,
-      "usageRankDouble": 76,
-      "usagePercentSingle": 1.573,
-      "usagePercentDouble": 1.03062
+      "usageRankSingle": 58,
+      "usageRankDouble": 83,
+      "usagePercentSingle": 2.68289,
+      "usagePercentDouble": 0.95475
     },
     {
       "id": 473,
@@ -2129,22 +2129,10 @@
       "nameEn": "Mamoswine",
       "baseSpeed": 80,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/mamoswine.png",
-      "usageRankSingle": 55,
-      "usageRankDouble": 78,
-      "usagePercentSingle": 2.64448,
-      "usagePercentDouble": 0.99713
-    },
-    {
-      "id": 257,
-      "formId": "blaziken",
-      "nameZh": "火焰雞",
-      "nameEn": "Blaziken",
-      "baseSpeed": 80,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/blaziken.png",
-      "usageRankSingle": 64,
-      "usageRankDouble": 91,
-      "usagePercentSingle": 2.28366,
-      "usagePercentDouble": 0.74997
+      "usageRankSingle": 66,
+      "usageRankDouble": 88,
+      "usagePercentSingle": 2.28232,
+      "usagePercentDouble": 0.84508
     },
     {
       "id": 3,
@@ -2153,10 +2141,22 @@
       "nameEn": "Venusaur-Mega",
       "baseSpeed": 80,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/venusaur-mega.png",
-      "usageRankSingle": 59,
-      "usageRankDouble": 99,
-      "usagePercentSingle": 2.37856,
-      "usagePercentDouble": 0.6367
+      "usageRankSingle": 62,
+      "usageRankDouble": 89,
+      "usagePercentSingle": 2.40669,
+      "usagePercentDouble": 0.84107
+    },
+    {
+      "id": 257,
+      "formId": "blaziken",
+      "nameZh": "火焰雞",
+      "nameEn": "Blaziken",
+      "baseSpeed": 80,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/blaziken.png",
+      "usageRankSingle": 70,
+      "usageRankDouble": 96,
+      "usagePercentSingle": 2.15628,
+      "usagePercentDouble": 0.73372
     },
     {
       "id": 334,
@@ -2165,22 +2165,10 @@
       "nameEn": "Altaria",
       "baseSpeed": 80,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/altaria.png",
-      "usageRankSingle": 313,
-      "usageRankDouble": 115,
-      "usagePercentSingle": 0.01624,
-      "usagePercentDouble": 0.44252
-    },
-    {
-      "id": 609,
-      "formId": "chandelure",
-      "nameZh": "水晶燈火靈",
-      "nameEn": "Chandelure",
-      "baseSpeed": 80,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/chandelure.png",
-      "usageRankSingle": 162,
-      "usageRankDouble": 119,
-      "usagePercentSingle": 0.38178,
-      "usagePercentDouble": 0.41852
+      "usageRankSingle": 323,
+      "usageRankDouble": 118,
+      "usagePercentSingle": 0.00686,
+      "usagePercentDouble": 0.48416
     },
     {
       "id": 334,
@@ -2189,10 +2177,22 @@
       "nameEn": "Altaria-Mega",
       "baseSpeed": 80,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/altaria-mega.png",
-      "usageRankSingle": 143,
-      "usageRankDouble": 162,
-      "usagePercentSingle": 0.45859,
-      "usagePercentDouble": 0.23835
+      "usageRankSingle": 152,
+      "usageRankDouble": 121,
+      "usagePercentSingle": 0.379,
+      "usagePercentDouble": 0.46917
+    },
+    {
+      "id": 609,
+      "formId": "chandelure",
+      "nameZh": "水晶燈火靈",
+      "nameEn": "Chandelure",
+      "baseSpeed": 80,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/chandelure.png",
+      "usageRankSingle": 159,
+      "usageRankDouble": 143,
+      "usagePercentSingle": 0.33244,
+      "usagePercentDouble": 0.3268
     },
     {
       "id": 604,
@@ -2201,10 +2201,10 @@
       "nameEn": "Eelektross-Mega",
       "baseSpeed": 80,
       "sprite": "https://play.pokemonshowdown.com/sprites/ani/eelektross-mega.gif",
-      "usageRankSingle": 183,
-      "usageRankDouble": 165,
-      "usagePercentSingle": 0.27348,
-      "usagePercentDouble": 0.23652
+      "usageRankSingle": 150,
+      "usageRankDouble": 153,
+      "usagePercentSingle": 0.39006,
+      "usagePercentDouble": 0.28217
     },
     {
       "id": 282,
@@ -2213,10 +2213,10 @@
       "nameEn": "Gardevoir",
       "baseSpeed": 80,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gardevoir.png",
-      "usageRankSingle": 194,
-      "usageRankDouble": 174,
-      "usagePercentSingle": 0.21968,
-      "usagePercentDouble": 0.21746
+      "usageRankSingle": 204,
+      "usageRankDouble": 183,
+      "usagePercentSingle": 0.16351,
+      "usagePercentDouble": 0.19978
     },
     {
       "id": 308,
@@ -2225,22 +2225,10 @@
       "nameEn": "Medicham",
       "baseSpeed": 80,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/medicham.png",
-      "usageRankSingle": 269,
-      "usageRankDouble": 237,
-      "usagePercentSingle": 0.0523,
-      "usagePercentDouble": 0.07694
-    },
-    {
-      "id": 706,
-      "formId": "goodra",
-      "nameZh": "黏美龍",
-      "nameEn": "Goodra",
-      "baseSpeed": 80,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/goodra.png",
-      "usageRankSingle": 234,
-      "usageRankDouble": 258,
-      "usagePercentSingle": 0.10621,
-      "usagePercentDouble": 0.05017
+      "usageRankSingle": 319,
+      "usageRankDouble": 244,
+      "usagePercentSingle": 0.00947,
+      "usagePercentDouble": 0.08291
     },
     {
       "id": 766,
@@ -2249,10 +2237,22 @@
       "nameEn": "Passimian",
       "baseSpeed": 80,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/passimian.png",
-      "usageRankSingle": 305,
-      "usageRankDouble": 287,
-      "usagePercentSingle": 0.02009,
-      "usagePercentDouble": 0.02993
+      "usageRankSingle": 330,
+      "usageRankDouble": 257,
+      "usagePercentSingle": 0.00226,
+      "usagePercentDouble": 0.06415
+    },
+    {
+      "id": 706,
+      "formId": "goodra",
+      "nameZh": "黏美龍",
+      "nameEn": "Goodra",
+      "baseSpeed": 80,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/goodra.png",
+      "usageRankSingle": 226,
+      "usageRankDouble": 259,
+      "usagePercentSingle": 0.12162,
+      "usagePercentDouble": 0.06257
     },
     {
       "id": 24,
@@ -2261,10 +2261,10 @@
       "nameEn": "Arbok",
       "baseSpeed": 80,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/arbok.png",
-      "usageRankSingle": 147,
-      "usageRankDouble": 315,
-      "usagePercentSingle": 0.43643,
-      "usagePercentDouble": 0.01011
+      "usageRankSingle": 192,
+      "usageRankDouble": 308,
+      "usagePercentSingle": 0.21062,
+      "usagePercentDouble": 0.01949
     },
     {
       "id": 362,
@@ -2273,10 +2273,10 @@
       "nameEn": "Glalie",
       "baseSpeed": 80,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/glalie.png",
-      "usageRankSingle": 136,
+      "usageRankSingle": 236,
       "usageRankDouble": 327,
-      "usagePercentSingle": 0.49884,
-      "usagePercentDouble": 0.00547
+      "usagePercentSingle": 0.10156,
+      "usagePercentDouble": 0.00803
     },
     {
       "id": 154,
@@ -2285,10 +2285,10 @@
       "nameEn": "Meganium",
       "baseSpeed": 80,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/meganium.png",
-      "usageRankSingle": 320,
-      "usageRankDouble": 340,
-      "usagePercentSingle": 0.01146,
-      "usagePercentDouble": 0.00115
+      "usageRankSingle": 286,
+      "usageRankDouble": 341,
+      "usagePercentSingle": 0.0286,
+      "usagePercentDouble": 0.00109
     }
   ],
   "81": [
@@ -2299,10 +2299,10 @@
       "nameEn": "Milotic",
       "baseSpeed": 81,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/milotic.png",
-      "usageRankSingle": 85,
-      "usageRankDouble": 13,
-      "usagePercentSingle": 1.43221,
-      "usagePercentDouble": 13.00386
+      "usageRankSingle": 92,
+      "usageRankDouble": 20,
+      "usagePercentSingle": 1.29367,
+      "usagePercentDouble": 8.84174
     },
     {
       "id": 130,
@@ -2311,10 +2311,10 @@
       "nameEn": "Gyarados-Mega",
       "baseSpeed": 81,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gyarados-mega.png",
-      "usageRankSingle": 65,
-      "usageRankDouble": 118,
-      "usagePercentSingle": 2.1926,
-      "usagePercentDouble": 0.42005
+      "usageRankSingle": 41,
+      "usageRankDouble": 124,
+      "usagePercentSingle": 4.00064,
+      "usagePercentDouble": 0.44665
     },
     {
       "id": 130,
@@ -2323,10 +2323,10 @@
       "nameEn": "Gyarados",
       "baseSpeed": 81,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gyarados.png",
-      "usageRankSingle": 40,
-      "usageRankDouble": 167,
-      "usagePercentSingle": 4.08457,
-      "usagePercentDouble": 0.23397
+      "usageRankSingle": 61,
+      "usageRankDouble": 170,
+      "usagePercentSingle": 2.41113,
+      "usagePercentDouble": 0.23875
     }
   ],
   "82": [
@@ -2337,10 +2337,10 @@
       "nameEn": "Lycanroc-Midnight",
       "baseSpeed": 82,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/lycanroc-midnight.png",
-      "usageRankSingle": 281,
-      "usageRankDouble": 299,
-      "usagePercentSingle": 0.04133,
-      "usagePercentDouble": 0.01816
+      "usageRankSingle": 334,
+      "usageRankDouble": 314,
+      "usagePercentSingle": 0.00151,
+      "usagePercentDouble": 0.0165
     }
   ],
   "84": [
@@ -2351,10 +2351,10 @@
       "nameEn": "Gholdengo",
       "baseSpeed": 84,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gholdengo.png",
-      "usageRankSingle": 6,
+      "usageRankSingle": 4,
       "usageRankDouble": 10,
-      "usagePercentSingle": 18.85636,
-      "usagePercentDouble": 16.55466
+      "usagePercentSingle": 19.49908,
+      "usagePercentDouble": 15.23922
     },
     {
       "id": 711,
@@ -2363,10 +2363,10 @@
       "nameEn": "Gourgeist",
       "baseSpeed": 84,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gourgeist.png",
-      "usageRankSingle": 335,
-      "usageRankDouble": 328,
-      "usagePercentSingle": 0.00267,
-      "usagePercentDouble": 0.0053
+      "usageRankSingle": 331,
+      "usageRankDouble": 330,
+      "usagePercentSingle": 0.0022,
+      "usagePercentDouble": 0.00586
     }
   ],
   "85": [
@@ -2377,22 +2377,10 @@
       "nameEn": "Rillaboom",
       "baseSpeed": 85,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/rillaboom.png",
-      "usageRankSingle": 9,
+      "usageRankSingle": 14,
       "usageRankDouble": 1,
-      "usagePercentSingle": 13.98973,
-      "usagePercentDouble": 42.95905
-    },
-    {
-      "id": 876,
-      "formId": "indeedee-f",
-      "nameZh": "愛管侍 (雌性)",
-      "nameEn": "Indeedee-F",
-      "baseSpeed": 85,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/indeedee-f.png",
-      "usageRankSingle": 107,
-      "usageRankDouble": 5,
-      "usagePercentSingle": 0.94795,
-      "usagePercentDouble": 22.40543
+      "usagePercentSingle": 10.09,
+      "usagePercentDouble": 36.1317
     },
     {
       "id": 1018,
@@ -2401,10 +2389,22 @@
       "nameEn": "Archaludon",
       "baseSpeed": 85,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/archaludon.png",
-      "usageRankSingle": 5,
-      "usageRankDouble": 12,
-      "usagePercentSingle": 19.90158,
-      "usagePercentDouble": 13.36472
+      "usageRankSingle": 3,
+      "usageRankDouble": 5,
+      "usagePercentSingle": 21.92317,
+      "usagePercentDouble": 18.47614
+    },
+    {
+      "id": 876,
+      "formId": "indeedee-f",
+      "nameZh": "愛管侍 (雌性)",
+      "nameEn": "Indeedee-F",
+      "baseSpeed": 85,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/indeedee-f.png",
+      "usageRankSingle": 114,
+      "usageRankDouble": 6,
+      "usagePercentSingle": 0.78535,
+      "usagePercentDouble": 17.46166
     },
     {
       "id": 784,
@@ -2413,10 +2413,10 @@
       "nameEn": "Kommo-o",
       "baseSpeed": 85,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/kommoo.png",
-      "usageRankSingle": 192,
-      "usageRankDouble": 47,
-      "usagePercentSingle": 0.22129,
-      "usagePercentDouble": 2.71379
+      "usageRankSingle": 167,
+      "usageRankDouble": 33,
+      "usagePercentSingle": 0.28838,
+      "usagePercentDouble": 5.53631
     },
     {
       "id": 937,
@@ -2425,10 +2425,10 @@
       "nameEn": "Ceruledge",
       "baseSpeed": 85,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/ceruledge.png",
-      "usageRankSingle": 37,
-      "usageRankDouble": 52,
-      "usagePercentSingle": 4.45958,
-      "usagePercentDouble": 2.44574
+      "usageRankSingle": 47,
+      "usageRankDouble": 61,
+      "usagePercentSingle": 3.53873,
+      "usagePercentDouble": 1.689
     },
     {
       "id": 900,
@@ -2437,10 +2437,10 @@
       "nameEn": "Kleavor",
       "baseSpeed": 85,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/kleavor.png",
-      "usageRankSingle": 110,
-      "usageRankDouble": 87,
-      "usagePercentSingle": 0.92537,
-      "usagePercentDouble": 0.82019
+      "usageRankSingle": 97,
+      "usageRankDouble": 86,
+      "usagePercentSingle": 1.18465,
+      "usagePercentDouble": 0.89696
     },
     {
       "id": 503,
@@ -2449,10 +2449,10 @@
       "nameEn": "Samurott-Hisui",
       "baseSpeed": 85,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/samurott-hisui.png",
-      "usageRankSingle": 41,
-      "usageRankDouble": 101,
-      "usagePercentSingle": 4.06531,
-      "usagePercentDouble": 0.555
+      "usageRankSingle": 36,
+      "usageRankDouble": 104,
+      "usagePercentSingle": 4.87493,
+      "usagePercentDouble": 0.56238
     },
     {
       "id": 904,
@@ -2461,10 +2461,10 @@
       "nameEn": "Overqwil",
       "baseSpeed": 85,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/overqwil.png",
-      "usageRankSingle": 130,
-      "usageRankDouble": 111,
-      "usagePercentSingle": 0.54362,
-      "usagePercentDouble": 0.47873
+      "usageRankSingle": 139,
+      "usageRankDouble": 112,
+      "usagePercentSingle": 0.47378,
+      "usagePercentDouble": 0.52099
     },
     {
       "id": 914,
@@ -2473,22 +2473,10 @@
       "nameEn": "Quaquaval",
       "baseSpeed": 85,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/quaquaval.png",
-      "usageRankSingle": 167,
-      "usageRankDouble": 202,
-      "usagePercentSingle": 0.34237,
-      "usagePercentDouble": 0.14903
-    },
-    {
-      "id": 943,
-      "formId": "mabosstiff",
-      "nameZh": "獒教父",
-      "nameEn": "Mabosstiff",
-      "baseSpeed": 85,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/mabosstiff.png",
-      "usageRankSingle": 208,
-      "usageRankDouble": 241,
-      "usagePercentSingle": 0.17874,
-      "usagePercentDouble": 0.07069
+      "usageRankSingle": 130,
+      "usageRankDouble": 203,
+      "usagePercentSingle": 0.59479,
+      "usagePercentDouble": 0.15376
     },
     {
       "id": 454,
@@ -2497,10 +2485,22 @@
       "nameEn": "Toxicroak",
       "baseSpeed": 85,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/toxicroak.png",
-      "usageRankSingle": 306,
+      "usageRankSingle": 265,
       "usageRankDouble": 245,
-      "usagePercentSingle": 0.01979,
-      "usagePercentDouble": 0.0674
+      "usagePercentSingle": 0.04925,
+      "usagePercentDouble": 0.0826
+    },
+    {
+      "id": 943,
+      "formId": "mabosstiff",
+      "nameZh": "獒教父",
+      "nameEn": "Mabosstiff",
+      "baseSpeed": 85,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/mabosstiff.png",
+      "usageRankSingle": 255,
+      "usageRankDouble": 292,
+      "usagePercentSingle": 0.06775,
+      "usagePercentDouble": 0.03057
     },
     {
       "id": 214,
@@ -2509,10 +2509,10 @@
       "nameEn": "Heracross",
       "baseSpeed": 85,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/heracross.png",
-      "usageRankSingle": 291,
-      "usageRankDouble": 297,
-      "usagePercentSingle": 0.03312,
-      "usagePercentDouble": 0.01931
+      "usageRankSingle": 222,
+      "usageRankDouble": 315,
+      "usagePercentSingle": 0.12343,
+      "usagePercentDouble": 0.01586
     },
     {
       "id": 211,
@@ -2521,10 +2521,10 @@
       "nameEn": "Qwilfish",
       "baseSpeed": 85,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/qwilfish.png",
-      "usageRankSingle": 272,
-      "usageRankDouble": 319,
-      "usagePercentSingle": 0.04823,
-      "usagePercentDouble": 0.00929
+      "usageRankSingle": 310,
+      "usageRankDouble": 326,
+      "usagePercentSingle": 0.01336,
+      "usagePercentDouble": 0.00898
     },
     {
       "id": 127,
@@ -2533,10 +2533,10 @@
       "nameEn": "Pinsir",
       "baseSpeed": 85,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/pinsir.png",
-      "usageRankSingle": 311,
-      "usageRankDouble": 338,
-      "usagePercentSingle": 0.01751,
-      "usagePercentDouble": 0.00204
+      "usageRankSingle": 322,
+      "usageRankDouble": 334,
+      "usagePercentSingle": 0.00721,
+      "usagePercentDouble": 0.00326
     }
   ],
   "86": [
@@ -2547,10 +2547,10 @@
       "nameEn": "Glimmora",
       "baseSpeed": 86,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/glimmora.png",
-      "usageRankSingle": 14,
-      "usageRankDouble": 60,
-      "usagePercentSingle": 10.1179,
-      "usagePercentDouble": 1.77374
+      "usageRankSingle": 25,
+      "usageRankDouble": 48,
+      "usagePercentSingle": 6.34502,
+      "usagePercentDouble": 2.48508
     },
     {
       "id": 479,
@@ -2559,10 +2559,10 @@
       "nameEn": "Rotom-Wash",
       "baseSpeed": 86,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/rotom-wash.png",
-      "usageRankSingle": 28,
-      "usageRankDouble": 63,
-      "usagePercentSingle": 6.17458,
-      "usagePercentDouble": 1.5601
+      "usageRankSingle": 34,
+      "usageRankDouble": 69,
+      "usagePercentSingle": 5.08517,
+      "usagePercentDouble": 1.28453
     },
     {
       "id": 479,
@@ -2571,22 +2571,10 @@
       "nameEn": "Rotom-Heat",
       "baseSpeed": 86,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/rotom-heat.png",
-      "usageRankSingle": 54,
-      "usageRankDouble": 89,
-      "usagePercentSingle": 2.69344,
-      "usagePercentDouble": 0.80301
-    },
-    {
-      "id": 479,
-      "formId": "rotom-mow",
-      "nameZh": "洛托姆 (切割)",
-      "nameEn": "Rotom-Mow",
-      "baseSpeed": 86,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/rotom-mow.png",
-      "usageRankSingle": 205,
-      "usageRankDouble": 228,
-      "usagePercentSingle": 0.18342,
-      "usagePercentDouble": 0.09768
+      "usageRankSingle": 55,
+      "usageRankDouble": 70,
+      "usagePercentSingle": 2.96439,
+      "usagePercentDouble": 1.25611
     },
     {
       "id": 479,
@@ -2595,10 +2583,22 @@
       "nameEn": "Rotom-Frost",
       "baseSpeed": 86,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/rotom-frost.png",
-      "usageRankSingle": 280,
-      "usageRankDouble": 249,
-      "usagePercentSingle": 0.04214,
-      "usagePercentDouble": 0.06115
+      "usageRankSingle": 252,
+      "usageRankDouble": 231,
+      "usagePercentSingle": 0.07422,
+      "usagePercentDouble": 0.10364
+    },
+    {
+      "id": 479,
+      "formId": "rotom-mow",
+      "nameZh": "洛托姆 (切割)",
+      "nameEn": "Rotom-Mow",
+      "baseSpeed": 86,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/rotom-mow.png",
+      "usageRankSingle": 199,
+      "usageRankDouble": 242,
+      "usagePercentSingle": 0.17678,
+      "usagePercentDouble": 0.0863
     },
     {
       "id": 479,
@@ -2607,10 +2607,10 @@
       "nameEn": "Rotom-Fan",
       "baseSpeed": 86,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/rotom-fan.png",
-      "usageRankSingle": 300,
-      "usageRankDouble": 318,
-      "usagePercentSingle": 0.02225,
-      "usagePercentDouble": 0.00942
+      "usageRankSingle": 312,
+      "usageRankDouble": 313,
+      "usagePercentSingle": 0.0127,
+      "usagePercentDouble": 0.01688
     }
   ],
   "87": [
@@ -2621,10 +2621,10 @@
       "nameEn": "Baxcalibur-Mega",
       "baseSpeed": 87,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/baxcalibur-mega.png",
-      "usageRankSingle": 22,
-      "usageRankDouble": 37,
-      "usagePercentSingle": 7.57553,
-      "usagePercentDouble": 4.11304
+      "usageRankSingle": 40,
+      "usageRankDouble": 66,
+      "usagePercentSingle": 4.06987,
+      "usagePercentDouble": 1.50084
     },
     {
       "id": 998,
@@ -2634,9 +2634,9 @@
       "baseSpeed": 87,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/baxcalibur.png",
       "usageRankSingle": 18,
-      "usageRankDouble": 94,
-      "usagePercentSingle": 8.38569,
-      "usagePercentDouble": 0.73294
+      "usageRankDouble": 123,
+      "usagePercentSingle": 9.31035,
+      "usagePercentDouble": 0.44905
     }
   ],
   "88": [
@@ -2647,10 +2647,10 @@
       "nameEn": "Excadrill",
       "baseSpeed": 88,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/excadrill.png",
-      "usageRankSingle": 56,
-      "usageRankDouble": 31,
-      "usagePercentSingle": 2.58823,
-      "usagePercentDouble": 6.01596
+      "usageRankSingle": 78,
+      "usageRankDouble": 29,
+      "usagePercentSingle": 1.91328,
+      "usagePercentDouble": 6.48037
     },
     {
       "id": 687,
@@ -2659,10 +2659,10 @@
       "nameEn": "Malamar-Mega",
       "baseSpeed": 88,
       "sprite": "https://play.pokemonshowdown.com/sprites/ani/malamar-mega.gif",
-      "usageRankSingle": 276,
-      "usageRankDouble": 128,
-      "usagePercentSingle": 0.0435,
-      "usagePercentDouble": 0.34594
+      "usageRankSingle": 279,
+      "usageRankDouble": 145,
+      "usagePercentSingle": 0.03618,
+      "usagePercentDouble": 0.32068
     },
     {
       "id": 689,
@@ -2671,10 +2671,10 @@
       "nameEn": "Barbaracle-Mega",
       "baseSpeed": 88,
       "sprite": "https://play.pokemonshowdown.com/sprites/ani/barbaracle-mega.gif",
-      "usageRankSingle": 209,
-      "usageRankDouble": 254,
-      "usagePercentSingle": 0.17488,
-      "usagePercentDouble": 0.05343
+      "usageRankSingle": 147,
+      "usageRankDouble": 219,
+      "usagePercentSingle": 0.41266,
+      "usagePercentDouble": 0.11994
     }
   ],
   "89": [
@@ -2685,10 +2685,10 @@
       "nameEn": "Vivillon",
       "baseSpeed": 89,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/vivillon.png",
-      "usageRankSingle": 189,
-      "usageRankDouble": 71,
-      "usagePercentSingle": 0.22731,
-      "usagePercentDouble": 1.1805
+      "usageRankSingle": 146,
+      "usageRankDouble": 63,
+      "usagePercentSingle": 0.43351,
+      "usagePercentDouble": 1.68345
     }
   ],
   "90": [
@@ -2699,10 +2699,10 @@
       "nameEn": "Arcanine-Hisui",
       "baseSpeed": 90,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/arcanine-hisui.png",
-      "usageRankSingle": 89,
-      "usageRankDouble": 15,
-      "usagePercentSingle": 1.32708,
-      "usagePercentDouble": 10.94811
+      "usageRankSingle": 101,
+      "usageRankDouble": 30,
+      "usagePercentSingle": 1.09294,
+      "usagePercentDouble": 6.27931
     },
     {
       "id": 979,
@@ -2711,22 +2711,10 @@
       "nameEn": "Annihilape",
       "baseSpeed": 90,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/annihilape.png",
-      "usageRankSingle": 74,
-      "usageRankDouble": 43,
-      "usagePercentSingle": 1.66352,
-      "usagePercentDouble": 3.20813
-    },
-    {
-      "id": 115,
-      "formId": "kangaskhan",
-      "nameZh": "袋獸",
-      "nameEn": "Kangaskhan",
-      "baseSpeed": 90,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/kangaskhan.png",
-      "usageRankSingle": 290,
-      "usageRankDouble": 133,
-      "usagePercentSingle": 0.03535,
-      "usagePercentDouble": 0.31554
+      "usageRankSingle": 90,
+      "usageRankDouble": 42,
+      "usagePercentSingle": 1.38087,
+      "usagePercentDouble": 4.01033
     },
     {
       "id": 609,
@@ -2735,10 +2723,22 @@
       "nameEn": "Chandelure-Mega",
       "baseSpeed": 90,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/chandelure-mega.png",
-      "usageRankSingle": 137,
-      "usageRankDouble": 135,
-      "usagePercentSingle": 0.4814,
-      "usagePercentDouble": 0.31159
+      "usageRankSingle": 165,
+      "usageRankDouble": 130,
+      "usagePercentSingle": 0.29734,
+      "usagePercentDouble": 0.4264
+    },
+    {
+      "id": 115,
+      "formId": "kangaskhan",
+      "nameZh": "袋獸",
+      "nameEn": "Kangaskhan",
+      "baseSpeed": 90,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/kangaskhan.png",
+      "usageRankSingle": 214,
+      "usageRankDouble": 137,
+      "usagePercentSingle": 0.14713,
+      "usagePercentDouble": 0.35275
     },
     {
       "id": 122,
@@ -2747,22 +2747,10 @@
       "nameEn": "Mr. Mime",
       "baseSpeed": 90,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/mrmime.png",
-      "usageRankSingle": 285,
-      "usageRankDouble": 179,
-      "usagePercentSingle": 0.03886,
-      "usagePercentDouble": 0.20534
-    },
-    {
-      "id": 828,
-      "formId": "thievul",
-      "nameZh": "狐大盜",
-      "nameEn": "Thievul",
-      "baseSpeed": 90,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/thievul.png",
-      "usageRankSingle": 278,
-      "usageRankDouble": 207,
-      "usagePercentSingle": 0.04251,
-      "usagePercentDouble": 0.13411
+      "usageRankSingle": 301,
+      "usageRankDouble": 194,
+      "usagePercentSingle": 0.02055,
+      "usagePercentDouble": 0.17652
     },
     {
       "id": 448,
@@ -2771,10 +2759,10 @@
       "nameEn": "Lucario",
       "baseSpeed": 90,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/lucario.png",
-      "usageRankSingle": 216,
-      "usageRankDouble": 225,
-      "usagePercentSingle": 0.15501,
-      "usagePercentDouble": 0.09897
+      "usageRankSingle": 269,
+      "usageRankDouble": 205,
+      "usagePercentSingle": 0.04629,
+      "usagePercentDouble": 0.14403
     },
     {
       "id": 25,
@@ -2783,10 +2771,22 @@
       "nameEn": "Pikachu",
       "baseSpeed": 90,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/pikachu.png",
-      "usageRankSingle": 219,
-      "usageRankDouble": 242,
-      "usagePercentSingle": 0.14738,
-      "usagePercentDouble": 0.06966
+      "usageRankSingle": 217,
+      "usageRankDouble": 248,
+      "usagePercentSingle": 0.13733,
+      "usagePercentDouble": 0.07935
+    },
+    {
+      "id": 828,
+      "formId": "thievul",
+      "nameZh": "狐大盜",
+      "nameEn": "Thievul",
+      "baseSpeed": 90,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/thievul.png",
+      "usageRankSingle": 314,
+      "usageRankDouble": 252,
+      "usagePercentSingle": 0.01188,
+      "usagePercentDouble": 0.07014
     },
     {
       "id": 407,
@@ -2795,10 +2795,10 @@
       "nameEn": "Roserade",
       "baseSpeed": 90,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/roserade.png",
-      "usageRankSingle": 232,
-      "usageRankDouble": 277,
-      "usagePercentSingle": 0.11102,
-      "usagePercentDouble": 0.03594
+      "usageRankSingle": 201,
+      "usageRankDouble": 309,
+      "usagePercentSingle": 0.17283,
+      "usagePercentDouble": 0.01945
     }
   ],
   "91": [
@@ -2809,10 +2809,10 @@
       "nameEn": "Rotom",
       "baseSpeed": 91,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/rotom.png",
-      "usageRankSingle": 333,
-      "usageRankDouble": 317,
-      "usagePercentSingle": 0.00386,
-      "usagePercentDouble": 0.00968
+      "usageRankSingle": 338,
+      "usageRankDouble": 295,
+      "usagePercentSingle": 0.00082,
+      "usagePercentDouble": 0.02873
     }
   ],
   "92": [
@@ -2823,10 +2823,10 @@
       "nameEn": "Garchomp-Mega",
       "baseSpeed": 92,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/garchomp-mega.png",
-      "usageRankSingle": 94,
-      "usageRankDouble": 114,
-      "usagePercentSingle": 1.18931,
-      "usagePercentDouble": 0.45573
+      "usageRankSingle": 108,
+      "usageRankDouble": 87,
+      "usagePercentSingle": 0.98014,
+      "usagePercentDouble": 0.86558
     },
     {
       "id": 553,
@@ -2835,10 +2835,10 @@
       "nameEn": "Krookodile",
       "baseSpeed": 92,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/krookodile.png",
-      "usageRankSingle": 160,
+      "usageRankSingle": 175,
       "usageRankDouble": 144,
-      "usagePercentSingle": 0.3896,
-      "usagePercentDouble": 0.2805
+      "usagePercentSingle": 0.24828,
+      "usagePercentDouble": 0.32367
     },
     {
       "id": 931,
@@ -2847,10 +2847,10 @@
       "nameEn": "Squawkabilly",
       "baseSpeed": 92,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/squawkabilly.png",
-      "usageRankSingle": 248,
-      "usageRankDouble": 172,
-      "usagePercentSingle": 0.07909,
-      "usagePercentDouble": 0.22315
+      "usageRankSingle": 275,
+      "usageRankDouble": 198,
+      "usagePercentSingle": 0.04211,
+      "usagePercentDouble": 0.16337
     },
     {
       "id": 670,
@@ -2859,10 +2859,10 @@
       "nameEn": "Floette-Eternal",
       "baseSpeed": 92,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/floette-eternal.png",
-      "usageRankSingle": 196,
-      "usageRankDouble": 206,
-      "usagePercentSingle": 0.21701,
-      "usagePercentDouble": 0.14208
+      "usageRankSingle": 187,
+      "usageRankDouble": 207,
+      "usagePercentSingle": 0.22174,
+      "usagePercentDouble": 0.13354
     },
     {
       "id": 931,
@@ -2909,10 +2909,10 @@
       "nameEn": "Tinkaton",
       "baseSpeed": 94,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/tinkaton.png",
-      "usageRankSingle": 115,
-      "usageRankDouble": 102,
-      "usagePercentSingle": 0.73968,
-      "usagePercentDouble": 0.54196
+      "usageRankSingle": 89,
+      "usageRankDouble": 117,
+      "usagePercentSingle": 1.40416,
+      "usagePercentDouble": 0.48422
     }
   ],
   "95": [
@@ -2923,10 +2923,10 @@
       "nameEn": "Indeedee",
       "baseSpeed": 95,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/indeedee.png",
-      "usageRankSingle": 21,
-      "usageRankDouble": 25,
-      "usagePercentSingle": 7.65226,
-      "usagePercentDouble": 7.05024
+      "usageRankSingle": 15,
+      "usageRankDouble": 24,
+      "usagePercentSingle": 10.0213,
+      "usagePercentDouble": 7.57057
     },
     {
       "id": 157,
@@ -2935,22 +2935,10 @@
       "nameEn": "Typhlosion-Hisui",
       "baseSpeed": 95,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/typhlosion-hisui.png",
-      "usageRankSingle": 165,
-      "usageRankDouble": 72,
-      "usagePercentSingle": 0.36096,
-      "usagePercentDouble": 1.13358
-    },
-    {
-      "id": 59,
-      "formId": "arcanine",
-      "nameZh": "風速狗",
-      "nameEn": "Arcanine",
-      "baseSpeed": 95,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/arcanine.png",
-      "usageRankSingle": 126,
-      "usageRankDouble": 146,
-      "usagePercentSingle": 0.63559,
-      "usagePercentDouble": 0.27452
+      "usageRankSingle": 198,
+      "usageRankDouble": 73,
+      "usagePercentSingle": 0.17854,
+      "usagePercentDouble": 1.17148
     },
     {
       "id": 472,
@@ -2959,22 +2947,22 @@
       "nameEn": "Gliscor",
       "baseSpeed": 95,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gliscor.png",
-      "usageRankSingle": 193,
-      "usageRankDouble": 166,
-      "usagePercentSingle": 0.22072,
-      "usagePercentDouble": 0.23415
+      "usageRankSingle": 107,
+      "usageRankDouble": 82,
+      "usagePercentSingle": 1.00928,
+      "usagePercentDouble": 0.96313
     },
     {
-      "id": 229,
-      "formId": "houndoom",
-      "nameZh": "黑魯加",
-      "nameEn": "Houndoom",
+      "id": 59,
+      "formId": "arcanine",
+      "nameZh": "風速狗",
+      "nameEn": "Arcanine",
       "baseSpeed": 95,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/houndoom.png",
-      "usageRankSingle": 288,
-      "usageRankDouble": 276,
-      "usagePercentSingle": 0.03724,
-      "usagePercentDouble": 0.03623
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/arcanine.png",
+      "usageRankSingle": 190,
+      "usageRankDouble": 187,
+      "usagePercentSingle": 0.2111,
+      "usagePercentDouble": 0.1916
     },
     {
       "id": 470,
@@ -2983,10 +2971,22 @@
       "nameEn": "Leafeon",
       "baseSpeed": 95,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/leafeon.png",
-      "usageRankSingle": 201,
-      "usageRankDouble": 282,
-      "usagePercentSingle": 0.19369,
-      "usagePercentDouble": 0.03346
+      "usageRankSingle": 237,
+      "usageRankDouble": 263,
+      "usagePercentSingle": 0.10072,
+      "usagePercentDouble": 0.05814
+    },
+    {
+      "id": 229,
+      "formId": "houndoom",
+      "nameZh": "黑魯加",
+      "nameEn": "Houndoom",
+      "baseSpeed": 95,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/houndoom.png",
+      "usageRankSingle": 225,
+      "usageRankDouble": 298,
+      "usagePercentSingle": 0.12196,
+      "usagePercentDouble": 0.02529
     },
     {
       "id": 319,
@@ -2995,10 +2995,10 @@
       "nameEn": "Sharpedo",
       "baseSpeed": 95,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/sharpedo.png",
-      "usageRankSingle": 133,
-      "usageRankDouble": 310,
-      "usagePercentSingle": 0.52423,
-      "usagePercentDouble": 0.01191
+      "usageRankSingle": 189,
+      "usageRankDouble": 303,
+      "usagePercentSingle": 0.22044,
+      "usagePercentDouble": 0.02276
     }
   ],
   "96": [
@@ -3009,10 +3009,10 @@
       "nameEn": "Mimikyu",
       "baseSpeed": 96,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/mimikyu.png",
-      "usageRankSingle": 10,
-      "usageRankDouble": 117,
-      "usagePercentSingle": 12.89123,
-      "usagePercentDouble": 0.42497
+      "usageRankSingle": 5,
+      "usageRankDouble": 101,
+      "usagePercentSingle": 18.39543,
+      "usagePercentDouble": 0.61051
     }
   ],
   "97": [
@@ -3023,10 +3023,10 @@
       "nameEn": "Morpeko",
       "baseSpeed": 97,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/morpeko.png",
-      "usageRankSingle": 227,
-      "usageRankDouble": 262,
-      "usagePercentSingle": 0.11885,
-      "usagePercentDouble": 0.04616
+      "usageRankSingle": 183,
+      "usageRankDouble": 270,
+      "usagePercentSingle": 0.23365,
+      "usagePercentDouble": 0.05021
     }
   ],
   "98": [
@@ -3037,10 +3037,10 @@
       "nameEn": "Hydreigon",
       "baseSpeed": 98,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/hydreigon.png",
-      "usageRankSingle": 35,
+      "usageRankSingle": 38,
       "usageRankDouble": 59,
-      "usagePercentSingle": 4.56548,
-      "usagePercentDouble": 1.83968
+      "usagePercentSingle": 4.55515,
+      "usagePercentDouble": 1.79558
     }
   ],
   "99": [
@@ -3051,10 +3051,10 @@
       "nameEn": "Gourgeist-Small",
       "baseSpeed": 99,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gourgeist-small.png",
-      "usageRankSingle": 294,
-      "usageRankDouble": 320,
-      "usagePercentSingle": 0.03259,
-      "usagePercentDouble": 0.00803
+      "usageRankSingle": 288,
+      "usageRankDouble": 291,
+      "usagePercentSingle": 0.02805,
+      "usagePercentDouble": 0.03095
     }
   ],
   "100": [
@@ -3065,22 +3065,10 @@
       "nameEn": "Charizard-Mega-Y",
       "baseSpeed": 100,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/charizard-megay.png",
-      "usageRankSingle": 33,
-      "usageRankDouble": 16,
-      "usagePercentSingle": 4.63655,
-      "usagePercentDouble": 9.51345
-    },
-    {
-      "id": 282,
-      "formId": "gardevoir-mega",
-      "nameZh": "超級沙奈朵",
-      "nameEn": "Gardevoir-Mega",
-      "baseSpeed": 100,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gardevoir-mega.png",
-      "usageRankSingle": 139,
-      "usageRankDouble": 17,
-      "usagePercentSingle": 0.47449,
-      "usagePercentDouble": 8.96831
+      "usageRankSingle": 16,
+      "usageRankDouble": 8,
+      "usagePercentSingle": 9.80221,
+      "usagePercentDouble": 16.01261
     },
     {
       "id": 637,
@@ -3089,10 +3077,22 @@
       "nameEn": "Volcarona",
       "baseSpeed": 100,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/volcarona.png",
-      "usageRankSingle": 27,
-      "usageRankDouble": 21,
-      "usagePercentSingle": 6.48998,
-      "usagePercentDouble": 8.19782
+      "usageRankSingle": 29,
+      "usageRankDouble": 17,
+      "usagePercentSingle": 5.77347,
+      "usagePercentDouble": 11.42972
+    },
+    {
+      "id": 282,
+      "formId": "gardevoir-mega",
+      "nameZh": "超級沙奈朵",
+      "nameEn": "Gardevoir-Mega",
+      "baseSpeed": 100,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gardevoir-mega.png",
+      "usageRankSingle": 111,
+      "usageRankDouble": 27,
+      "usagePercentSingle": 0.80425,
+      "usagePercentDouble": 6.85955
     },
     {
       "id": 149,
@@ -3101,10 +3101,10 @@
       "nameEn": "Dragonite-Mega",
       "baseSpeed": 100,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/dragonite-mega.png",
-      "usageRankSingle": 60,
-      "usageRankDouble": 48,
-      "usagePercentSingle": 2.37601,
-      "usagePercentDouble": 2.71224
+      "usageRankSingle": 21,
+      "usageRankDouble": 43,
+      "usagePercentSingle": 6.89854,
+      "usagePercentDouble": 3.97339
     },
     {
       "id": 257,
@@ -3113,34 +3113,10 @@
       "nameEn": "Blaziken-Mega",
       "baseSpeed": 100,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/blaziken-mega.png",
-      "usageRankSingle": 31,
-      "usageRankDouble": 66,
-      "usagePercentSingle": 5.46979,
-      "usagePercentDouble": 1.38375
-    },
-    {
-      "id": 398,
-      "formId": "staraptor",
-      "nameZh": "姆克鷹",
-      "nameEn": "Staraptor",
-      "baseSpeed": 100,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/staraptor.png",
-      "usageRankSingle": 102,
-      "usageRankDouble": 70,
-      "usagePercentSingle": 1.05382,
-      "usagePercentDouble": 1.18198
-    },
-    {
-      "id": 964,
-      "formId": "palafin",
-      "nameZh": "海豚俠",
-      "nameEn": "Palafin",
-      "baseSpeed": 100,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/palafin.png",
-      "usageRankSingle": 88,
-      "usageRankDouble": 100,
-      "usagePercentSingle": 1.34538,
-      "usagePercentDouble": 0.57708
+      "usageRankSingle": 37,
+      "usageRankDouble": 64,
+      "usagePercentSingle": 4.69736,
+      "usagePercentDouble": 1.67565
     },
     {
       "id": 6,
@@ -3149,34 +3125,22 @@
       "nameEn": "Charizard-Mega-X",
       "baseSpeed": 100,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/charizard-megax.png",
-      "usageRankSingle": 71,
-      "usageRankDouble": 113,
-      "usagePercentSingle": 1.72143,
-      "usagePercentDouble": 0.46843
+      "usageRankSingle": 48,
+      "usageRankDouble": 94,
+      "usagePercentSingle": 3.35685,
+      "usagePercentDouble": 0.75321
     },
     {
-      "id": 373,
-      "formId": "salamence",
-      "nameZh": "暴飛龍",
-      "nameEn": "Salamence",
+      "id": 398,
+      "formId": "staraptor",
+      "nameZh": "姆克鷹",
+      "nameEn": "Staraptor",
       "baseSpeed": 100,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/salamence.png",
-      "usageRankSingle": 111,
-      "usageRankDouble": 122,
-      "usagePercentSingle": 0.90718,
-      "usagePercentDouble": 0.39249
-    },
-    {
-      "id": 115,
-      "formId": "kangaskhan-mega",
-      "nameZh": "超級袋獸",
-      "nameEn": "Kangaskhan-Mega",
-      "baseSpeed": 100,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/kangaskhan-mega.png",
-      "usageRankSingle": 132,
-      "usageRankDouble": 141,
-      "usagePercentSingle": 0.53824,
-      "usagePercentDouble": 0.29175
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/staraptor.png",
+      "usageRankSingle": 126,
+      "usageRankDouble": 97,
+      "usagePercentSingle": 0.65139,
+      "usagePercentDouble": 0.71863
     },
     {
       "id": 38,
@@ -3185,22 +3149,46 @@
       "nameEn": "Ninetales",
       "baseSpeed": 100,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/ninetales.png",
-      "usageRankSingle": 245,
-      "usageRankDouble": 148,
-      "usagePercentSingle": 0.08131,
-      "usagePercentDouble": 0.27328
+      "usageRankSingle": 219,
+      "usageRankDouble": 107,
+      "usagePercentSingle": 0.13266,
+      "usagePercentDouble": 0.54153
     },
     {
-      "id": 362,
-      "formId": "glalie-mega",
-      "nameZh": "超級冰鬼護",
-      "nameEn": "Glalie-Mega",
+      "id": 115,
+      "formId": "kangaskhan-mega",
+      "nameZh": "超級袋獸",
+      "nameEn": "Kangaskhan-Mega",
       "baseSpeed": 100,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/glalie-mega.png",
-      "usageRankSingle": 141,
-      "usageRankDouble": 191,
-      "usagePercentSingle": 0.46014,
-      "usagePercentDouble": 0.17678
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/kangaskhan-mega.png",
+      "usageRankSingle": 94,
+      "usageRankDouble": 110,
+      "usagePercentSingle": 1.25193,
+      "usagePercentDouble": 0.53556
+    },
+    {
+      "id": 964,
+      "formId": "palafin",
+      "nameZh": "海豚俠",
+      "nameEn": "Palafin",
+      "baseSpeed": 100,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/palafin.png",
+      "usageRankSingle": 91,
+      "usageRankDouble": 125,
+      "usagePercentSingle": 1.33051,
+      "usagePercentDouble": 0.44584
+    },
+    {
+      "id": 373,
+      "formId": "salamence",
+      "nameZh": "暴飛龍",
+      "nameEn": "Salamence",
+      "baseSpeed": 100,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/salamence.png",
+      "usageRankSingle": 116,
+      "usageRankDouble": 161,
+      "usagePercentSingle": 0.77642,
+      "usagePercentDouble": 0.26555
     },
     {
       "id": 128,
@@ -3209,34 +3197,22 @@
       "nameEn": "Tauros-Paldea-Aqua",
       "baseSpeed": 100,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/tauros-paldeaaqua.png",
-      "usageRankSingle": 259,
-      "usageRankDouble": 196,
-      "usagePercentSingle": 0.06234,
-      "usagePercentDouble": 0.16561
+      "usageRankSingle": 289,
+      "usageRankDouble": 199,
+      "usagePercentSingle": 0.02714,
+      "usagePercentDouble": 0.16302
     },
     {
-      "id": 128,
-      "formId": "tauros-paldea-blaze",
-      "nameZh": "肯泰羅 (帕底亞火熾種)",
-      "nameEn": "Tauros-Paldea-Blaze",
+      "id": 362,
+      "formId": "glalie-mega",
+      "nameZh": "超級冰鬼護",
+      "nameEn": "Glalie-Mega",
       "baseSpeed": 100,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/tauros-paldeablaze.png",
-      "usageRankSingle": 134,
-      "usageRankDouble": 223,
-      "usagePercentSingle": 0.5234,
-      "usagePercentDouble": 0.09934
-    },
-    {
-      "id": 157,
-      "formId": "typhlosion",
-      "nameZh": "火爆獸",
-      "nameEn": "Typhlosion",
-      "baseSpeed": 100,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/typhlosion.png",
-      "usageRankSingle": 238,
-      "usageRankDouble": 239,
-      "usagePercentSingle": 0.09484,
-      "usagePercentDouble": 0.07331
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/glalie-mega.png",
+      "usageRankSingle": 179,
+      "usageRankDouble": 216,
+      "usagePercentSingle": 0.2413,
+      "usagePercentDouble": 0.12317
     },
     {
       "id": 870,
@@ -3245,10 +3221,10 @@
       "nameEn": "Falinks-Mega",
       "baseSpeed": 100,
       "sprite": "https://play.pokemonshowdown.com/sprites/ani/falinks-mega.gif",
-      "usageRankSingle": 202,
-      "usageRankDouble": 240,
-      "usagePercentSingle": 0.18954,
-      "usagePercentDouble": 0.07253
+      "usageRankSingle": 223,
+      "usageRankDouble": 223,
+      "usagePercentSingle": 0.12246,
+      "usagePercentDouble": 0.11164
     },
     {
       "id": 6,
@@ -3257,10 +3233,34 @@
       "nameEn": "Charizard",
       "baseSpeed": 100,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/charizard.png",
-      "usageRankSingle": 275,
-      "usageRankDouble": 251,
-      "usagePercentSingle": 0.04364,
-      "usagePercentDouble": 0.05528
+      "usageRankSingle": 274,
+      "usageRankDouble": 233,
+      "usagePercentSingle": 0.04282,
+      "usagePercentDouble": 0.10187
+    },
+    {
+      "id": 157,
+      "formId": "typhlosion",
+      "nameZh": "火爆獸",
+      "nameEn": "Typhlosion",
+      "baseSpeed": 100,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/typhlosion.png",
+      "usageRankSingle": 242,
+      "usageRankDouble": 236,
+      "usagePercentSingle": 0.09571,
+      "usagePercentDouble": 0.09466
+    },
+    {
+      "id": 128,
+      "formId": "tauros-paldea-blaze",
+      "nameZh": "肯泰羅 (帕底亞火熾種)",
+      "nameEn": "Tauros-Paldea-Blaze",
+      "baseSpeed": 100,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/tauros-paldeablaze.png",
+      "usageRankSingle": 182,
+      "usageRankDouble": 237,
+      "usagePercentSingle": 0.23428,
+      "usagePercentDouble": 0.09383
     },
     {
       "id": 308,
@@ -3269,10 +3269,10 @@
       "nameEn": "Medicham-Mega",
       "baseSpeed": 100,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/medicham-mega.png",
-      "usageRankSingle": 225,
-      "usageRankDouble": 255,
-      "usagePercentSingle": 0.12102,
-      "usagePercentDouble": 0.05288
+      "usageRankSingle": 211,
+      "usageRankDouble": 241,
+      "usagePercentSingle": 0.15086,
+      "usagePercentDouble": 0.08893
     },
     {
       "id": 128,
@@ -3281,10 +3281,10 @@
       "nameEn": "Tauros-Paldea-Combat",
       "baseSpeed": 100,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/tauros-paldeacombat.png",
-      "usageRankSingle": 340,
-      "usageRankDouble": 331,
-      "usagePercentSingle": 0.00124,
-      "usagePercentDouble": 0.00437
+      "usageRankSingle": 333,
+      "usageRankDouble": 328,
+      "usagePercentSingle": 0.00156,
+      "usagePercentDouble": 0.00708
     }
   ],
   "101": [
@@ -3295,10 +3295,10 @@
       "nameEn": "Glimmora-Mega",
       "baseSpeed": 101,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/glimmora-mega.png",
-      "usageRankSingle": 93,
-      "usageRankDouble": 55,
-      "usagePercentSingle": 1.20884,
-      "usagePercentDouble": 2.29243
+      "usageRankSingle": 72,
+      "usageRankDouble": 52,
+      "usagePercentSingle": 2.1294,
+      "usagePercentDouble": 2.21499
     },
     {
       "id": 702,
@@ -3307,10 +3307,10 @@
       "nameEn": "Dedenne",
       "baseSpeed": 101,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/dedenne.png",
-      "usageRankSingle": 271,
-      "usageRankDouble": 293,
-      "usagePercentSingle": 0.04975,
-      "usagePercentDouble": 0.02209
+      "usageRankSingle": 304,
+      "usageRankDouble": 268,
+      "usagePercentSingle": 0.02019,
+      "usagePercentDouble": 0.05239
     },
     {
       "id": 516,
@@ -3319,22 +3319,10 @@
       "nameEn": "Simipour",
       "baseSpeed": 101,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/simipour.png",
-      "usageRankSingle": 279,
-      "usageRankDouble": 309,
-      "usagePercentSingle": 0.0423,
-      "usagePercentDouble": 0.012
-    },
-    {
-      "id": 512,
-      "formId": "simisage",
-      "nameZh": "花椰猿",
-      "nameEn": "Simisage",
-      "baseSpeed": 101,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/simisage.png",
-      "usageRankSingle": 330,
-      "usageRankDouble": 322,
-      "usagePercentSingle": 0.00639,
-      "usagePercentDouble": 0.00684
+      "usageRankSingle": 315,
+      "usageRankDouble": 300,
+      "usagePercentSingle": 0.01121,
+      "usagePercentDouble": 0.02377
     },
     {
       "id": 514,
@@ -3343,10 +3331,22 @@
       "nameEn": "Simisear",
       "baseSpeed": 101,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/simisear.png",
-      "usageRankSingle": 297,
-      "usageRankDouble": 326,
-      "usagePercentSingle": 0.02485,
-      "usagePercentDouble": 0.00566
+      "usageRankSingle": 298,
+      "usageRankDouble": 320,
+      "usagePercentSingle": 0.0209,
+      "usagePercentDouble": 0.01102
+    },
+    {
+      "id": 512,
+      "formId": "simisage",
+      "nameZh": "花椰猿",
+      "nameEn": "Simisage",
+      "baseSpeed": 101,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/simisage.png",
+      "usageRankSingle": 291,
+      "usageRankDouble": 329,
+      "usagePercentSingle": 0.02542,
+      "usagePercentDouble": 0.00628
     },
     {
       "id": 18,
@@ -3355,25 +3355,13 @@
       "nameEn": "Pidgeot",
       "baseSpeed": 101,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/pidgeot.png",
-      "usageRankSingle": 339,
-      "usageRankDouble": 336,
-      "usagePercentSingle": 0.00127,
-      "usagePercentDouble": 0.0028
+      "usageRankSingle": 340,
+      "usageRankDouble": 338,
+      "usagePercentSingle": 0.00004,
+      "usagePercentDouble": 0.00204
     }
   ],
   "102": [
-    {
-      "id": 670,
-      "formId": "floette-mega",
-      "nameZh": "超級花葉蒂",
-      "nameEn": "Floette-Mega",
-      "baseSpeed": 102,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/floette-mega.png",
-      "usageRankSingle": 53,
-      "usageRankDouble": 20,
-      "usagePercentSingle": 2.71083,
-      "usagePercentDouble": 8.54669
-    },
     {
       "id": 445,
       "formId": "garchomp",
@@ -3381,10 +3369,22 @@
       "nameEn": "Garchomp",
       "baseSpeed": 102,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/garchomp.png",
-      "usageRankSingle": 4,
-      "usageRankDouble": 23,
-      "usagePercentSingle": 21.3895,
-      "usagePercentDouble": 7.89306
+      "usageRankSingle": 2,
+      "usageRankDouble": 12,
+      "usagePercentSingle": 27.40956,
+      "usagePercentDouble": 14.3653
+    },
+    {
+      "id": 670,
+      "formId": "floette-mega",
+      "nameZh": "超級花葉蒂",
+      "nameEn": "Floette-Mega",
+      "baseSpeed": 102,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/floette-mega.png",
+      "usageRankSingle": 20,
+      "usageRankDouble": 19,
+      "usagePercentSingle": 7.04334,
+      "usagePercentDouble": 9.15421
     },
     {
       "id": 676,
@@ -3394,9 +3394,9 @@
       "baseSpeed": 102,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/furfrou.png",
       "usageRankSingle": 321,
-      "usageRankDouble": 332,
-      "usagePercentSingle": 0.01114,
-      "usagePercentDouble": 0.0043
+      "usageRankDouble": 322,
+      "usagePercentSingle": 0.00765,
+      "usagePercentDouble": 0.01074
     }
   ],
   "103": [
@@ -3407,10 +3407,10 @@
       "nameEn": "Excadrill-Mega",
       "baseSpeed": 103,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/excadrill-mega.png",
-      "usageRankSingle": 244,
-      "usageRankDouble": 199,
-      "usagePercentSingle": 0.08199,
-      "usagePercentDouble": 0.15647
+      "usageRankSingle": 157,
+      "usageRankDouble": 185,
+      "usagePercentSingle": 0.34014,
+      "usagePercentDouble": 0.19736
     },
     {
       "id": 587,
@@ -3419,25 +3419,13 @@
       "nameEn": "Emolga",
       "baseSpeed": 103,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/emolga.png",
-      "usageRankSingle": 323,
-      "usageRankDouble": 291,
-      "usagePercentSingle": 0.01044,
-      "usagePercentDouble": 0.02456
+      "usageRankSingle": 299,
+      "usageRankDouble": 288,
+      "usagePercentSingle": 0.02081,
+      "usagePercentDouble": 0.03314
     }
   ],
   "104": [
-    {
-      "id": 655,
-      "formId": "delphox",
-      "nameZh": "妖火紅狐",
-      "nameEn": "Delphox",
-      "baseSpeed": 104,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/delphox.png",
-      "usageRankSingle": 295,
-      "usageRankDouble": 158,
-      "usagePercentSingle": 0.03147,
-      "usagePercentDouble": 0.24302
-    },
     {
       "id": 678,
       "formId": "meowstic",
@@ -3445,25 +3433,25 @@
       "nameEn": "Meowstic",
       "baseSpeed": 104,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/meowstic.png",
-      "usageRankSingle": 129,
-      "usageRankDouble": 169,
-      "usagePercentSingle": 0.54363,
-      "usagePercentDouble": 0.23277
+      "usageRankSingle": 153,
+      "usageRankDouble": 155,
+      "usagePercentSingle": 0.37226,
+      "usagePercentDouble": 0.27877
+    },
+    {
+      "id": 655,
+      "formId": "delphox",
+      "nameZh": "妖火紅狐",
+      "nameEn": "Delphox",
+      "baseSpeed": 104,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/delphox.png",
+      "usageRankSingle": 307,
+      "usageRankDouble": 225,
+      "usagePercentSingle": 0.01574,
+      "usagePercentDouble": 0.10906
     }
   ],
   "105": [
-    {
-      "id": 923,
-      "formId": "pawmot",
-      "nameZh": "巴布土撥",
-      "nameEn": "Pawmot",
-      "baseSpeed": 105,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/pawmot.png",
-      "usageRankSingle": 20,
-      "usageRankDouble": 40,
-      "usagePercentSingle": 7.8353,
-      "usagePercentDouble": 3.85707
-    },
     {
       "id": 956,
       "formId": "espathra",
@@ -3471,34 +3459,22 @@
       "nameEn": "Espathra",
       "baseSpeed": 105,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/espathra.png",
-      "usageRankSingle": 67,
-      "usageRankDouble": 67,
-      "usagePercentSingle": 2.07728,
-      "usagePercentDouble": 1.25105
+      "usageRankSingle": 69,
+      "usageRankDouble": 53,
+      "usagePercentSingle": 2.16672,
+      "usagePercentDouble": 2.15374
     },
     {
-      "id": 571,
-      "formId": "zoroark",
-      "nameZh": "索羅亞克",
-      "nameEn": "Zoroark",
+      "id": 923,
+      "formId": "pawmot",
+      "nameZh": "巴布土撥",
+      "nameEn": "Pawmot",
       "baseSpeed": 105,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/zoroark.png",
-      "usageRankSingle": 213,
-      "usageRankDouble": 247,
-      "usagePercentSingle": 0.15764,
-      "usagePercentDouble": 0.067
-    },
-    {
-      "id": 319,
-      "formId": "sharpedo-mega",
-      "nameZh": "超級巨牙鯊",
-      "nameEn": "Sharpedo-Mega",
-      "baseSpeed": 105,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/sharpedo-mega.png",
-      "usageRankSingle": 176,
-      "usageRankDouble": 266,
-      "usagePercentSingle": 0.29404,
-      "usagePercentDouble": 0.04365
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/pawmot.png",
+      "usageRankSingle": 35,
+      "usageRankDouble": 65,
+      "usagePercentSingle": 4.95051,
+      "usagePercentDouble": 1.55505
     },
     {
       "id": 127,
@@ -3507,10 +3483,34 @@
       "nameEn": "Pinsir-Mega",
       "baseSpeed": 105,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/pinsir-mega.png",
-      "usageRankSingle": 249,
-      "usageRankDouble": 267,
-      "usagePercentSingle": 0.07786,
-      "usagePercentDouble": 0.04349
+      "usageRankSingle": 243,
+      "usageRankDouble": 238,
+      "usagePercentSingle": 0.09389,
+      "usagePercentDouble": 0.09319
+    },
+    {
+      "id": 319,
+      "formId": "sharpedo-mega",
+      "nameZh": "超級巨牙鯊",
+      "nameEn": "Sharpedo-Mega",
+      "baseSpeed": 105,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/sharpedo-mega.png",
+      "usageRankSingle": 181,
+      "usageRankDouble": 243,
+      "usagePercentSingle": 0.23462,
+      "usagePercentDouble": 0.08507
+    },
+    {
+      "id": 571,
+      "formId": "zoroark",
+      "nameZh": "索羅亞克",
+      "nameEn": "Zoroark",
+      "baseSpeed": 105,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/zoroark.png",
+      "usageRankSingle": 261,
+      "usageRankDouble": 250,
+      "usagePercentSingle": 0.05492,
+      "usagePercentDouble": 0.07394
     },
     {
       "id": 310,
@@ -3519,10 +3519,10 @@
       "nameEn": "Manectric",
       "baseSpeed": 105,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/manectric.png",
-      "usageRankSingle": 332,
-      "usageRankDouble": 285,
-      "usagePercentSingle": 0.00631,
-      "usagePercentDouble": 0.03096
+      "usageRankSingle": 326,
+      "usageRankDouble": 276,
+      "usagePercentSingle": 0.00528,
+      "usagePercentDouble": 0.04385
     },
     {
       "id": 428,
@@ -3531,10 +3531,10 @@
       "nameEn": "Lopunny",
       "baseSpeed": 105,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/lopunny.png",
-      "usageRankSingle": 228,
-      "usageRankDouble": 312,
-      "usagePercentSingle": 0.11757,
-      "usagePercentDouble": 0.0111
+      "usageRankSingle": 197,
+      "usageRankDouble": 324,
+      "usagePercentSingle": 0.18381,
+      "usagePercentDouble": 0.00938
     }
   ],
   "106": [
@@ -3545,10 +3545,10 @@
       "nameEn": "Liepard",
       "baseSpeed": 106,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/liepard.png",
-      "usageRankSingle": 273,
-      "usageRankDouble": 210,
-      "usagePercentSingle": 0.04612,
-      "usagePercentDouble": 0.12395
+      "usageRankSingle": 303,
+      "usageRankDouble": 211,
+      "usagePercentSingle": 0.02025,
+      "usagePercentDouble": 0.12654
     },
     {
       "id": 668,
@@ -3557,10 +3557,10 @@
       "nameEn": "Pyroar",
       "baseSpeed": 106,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/pyroar.png",
-      "usageRankSingle": 302,
-      "usageRankDouble": 330,
-      "usagePercentSingle": 0.02137,
-      "usagePercentDouble": 0.00473
+      "usageRankSingle": 332,
+      "usageRankDouble": 339,
+      "usagePercentSingle": 0.00172,
+      "usagePercentDouble": 0.00194
     }
   ],
   "108": [
@@ -3571,10 +3571,10 @@
       "nameEn": "Infernape",
       "baseSpeed": 108,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/infernape.png",
-      "usageRankSingle": 200,
-      "usageRankDouble": 212,
-      "usagePercentSingle": 0.19896,
-      "usagePercentDouble": 0.11783
+      "usageRankSingle": 170,
+      "usageRankDouble": 209,
+      "usagePercentSingle": 0.27731,
+      "usagePercentDouble": 0.13141
     }
   ],
   "109": [
@@ -3585,10 +3585,10 @@
       "nameEn": "Ninetales-Alola",
       "baseSpeed": 109,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/ninetales-alola.png",
-      "usageRankSingle": 17,
-      "usageRankDouble": 38,
-      "usagePercentSingle": 8.729,
-      "usagePercentDouble": 4.00373
+      "usageRankSingle": 26,
+      "usageRankDouble": 46,
+      "usagePercentSingle": 6.035,
+      "usagePercentDouble": 2.89159
     },
     {
       "id": 695,
@@ -3597,10 +3597,10 @@
       "nameEn": "Heliolisk",
       "baseSpeed": 109,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/heliolisk.png",
-      "usageRankSingle": 148,
-      "usageRankDouble": 131,
-      "usagePercentSingle": 0.41834,
-      "usagePercentDouble": 0.31719
+      "usageRankSingle": 210,
+      "usageRankDouble": 138,
+      "usagePercentSingle": 0.15269,
+      "usagePercentDouble": 0.35004
     }
   ],
   "110": [
@@ -3611,22 +3611,10 @@
       "nameEn": "Staraptor-Mega",
       "baseSpeed": 110,
       "sprite": "https://play.pokemonshowdown.com/sprites/ani/staraptor-mega.gif",
-      "usageRankSingle": 82,
-      "usageRankDouble": 29,
-      "usagePercentSingle": 1.47052,
-      "usagePercentDouble": 6.15928
-    },
-    {
-      "id": 376,
-      "formId": "metagross-mega",
-      "nameZh": "超級巨金怪",
-      "nameEn": "Metagross-Mega",
-      "baseSpeed": 110,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/metagross-mega.png",
-      "usageRankSingle": 24,
-      "usageRankDouble": 30,
-      "usagePercentSingle": 7.0885,
-      "usagePercentDouble": 6.13504
+      "usageRankSingle": 80,
+      "usageRankDouble": 23,
+      "usagePercentSingle": 1.66862,
+      "usagePercentDouble": 7.683
     },
     {
       "id": 26,
@@ -3635,10 +3623,22 @@
       "nameEn": "Raichu-Mega-X",
       "baseSpeed": 110,
       "sprite": "https://play.pokemonshowdown.com/sprites/ani/raichu-megax.gif",
-      "usageRankSingle": 203,
-      "usageRankDouble": 64,
-      "usagePercentSingle": 0.1893,
-      "usagePercentDouble": 1.52964
+      "usageRankSingle": 196,
+      "usageRankDouble": 31,
+      "usagePercentSingle": 0.19155,
+      "usagePercentDouble": 5.73608
+    },
+    {
+      "id": 376,
+      "formId": "metagross-mega",
+      "nameZh": "超級巨金怪",
+      "nameEn": "Metagross-Mega",
+      "baseSpeed": 110,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/metagross-mega.png",
+      "usageRankSingle": 17,
+      "usageRankDouble": 39,
+      "usagePercentSingle": 9.67196,
+      "usagePercentDouble": 4.5563
     },
     {
       "id": 571,
@@ -3647,46 +3647,10 @@
       "nameEn": "Zoroark-Hisui",
       "baseSpeed": 110,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/zoroark-hisui.png",
-      "usageRankSingle": 69,
-      "usageRankDouble": 92,
-      "usagePercentSingle": 1.91783,
-      "usagePercentDouble": 0.74367
-    },
-    {
-      "id": 745,
-      "formId": "lycanroc-dusk",
-      "nameZh": "鬃岩狼人 (黃昏)",
-      "nameEn": "Lycanroc-Dusk",
-      "baseSpeed": 110,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/lycanroc-dusk.png",
-      "usageRankSingle": 187,
-      "usageRankDouble": 97,
-      "usagePercentSingle": 0.24267,
-      "usagePercentDouble": 0.67379
-    },
-    {
-      "id": 227,
-      "formId": "skarmory-mega",
-      "nameZh": "超級盔甲鳥",
-      "nameEn": "Skarmory-Mega",
-      "baseSpeed": 110,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/skarmory-mega.png",
-      "usageRankSingle": 119,
-      "usageRankDouble": 121,
-      "usagePercentSingle": 0.68264,
-      "usagePercentDouble": 0.40596
-    },
-    {
-      "id": 26,
-      "formId": "raichu-alola",
-      "nameZh": "雷丘 (阿羅拉)",
-      "nameEn": "Raichu-Alola",
-      "baseSpeed": 110,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/raichu-alola.png",
-      "usageRankSingle": 195,
-      "usageRankDouble": 145,
-      "usagePercentSingle": 0.21753,
-      "usagePercentDouble": 0.27521
+      "usageRankSingle": 76,
+      "usageRankDouble": 84,
+      "usagePercentSingle": 1.996,
+      "usagePercentDouble": 0.92611
     },
     {
       "id": 26,
@@ -3695,10 +3659,34 @@
       "nameEn": "Raichu",
       "baseSpeed": 110,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/raichu.png",
-      "usageRankSingle": 274,
-      "usageRankDouble": 156,
-      "usagePercentSingle": 0.04516,
-      "usagePercentDouble": 0.24896
+      "usageRankSingle": 305,
+      "usageRankDouble": 109,
+      "usagePercentSingle": 0.01757,
+      "usagePercentDouble": 0.5383
+    },
+    {
+      "id": 227,
+      "formId": "skarmory-mega",
+      "nameZh": "超級盔甲鳥",
+      "nameEn": "Skarmory-Mega",
+      "baseSpeed": 110,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/skarmory-mega.png",
+      "usageRankSingle": 132,
+      "usageRankDouble": 114,
+      "usagePercentSingle": 0.58663,
+      "usagePercentDouble": 0.49943
+    },
+    {
+      "id": 745,
+      "formId": "lycanroc-dusk",
+      "nameZh": "鬃岩狼人 (黃昏)",
+      "nameEn": "Lycanroc-Dusk",
+      "baseSpeed": 110,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/lycanroc-dusk.png",
+      "usageRankSingle": 156,
+      "usageRankDouble": 126,
+      "usagePercentSingle": 0.35583,
+      "usagePercentDouble": 0.44185
     },
     {
       "id": 94,
@@ -3707,10 +3695,10 @@
       "nameEn": "Gengar",
       "baseSpeed": 110,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gengar.png",
-      "usageRankSingle": 100,
-      "usageRankDouble": 171,
-      "usagePercentSingle": 1.09835,
-      "usagePercentDouble": 0.22747
+      "usageRankSingle": 65,
+      "usageRankDouble": 148,
+      "usagePercentSingle": 2.29208,
+      "usagePercentDouble": 0.29896
     },
     {
       "id": 475,
@@ -3719,10 +3707,22 @@
       "nameEn": "Gallade-Mega",
       "baseSpeed": 110,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gallade-mega.png",
-      "usageRankSingle": 253,
-      "usageRankDouble": 195,
-      "usagePercentSingle": 0.06752,
-      "usagePercentDouble": 0.16569
+      "usageRankSingle": 194,
+      "usageRankDouble": 167,
+      "usagePercentSingle": 0.20242,
+      "usagePercentDouble": 0.25308
+    },
+    {
+      "id": 26,
+      "formId": "raichu-alola",
+      "nameZh": "雷丘 (阿羅拉)",
+      "nameEn": "Raichu-Alola",
+      "baseSpeed": 110,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/raichu-alola.png",
+      "usageRankSingle": 270,
+      "usageRankDouble": 181,
+      "usagePercentSingle": 0.0456,
+      "usagePercentDouble": 0.20557
     },
     {
       "id": 196,
@@ -3731,10 +3731,10 @@
       "nameEn": "Espeon",
       "baseSpeed": 110,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/espeon.png",
-      "usageRankSingle": 90,
-      "usageRankDouble": 230,
-      "usagePercentSingle": 1.29791,
-      "usagePercentDouble": 0.09179
+      "usageRankSingle": 98,
+      "usageRankDouble": 247,
+      "usagePercentSingle": 1.16841,
+      "usagePercentDouble": 0.07947
     },
     {
       "id": 478,
@@ -3743,10 +3743,10 @@
       "nameEn": "Froslass",
       "baseSpeed": 110,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/froslass.png",
-      "usageRankSingle": 265,
-      "usageRankDouble": 289,
-      "usagePercentSingle": 0.05382,
-      "usagePercentDouble": 0.02767
+      "usageRankSingle": 262,
+      "usageRankDouble": 282,
+      "usagePercentSingle": 0.05469,
+      "usagePercentDouble": 0.03865
     },
     {
       "id": 128,
@@ -3755,10 +3755,10 @@
       "nameEn": "Tauros",
       "baseSpeed": 110,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/tauros.png",
-      "usageRankSingle": 314,
-      "usageRankDouble": 324,
-      "usagePercentSingle": 0.01572,
-      "usagePercentDouble": 0.00574
+      "usageRankSingle": 306,
+      "usageRankDouble": 321,
+      "usagePercentSingle": 0.01578,
+      "usagePercentDouble": 0.01091
     }
   ],
   "111": [
@@ -3769,10 +3769,10 @@
       "nameEn": "Maushold",
       "baseSpeed": 111,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/maushold.png",
-      "usageRankSingle": 152,
-      "usageRankDouble": 50,
-      "usagePercentSingle": 0.40926,
-      "usagePercentDouble": 2.54811
+      "usageRankSingle": 136,
+      "usageRankDouble": 54,
+      "usagePercentSingle": 0.48323,
+      "usagePercentDouble": 2.04285
     }
   ],
   "112": [
@@ -3783,10 +3783,10 @@
       "nameEn": "Lucario-Mega",
       "baseSpeed": 112,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/lucario-mega.png",
-      "usageRankSingle": 86,
-      "usageRankDouble": 139,
-      "usagePercentSingle": 1.39029,
-      "usagePercentDouble": 0.29378
+      "usageRankSingle": 59,
+      "usageRankDouble": 174,
+      "usagePercentSingle": 2.5848,
+      "usagePercentDouble": 0.22522
     },
     {
       "id": 745,
@@ -3795,10 +3795,10 @@
       "nameEn": "Lycanroc",
       "baseSpeed": 112,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/lycanroc.png",
-      "usageRankSingle": 299,
-      "usageRankDouble": 233,
-      "usagePercentSingle": 0.02404,
-      "usagePercentDouble": 0.08503
+      "usageRankSingle": 302,
+      "usageRankDouble": 204,
+      "usagePercentSingle": 0.02038,
+      "usagePercentDouble": 0.14465
     },
     {
       "id": 545,
@@ -3807,10 +3807,10 @@
       "nameEn": "Scolipede",
       "baseSpeed": 112,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/scolipede.png",
-      "usageRankSingle": 95,
-      "usageRankDouble": 265,
-      "usagePercentSingle": 1.15724,
-      "usagePercentDouble": 0.04392
+      "usageRankSingle": 73,
+      "usageRankDouble": 251,
+      "usagePercentSingle": 2.02647,
+      "usagePercentDouble": 0.07158
     }
   ],
   "113": [
@@ -3821,25 +3821,13 @@
       "nameEn": "Serperior",
       "baseSpeed": 113,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/serperior.png",
-      "usageRankSingle": 112,
-      "usageRankDouble": 205,
-      "usagePercentSingle": 0.81992,
-      "usagePercentDouble": 0.14607
+      "usageRankSingle": 127,
+      "usageRankDouble": 197,
+      "usagePercentSingle": 0.64157,
+      "usagePercentDouble": 0.16595
     }
   ],
   "115": [
-    {
-      "id": 53,
-      "formId": "persian-alola",
-      "nameZh": "貓老大 (阿羅拉)",
-      "nameEn": "Persian-Alola",
-      "baseSpeed": 115,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/persian-alola.png",
-      "usageRankSingle": 178,
-      "usageRankDouble": 164,
-      "usagePercentSingle": 0.28909,
-      "usagePercentDouble": 0.23656
-    },
     {
       "id": 229,
       "formId": "houndoom-mega",
@@ -3847,10 +3835,22 @@
       "nameEn": "Houndoom-Mega",
       "baseSpeed": 115,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/houndoom-mega.png",
-      "usageRankSingle": 156,
-      "usageRankDouble": 180,
-      "usagePercentSingle": 0.3982,
-      "usagePercentDouble": 0.20239
+      "usageRankSingle": 203,
+      "usageRankDouble": 158,
+      "usagePercentSingle": 0.16925,
+      "usagePercentDouble": 0.27397
+    },
+    {
+      "id": 53,
+      "formId": "persian-alola",
+      "nameZh": "貓老大 (阿羅拉)",
+      "nameEn": "Persian-Alola",
+      "baseSpeed": 115,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/persian-alola.png",
+      "usageRankSingle": 184,
+      "usageRankDouble": 188,
+      "usagePercentSingle": 0.23247,
+      "usagePercentDouble": 0.19139
     },
     {
       "id": 121,
@@ -3859,22 +3859,10 @@
       "nameEn": "Starmie",
       "baseSpeed": 115,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/starmie.png",
-      "usageRankSingle": 116,
-      "usageRankDouble": 259,
-      "usagePercentSingle": 0.72125,
-      "usagePercentDouble": 0.0484
-    },
-    {
-      "id": 53,
-      "formId": "persian",
-      "nameZh": "貓老大",
-      "nameEn": "Persian",
-      "baseSpeed": 115,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/persian.png",
-      "usageRankSingle": 236,
-      "usageRankDouble": 292,
-      "usagePercentSingle": 0.10325,
-      "usagePercentDouble": 0.02429
+      "usageRankSingle": 144,
+      "usageRankDouble": 261,
+      "usagePercentSingle": 0.43395,
+      "usagePercentDouble": 0.06194
     },
     {
       "id": 359,
@@ -3883,10 +3871,22 @@
       "nameEn": "Absol-Mega",
       "baseSpeed": 115,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/absol-mega.png",
-      "usageRankSingle": 230,
-      "usageRankDouble": 313,
-      "usagePercentSingle": 0.11264,
-      "usagePercentDouble": 0.01078
+      "usageRankSingle": 249,
+      "usageRankDouble": 305,
+      "usagePercentSingle": 0.07942,
+      "usagePercentDouble": 0.02038
+    },
+    {
+      "id": 53,
+      "formId": "persian",
+      "nameZh": "貓老大",
+      "nameEn": "Persian",
+      "baseSpeed": 115,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/persian.png",
+      "usageRankSingle": 296,
+      "usageRankDouble": 310,
+      "usagePercentSingle": 0.02228,
+      "usagePercentDouble": 0.01746
     }
   ],
   "116": [
@@ -3897,10 +3897,10 @@
       "nameEn": "Whimsicott",
       "baseSpeed": 116,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/whimsicott.png",
-      "usageRankSingle": 103,
+      "usageRankSingle": 104,
       "usageRankDouble": 18,
-      "usagePercentSingle": 1.00844,
-      "usagePercentDouble": 8.93986
+      "usagePercentSingle": 1.03995,
+      "usagePercentDouble": 11.28712
     }
   ],
   "117": [
@@ -3911,10 +3911,10 @@
       "nameEn": "Salazzle",
       "baseSpeed": 117,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/salazzle.png",
-      "usageRankSingle": 170,
-      "usageRankDouble": 193,
-      "usagePercentSingle": 0.31505,
-      "usagePercentDouble": 0.16849
+      "usageRankSingle": 180,
+      "usageRankDouble": 214,
+      "usagePercentSingle": 0.23666,
+      "usagePercentDouble": 0.12387
     }
   ],
   "118": [
@@ -3925,10 +3925,10 @@
       "nameEn": "Hawlucha-Mega",
       "baseSpeed": 118,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/hawlucha-mega.png",
-      "usageRankSingle": 255,
-      "usageRankDouble": 185,
-      "usagePercentSingle": 0.06686,
-      "usagePercentDouble": 0.18416
+      "usageRankSingle": 285,
+      "usageRankDouble": 132,
+      "usagePercentSingle": 0.02918,
+      "usagePercentDouble": 0.40792
     },
     {
       "id": 701,
@@ -3937,10 +3937,10 @@
       "nameEn": "Hawlucha",
       "baseSpeed": 118,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/hawlucha.png",
-      "usageRankSingle": 138,
-      "usageRankDouble": 192,
-      "usagePercentSingle": 0.47856,
-      "usagePercentDouble": 0.17402
+      "usageRankSingle": 163,
+      "usageRankDouble": 163,
+      "usagePercentSingle": 0.29895,
+      "usagePercentDouble": 0.26168
     }
   ],
   "119": [
@@ -3951,10 +3951,10 @@
       "nameEn": "Cinderace",
       "baseSpeed": 119,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/cinderace.png",
-      "usageRankSingle": 26,
-      "usageRankDouble": 132,
-      "usagePercentSingle": 6.68665,
-      "usagePercentDouble": 0.31683
+      "usageRankSingle": 31,
+      "usageRankDouble": 152,
+      "usagePercentSingle": 5.26387,
+      "usagePercentDouble": 0.28755
     }
   ],
   "120": [
@@ -3965,10 +3965,10 @@
       "nameEn": "Sneasler",
       "baseSpeed": 120,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/sneasler.png",
-      "usageRankSingle": 19,
+      "usageRankSingle": 22,
       "usageRankDouble": 2,
-      "usagePercentSingle": 8.12554,
-      "usagePercentDouble": 36.03133
+      "usagePercentSingle": 6.7453,
+      "usagePercentDouble": 33.20018
     },
     {
       "id": 373,
@@ -3977,10 +3977,10 @@
       "nameEn": "Salamence-Mega",
       "baseSpeed": 120,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/salamence-mega.png",
-      "usageRankSingle": 1,
-      "usageRankDouble": 4,
-      "usagePercentSingle": 35.40199,
-      "usagePercentDouble": 24.84263
+      "usageRankSingle": 7,
+      "usageRankDouble": 16,
+      "usagePercentSingle": 18.0945,
+      "usagePercentDouble": 12.48783
     },
     {
       "id": 478,
@@ -3989,22 +3989,10 @@
       "nameEn": "Froslass-Mega",
       "baseSpeed": 120,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/froslass-mega.png",
-      "usageRankSingle": 105,
-      "usageRankDouble": 36,
-      "usagePercentSingle": 0.98062,
-      "usagePercentDouble": 4.57335
-    },
-    {
-      "id": 818,
-      "formId": "inteleon",
-      "nameZh": "千面避役",
-      "nameEn": "Inteleon",
-      "baseSpeed": 120,
-      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/inteleon.png",
-      "usageRankSingle": 101,
-      "usageRankDouble": 86,
-      "usagePercentSingle": 1.05682,
-      "usagePercentDouble": 0.83592
+      "usageRankSingle": 118,
+      "usageRankDouble": 37,
+      "usagePercentSingle": 0.71923,
+      "usagePercentDouble": 4.97999
     },
     {
       "id": 121,
@@ -4013,10 +4001,22 @@
       "nameEn": "Starmie-Mega",
       "baseSpeed": 120,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/starmie-mega.png",
-      "usageRankSingle": 75,
-      "usageRankDouble": 106,
-      "usagePercentSingle": 1.62165,
-      "usagePercentDouble": 0.50842
+      "usageRankSingle": 44,
+      "usageRankDouble": 102,
+      "usagePercentSingle": 3.81148,
+      "usagePercentDouble": 0.60753
+    },
+    {
+      "id": 818,
+      "formId": "inteleon",
+      "nameZh": "千面避役",
+      "nameEn": "Inteleon",
+      "baseSpeed": 120,
+      "sprite": "https://play.pokemonshowdown.com/sprites/gen5/inteleon.png",
+      "usageRankSingle": 174,
+      "usageRankDouble": 116,
+      "usagePercentSingle": 0.25301,
+      "usagePercentDouble": 0.4877
     },
     {
       "id": 65,
@@ -4025,10 +4025,10 @@
       "nameEn": "Alakazam",
       "baseSpeed": 120,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/alakazam.png",
-      "usageRankSingle": 190,
-      "usageRankDouble": 157,
-      "usagePercentSingle": 0.22461,
-      "usagePercentDouble": 0.2467
+      "usageRankSingle": 216,
+      "usageRankDouble": 186,
+      "usagePercentSingle": 0.14046,
+      "usagePercentDouble": 0.19396
     },
     {
       "id": 254,
@@ -4037,10 +4037,10 @@
       "nameEn": "Sceptile",
       "baseSpeed": 120,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/sceptile.png",
-      "usageRankSingle": 207,
-      "usageRankDouble": 243,
-      "usagePercentSingle": 0.18103,
-      "usagePercentDouble": 0.0692
+      "usageRankSingle": 253,
+      "usageRankDouble": 266,
+      "usagePercentSingle": 0.07129,
+      "usagePercentDouble": 0.05289
     }
   ],
   "121": [
@@ -4051,10 +4051,10 @@
       "nameEn": "Pidgeot-Mega",
       "baseSpeed": 121,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/pidgeot-mega.png",
-      "usageRankSingle": 254,
-      "usageRankDouble": 231,
-      "usagePercentSingle": 0.06701,
-      "usagePercentDouble": 0.09091
+      "usageRankSingle": 224,
+      "usageRankDouble": 210,
+      "usagePercentSingle": 0.12238,
+      "usagePercentDouble": 0.12939
     }
   ],
   "122": [
@@ -4065,10 +4065,10 @@
       "nameEn": "Greninja",
       "baseSpeed": 122,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/greninja.png",
-      "usageRankSingle": 46,
-      "usageRankDouble": 197,
-      "usagePercentSingle": 3.70655,
-      "usagePercentDouble": 0.15969
+      "usageRankSingle": 51,
+      "usageRankDouble": 213,
+      "usagePercentSingle": 3.17536,
+      "usagePercentDouble": 0.12521
     }
   ],
   "123": [
@@ -4079,10 +4079,10 @@
       "nameEn": "Meowscarada",
       "baseSpeed": 123,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/meowscarada.png",
-      "usageRankSingle": 11,
-      "usageRankDouble": 96,
-      "usagePercentSingle": 12.81349,
-      "usagePercentDouble": 0.68623
+      "usageRankSingle": 12,
+      "usageRankDouble": 90,
+      "usagePercentSingle": 11.17691,
+      "usagePercentDouble": 0.79675
     },
     {
       "id": 715,
@@ -4091,10 +4091,10 @@
       "nameEn": "Noivern",
       "baseSpeed": 123,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/noivern.png",
-      "usageRankSingle": 210,
-      "usageRankDouble": 168,
-      "usagePercentSingle": 0.1734,
-      "usagePercentDouble": 0.23314
+      "usageRankSingle": 200,
+      "usageRankDouble": 175,
+      "usagePercentSingle": 0.17492,
+      "usagePercentDouble": 0.22486
     }
   ],
   "124": [
@@ -4105,10 +4105,10 @@
       "nameEn": "Meowstic-F-Mega",
       "baseSpeed": 124,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/meowstic-fmega.png",
-      "usageRankSingle": 307,
-      "usageRankDouble": 98,
-      "usagePercentSingle": 0.01965,
-      "usagePercentDouble": 0.65472
+      "usageRankSingle": 266,
+      "usageRankDouble": 77,
+      "usagePercentSingle": 0.04895,
+      "usagePercentDouble": 1.12218
     },
     {
       "id": 678,
@@ -4117,10 +4117,10 @@
       "nameEn": "Meowstic-M-Mega",
       "baseSpeed": 124,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/meowstic-mmega.png",
-      "usageRankSingle": 316,
-      "usageRankDouble": 260,
-      "usagePercentSingle": 0.01535,
-      "usagePercentDouble": 0.04714
+      "usageRankSingle": 313,
+      "usageRankDouble": 265,
+      "usagePercentSingle": 0.01189,
+      "usagePercentDouble": 0.05365
     }
   ],
   "125": [
@@ -4131,10 +4131,10 @@
       "nameEn": "Weavile",
       "baseSpeed": 125,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/weavile.png",
-      "usageRankSingle": 113,
-      "usageRankDouble": 93,
-      "usagePercentSingle": 0.77955,
-      "usagePercentDouble": 0.7331
+      "usageRankSingle": 138,
+      "usageRankDouble": 103,
+      "usagePercentSingle": 0.47589,
+      "usagePercentDouble": 0.58176
     }
   ],
   "126": [
@@ -4145,10 +4145,10 @@
       "nameEn": "Talonflame",
       "baseSpeed": 126,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/talonflame.png",
-      "usageRankSingle": 158,
-      "usageRankDouble": 53,
-      "usagePercentSingle": 0.39182,
-      "usagePercentDouble": 2.39441
+      "usageRankSingle": 213,
+      "usageRankDouble": 55,
+      "usagePercentSingle": 0.14779,
+      "usagePercentDouble": 2.02628
     },
     {
       "id": 668,
@@ -4157,10 +4157,10 @@
       "nameEn": "Pyroar-Mega",
       "baseSpeed": 126,
       "sprite": "https://play.pokemonshowdown.com/sprites/ani/pyroar-mega.gif",
-      "usageRankSingle": 157,
-      "usageRankDouble": 95,
-      "usagePercentSingle": 0.39192,
-      "usagePercentDouble": 0.69216
+      "usageRankSingle": 112,
+      "usageRankDouble": 76,
+      "usagePercentSingle": 0.79414,
+      "usagePercentDouble": 1.12802
     }
   ],
   "130": [
@@ -4171,10 +4171,10 @@
       "nameEn": "Raichu-Mega-Y",
       "baseSpeed": 130,
       "sprite": "https://play.pokemonshowdown.com/sprites/ani/raichu-megay.gif",
-      "usageRankSingle": 42,
-      "usageRankDouble": 14,
-      "usagePercentSingle": 4.05056,
-      "usagePercentDouble": 11.12367
+      "usageRankSingle": 27,
+      "usageRankDouble": 11,
+      "usagePercentSingle": 6.01221,
+      "usagePercentDouble": 14.96141
     },
     {
       "id": 94,
@@ -4183,10 +4183,10 @@
       "nameEn": "Gengar-Mega",
       "baseSpeed": 130,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/gengar-mega.png",
-      "usageRankSingle": 32,
+      "usageRankSingle": 30,
       "usageRankDouble": 35,
-      "usagePercentSingle": 4.86874,
-      "usagePercentDouble": 4.75419
+      "usagePercentSingle": 5.65,
+      "usagePercentDouble": 5.37103
     },
     {
       "id": 142,
@@ -4195,10 +4195,10 @@
       "nameEn": "Aerodactyl",
       "baseSpeed": 130,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/aerodactyl.png",
-      "usageRankSingle": 211,
-      "usageRankDouble": 61,
-      "usagePercentSingle": 0.16242,
-      "usagePercentDouble": 1.65649
+      "usageRankSingle": 207,
+      "usageRankDouble": 74,
+      "usagePercentSingle": 0.15622,
+      "usagePercentDouble": 1.16141
     },
     {
       "id": 135,
@@ -4207,10 +4207,10 @@
       "nameEn": "Jolteon",
       "baseSpeed": 130,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/jolteon.png",
-      "usageRankSingle": 145,
-      "usageRankDouble": 187,
-      "usagePercentSingle": 0.44795,
-      "usagePercentDouble": 0.18003
+      "usageRankSingle": 129,
+      "usageRankDouble": 191,
+      "usagePercentSingle": 0.63371,
+      "usagePercentDouble": 0.18488
     }
   ],
   "134": [
@@ -4221,10 +4221,10 @@
       "nameEn": "Delphox-Mega",
       "baseSpeed": 134,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/delphox-mega.png",
-      "usageRankSingle": 52,
-      "usageRankDouble": 45,
-      "usagePercentSingle": 2.91251,
-      "usagePercentDouble": 3.03187
+      "usageRankSingle": 42,
+      "usageRankDouble": 41,
+      "usagePercentSingle": 3.98111,
+      "usagePercentDouble": 4.06705
     }
   ],
   "135": [
@@ -4235,10 +4235,10 @@
       "nameEn": "Lopunny-Mega",
       "baseSpeed": 135,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/lopunny-mega.png",
-      "usageRankSingle": 62,
-      "usageRankDouble": 88,
-      "usagePercentSingle": 2.34,
-      "usagePercentDouble": 0.80307
+      "usageRankSingle": 60,
+      "usageRankDouble": 80,
+      "usagePercentSingle": 2.56781,
+      "usagePercentDouble": 1.01256
     },
     {
       "id": 310,
@@ -4247,10 +4247,10 @@
       "nameEn": "Manectric-Mega",
       "baseSpeed": 135,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/manectric-mega.png",
-      "usageRankSingle": 260,
-      "usageRankDouble": 147,
-      "usagePercentSingle": 0.06201,
-      "usagePercentDouble": 0.27421
+      "usageRankSingle": 256,
+      "usageRankDouble": 120,
+      "usagePercentSingle": 0.06681,
+      "usagePercentDouble": 0.4692
     }
   ],
   "142": [
@@ -4261,10 +4261,10 @@
       "nameEn": "Dragapult",
       "baseSpeed": 142,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/dragapult.png",
-      "usageRankSingle": 43,
+      "usageRankSingle": 46,
       "usageRankDouble": 49,
-      "usagePercentSingle": 3.94431,
-      "usagePercentDouble": 2.62667
+      "usagePercentSingle": 3.5807,
+      "usagePercentDouble": 2.47931
     },
     {
       "id": 658,
@@ -4273,10 +4273,10 @@
       "nameEn": "Greninja-Mega",
       "baseSpeed": 142,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/greninja-mega.png",
-      "usageRankSingle": 61,
-      "usageRankDouble": 143,
-      "usagePercentSingle": 2.36729,
-      "usagePercentDouble": 0.28961
+      "usageRankSingle": 71,
+      "usageRankDouble": 108,
+      "usagePercentSingle": 2.13989,
+      "usagePercentDouble": 0.53849
     }
   ],
   "145": [
@@ -4287,10 +4287,10 @@
       "nameEn": "Sceptile-Mega",
       "baseSpeed": 145,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/sceptile-mega.png",
-      "usageRankSingle": 154,
-      "usageRankDouble": 120,
-      "usagePercentSingle": 0.40305,
-      "usagePercentDouble": 0.40752
+      "usageRankSingle": 123,
+      "usageRankDouble": 71,
+      "usagePercentSingle": 0.66702,
+      "usagePercentDouble": 1.24245
     },
     {
       "id": 15,
@@ -4299,10 +4299,10 @@
       "nameEn": "Beedrill-Mega",
       "baseSpeed": 145,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/beedrill-mega.png",
-      "usageRankSingle": 166,
-      "usageRankDouble": 200,
-      "usagePercentSingle": 0.34997,
-      "usagePercentDouble": 0.15281
+      "usageRankSingle": 158,
+      "usageRankDouble": 173,
+      "usagePercentSingle": 0.33932,
+      "usagePercentDouble": 0.2277
     }
   ],
   "150": [
@@ -4313,10 +4313,10 @@
       "nameEn": "Aerodactyl-Mega",
       "baseSpeed": 150,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/aerodactyl-mega.png",
-      "usageRankSingle": 229,
-      "usageRankDouble": 65,
-      "usagePercentSingle": 0.11398,
-      "usagePercentDouble": 1.41233
+      "usageRankSingle": 221,
+      "usageRankDouble": 68,
+      "usagePercentSingle": 0.12391,
+      "usagePercentDouble": 1.28605
     },
     {
       "id": 65,
@@ -4325,10 +4325,10 @@
       "nameEn": "Alakazam-Mega",
       "baseSpeed": 150,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/alakazam-mega.png",
-      "usageRankSingle": 120,
-      "usageRankDouble": 80,
-      "usagePercentSingle": 0.66849,
-      "usagePercentDouble": 0.98744
+      "usageRankSingle": 124,
+      "usageRankDouble": 85,
+      "usagePercentSingle": 0.6558,
+      "usagePercentDouble": 0.90277
     }
   ],
   "151": [
@@ -4339,10 +4339,10 @@
       "nameEn": "Garchomp-Mega-Z",
       "baseSpeed": 151,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/garchomp-megaz.png",
-      "usageRankSingle": 15,
-      "usageRankDouble": 24,
-      "usagePercentSingle": 9.62921,
-      "usagePercentDouble": 7.59449
+      "usageRankSingle": 11,
+      "usageRankDouble": 14,
+      "usagePercentSingle": 12.18272,
+      "usagePercentDouble": 12.72699
     },
     {
       "id": 448,
@@ -4351,10 +4351,10 @@
       "nameEn": "Lucario-Mega-Z",
       "baseSpeed": 151,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/lucario-megaz.png",
-      "usageRankSingle": 8,
-      "usageRankDouble": 34,
-      "usagePercentSingle": 16.73563,
-      "usagePercentDouble": 4.9896
+      "usageRankSingle": 13,
+      "usageRankDouble": 50,
+      "usagePercentSingle": 10.74676,
+      "usagePercentDouble": 2.29292
     },
     {
       "id": 359,
@@ -4363,10 +4363,10 @@
       "nameEn": "Absol-Mega-Z",
       "baseSpeed": 151,
       "sprite": "https://play.pokemonshowdown.com/sprites/gen5/absol-megaz.png",
-      "usageRankSingle": 48,
-      "usageRankDouble": 51,
-      "usagePercentSingle": 3.54163,
-      "usagePercentDouble": 2.51854
+      "usageRankSingle": 75,
+      "usageRankDouble": 62,
+      "usagePercentSingle": 2.01061,
+      "usagePercentDouble": 1.68372
     }
   ]
 }
