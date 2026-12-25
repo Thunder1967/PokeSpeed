@@ -20,6 +20,9 @@ export const zhTW: TranslationSchema = {
     aboutSubtitle: '速線查詢與速線比較工具',
     appTitleFull: 'PokéSpeed Champion - 寶可夢速度計算器與速度線查詢工具',
     metaDescription: 'PokéSpeed Champion — 寶可夢速度計算器與速度線查詢工具，支援單打雙打對戰設定',
+    rankingsUpdatedLabel: '排名更新',
+    rankingsMonthSuffix: (month: string) => `${month} 數據`,
+    rankingsPending: '尚無統計資料',
   },
   drawer: {
     title: '對戰設定',

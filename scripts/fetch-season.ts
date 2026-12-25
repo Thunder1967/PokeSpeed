@@ -101,6 +101,35 @@ async function registerSeasonInFormatsIndex(formatName: string) {
   }
 }
 
+/**
+ * 初始化新賽季於 src/data/formats/metadata.json 的排名更新狀態
+ */
+async function registerSeasonMetadata(formatName: string) {
+  const metadataPath = path.resolve(process.cwd(), 'src/data/formats/metadata.json');
+  try {
+    let metadata: Record<string, { rankingsUpdatedAt: string | null; smogonMonth: string | null }> = {};
+    try {
+      metadata = JSON.parse(await fs.readFile(metadataPath, 'utf8'));
+    } catch {
+      metadata = {};
+    }
+
+    if (!metadata[formatName]) {
+      const updated = {
+        [formatName]: {
+          rankingsUpdatedAt: null,
+          smogonMonth: null,
+        },
+        ...metadata,
+      };
+      await fs.writeFile(metadataPath, `${JSON.stringify(updated, null, 2)}\n`, 'utf8');
+      console.log(`[Auto-Register] Initialized metadata entry for ${formatName} in src/data/formats/metadata.json.`);
+    }
+  } catch (err) {
+    console.warn(`[Auto-Register] Failed to update metadata.json:`, err);
+  }
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const formatArg = args.find(a => a.startsWith('--format='));
@@ -204,9 +233,10 @@ async function main() {
   await fs.writeFile(outPath, JSON.stringify(groupedData, null, 2), 'utf8');
   await fs.writeFile(rosterPath, JSON.stringify(rosterFormIds, null, 2), 'utf8');
 
-  // Auto-register in appConfig.ts and formats/index.ts
+  // Auto-register in appConfig.ts, formats/index.ts, and metadata.json
   await registerSeasonInAppConfig(formatName, regulation);
   await registerSeasonInFormatsIndex(formatName);
+  await registerSeasonMetadata(formatName);
 
   console.log(`----------------------------------------------------`);
   console.log(`[Success] Season data generated successfully!`);

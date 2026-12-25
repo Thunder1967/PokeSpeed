@@ -3,6 +3,7 @@ import { renderHeader } from './components/Header';
 import { renderSpeedTable } from './components/SpeedTable';
 import { renderAboutPage } from './components/AboutPage';
 import { renderDrawer, updateDrawerBounds } from './components/Drawer';
+import { renderFooter } from './components/Footer';
 import { battleStore } from './store/battleState';
 import { getFormatData } from './data/formats';
 import { initImageFallback } from './utils/imageFallback';
@@ -13,10 +14,11 @@ initImageFallback();
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
   <div class="min-h-screen flex flex-col items-center">
     <div id="header-mount" class="w-full sticky top-0 z-40"></div>
-    <div class="w-full max-w-7xl px-3 sm:px-4 py-3 sm:py-4 flex flex-col items-center gap-4">
+    <div class="w-full max-w-7xl px-3 sm:px-4 py-3 sm:py-4 flex-1 flex flex-col items-center gap-4">
       <div id="speed-table-mount" class="w-full"></div>
       <div id="about-mount" class="w-full hidden"></div>
     </div>
+    <div id="footer-mount" class="w-full"></div>
   </div>
   <div id="drawer-mount"></div>
 `;
@@ -64,8 +66,9 @@ function handleRoute() {
 // Initial table render
 updateTable(currentFormat, currentMode);
 
-// Render header & battle settings drawer
+// Render header, footer & battle settings drawer
 renderHeader(document.getElementById('header-mount')!);
+renderFooter(document.getElementById('footer-mount')!);
 renderDrawer(document.getElementById('drawer-mount')!);
 
 // Hash routing

@@ -20,6 +20,9 @@ export interface TranslationSchema {
     aboutSubtitle: string;
     appTitleFull: string;
     metaDescription: string;
+    rankingsUpdatedLabel: string;
+    rankingsMonthSuffix: (month: string) => string;
+    rankingsPending: string;
   };
   drawer: {
     title: string;

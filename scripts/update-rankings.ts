@@ -171,13 +171,29 @@ async function main() {
     });
   }
 
-  // Step 5: 寫回 JSON 檔案
+  // Step 5: 寫回 JSON 檔案並同步更新 metadata.json
   await fs.writeFile(formatFilePath, JSON.stringify(speedData, null, 2), 'utf8');
+
+  const metadataPath = path.resolve(process.cwd(), 'src/data/formats/metadata.json');
+  let metadata: Record<string, { rankingsUpdatedAt: string | null; smogonMonth: string | null }> = {};
+  try {
+    metadata = JSON.parse(await fs.readFile(metadataPath, 'utf8'));
+  } catch {
+    metadata = {};
+  }
+
+  const updatedDate = new Date().toISOString().slice(0, 10);
+  metadata[formatName] = {
+    rankingsUpdatedAt: updatedDate,
+    smogonMonth: stats.month || null,
+  };
+  await fs.writeFile(metadataPath, `${JSON.stringify(metadata, null, 2)}\n`, 'utf8');
 
   console.log(`----------------------------------------------------`);
   console.log(`[Success] Rankings updated successfully!`);
   console.log(`  Target Format:  ${formatName}`);
   console.log(`  File Updated:   ${formatFilePath}`);
+  console.log(`  Metadata Date:  ${updatedDate}`);
   console.log(`  Ladder Month:   ${stats.month}`);
   console.log(`  Ranked Updates: ${updatedCount} entries updated`);
   console.log(`----------------------------------------------------`);

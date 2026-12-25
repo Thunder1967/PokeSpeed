@@ -5,6 +5,7 @@
 
 線上網站 -> https://thunder1967.github.io/PokeSpeed/
 
+[![Version](https://img.shields.io/badge/Version-v1.1.0-informational)](./package.json)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue?logo=typescript)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-8.x-646CFF?logo=vite)](https://vitejs.dev/)
 [![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.x-38B2AC?logo=tailwind-css)](https://tailwindcss.com/)
@@ -13,40 +14,53 @@
 ---
 
 ## Features
+
 ### 完整速線表
-收錄 Pokémon Champions 環境主流寶可夢之速度種族值與常用型態
-- 依種族值列出各寶可夢在極速、準速、無速、圍巾等多種情況的速度實數
-- 搜尋框可用寶可夢中文名、英文名、速度種族值進行查詢
-### 速線比較器
-可在 "對戰設定" 中設置要比較的敵方狀態和我方寶可夢狀態。敵方狀態會被套用至所有種族值，計算出對應的速度實數，也就是 "敵方實數" 項。比較器會依照我方寶可夢速度實數標示出指定敵方狀態下比我方快的寶可夢。
-- 比較器支援單/雙打比較
+收錄 Pokémon Champions 環境主流賽季（Regulation M-D / M-C / M-B）合法寶可夢之速度種族值與常用型態：
+- 依種族值列出各寶可夢在極速、準速、無速、慢速、圍巾、降速一階等 8 種常用情況的速度實數。
+- 搜尋框可用寶可夢中文名、英文名、速度種族值進行即時查詢並自動捲動聚焦。
+- 依螢幕寬度與省流量模式 (`saveData`) 自動調整顯示隻數，並提供一鍵展開全部同速寶可夢。
+
+### 速線比較器與動態圖釘
+可在「對戰設定」中設置要比較的敵方狀態和我方寶可夢狀態：
+- 敵方狀態會套用至所有種族值，計算出對應的速度實數（即「敵方實數」欄）。
+- 支援單打 / 雙打模式切換，並完整支援努力值 (0~32)、性格修正、能力階級 (-6~+6)、順風、講究圍巾、特性加速 (1.5x / 2.0x) 與麻痺等 Lv.50 逐步向下取整算式。
+- 比較器會依我方寶可夢實數標示威脅警戒，並以動態向量圖釘分割線標定速線分水嶺（雙打同速自動合併）。
+
+### 雙語切換與狀態資訊
+- 支援繁體中文 (`zh-TW`) 與英文 (`en`) 即時切換。
+- 頁尾與關於頁面即時顯示目前程式版本號、所選賽季與該賽季上一次排名更新日期。
+
+---
+
 ## Project Structure
 
 ```text
 PokeSpeed/
 ├── .github/
-│   └── workflows/          # GitHub Actions (定時更新天梯排名, 自動部署 Pages)
-├── public/                 # 靜態資源檔案
+│   └── workflows/          # GitHub Actions (deploy.yml 自動部署, update-rankings.yml 每週排程更新排名)
+├── public/                 # 靜態資源檔案 (favicon.png, favicon.svg)
 ├── scripts/
-│   ├── fetch-season.ts     # 下載新賽季合法寶可夢名單 
-│   ├── update-rankings.ts  # 獨立自 Smogon 更新單雙打天梯排名
+│   ├── fetch-season.ts     # 下載新賽季合法寶可夢名單並自動註冊
+│   ├── update-rankings.ts  # 獨立自 Smogon Stats 更新單雙打天梯排名與 metadata.json
 │   ├── lib/                # Showdown/Smogon/PokeAPI 解析與本地快取模組
-│   └── rosters/            # 賽季合法精靈名冊快照
+│   └── rosters/            # 賽季合法精靈名冊快照 (champion-m-b/c/d.json)
 ├── src/
 │   ├── assets/
-│   │   └── icons/          # SVG 圖示集中庫
+│   │   └── icons/          # 自繪向量 SVG 圖示集中庫
 │   ├── components/
-│   │   ├── AboutPage.ts    # 關於本站 / 獨立佈告欄畫面
-│   │   ├── Drawer.ts       # 對戰設定側邊抽屜 
-│   │   ├── Header.ts       # 頂部吸附導航列 
+│   │   ├── AboutPage.ts    # 關於本站 / 獨立佈告欄畫面 (#/about)
+│   │   ├── Drawer.ts       # 對戰設定側邊抽屜
+│   │   ├── Footer.ts       # 頁尾狀態列 (版本號、當前賽季與排名更新日期)
+│   │   ├── Header.ts       # 頂部吸附導航列
 │   │   ├── PinDivider.ts   # 速線表動態插入之圖釘分割線
-│   │   └── SpeedTable.ts   # 核心速線表 
+│   │   └── SpeedTable.ts   # 核心四段式凍結速線表
 │   ├── config/
-│   │   └── appConfig.ts    # 全域設定常數 
+│   │   └── appConfig.ts    # 全域設定常數 (預設賽季、自適應斷點、Smogon 設定)
 │   ├── data/
 │   │   ├── aboutInfo.ts    # 佈告欄自訂文字區塊與超連結資訊
-│   │   └── formats/        # 賽季速線資料庫 (champion-m-b.json, index.ts 註冊表,…)
-│   ├── i18n/               # 多語系字典與語系狀態訂閱器
+│   │   └── formats/        # 賽季速線資料庫 (champion-m-b/c/d.json, metadata.json, index.ts)
+│   ├── i18n/               # 多語系字典 (zh-TW, en) 與語系狀態訂閱器
 │   ├── store/
 │   │   └── battleState.ts  # 對戰設定狀態 Store (賽季代號、單雙打、各 Slot 配置)
 │   ├── styles/
@@ -55,13 +69,17 @@ PokeSpeed/
 │   ├── types/
 │   │   └── pokemon.ts      # 寶可夢、速線、Slot 型別定義
 │   ├── utils/
-│   │   ├── imageFallback.ts    # 圖片破損自動替換為替代身頭像
+│   │   ├── imageFallback.ts    # 圖片破損自動替換為替身頭像
 │   │   ├── pinDividerCalc.ts   # 圖釘分割線相對排序與合併邏輯
 │   │   ├── pokemonSearch.ts    # 寶可夢搜尋、快取與下拉選單渲染器
 │   │   ├── security.ts         # escapeHtml, sanitizeUrl, clamp 安全防護
-│   │   └── speedCalc.ts        # 寶可夢 Lv.50 速度實數核心計算公式
-│   └── main.ts             # 應用程式入口點與 SPA 路由掛載
+│   │   ├── speedCalc.ts        # 寶可夢 Lv.50 速度實數核心計算公式
+│   │   └── timing.ts           # 防抖動 (debounce) 工具
+│   ├── main.ts             # 應用程式入口點與 SPA 路由掛載
+│   └── vite-env.d.ts       # Vite 全域常數型別宣告 (__APP_VERSION__)
+├── index.html
 ├── package.json
+├── postcss.config.js
 ├── tailwind.config.js
 ├── tsconfig.json
 └── vite.config.ts
@@ -72,15 +90,15 @@ PokeSpeed/
 ## 快速開始
 
 ### 前置需求 (Prerequisites)
-- [Node.js](https://nodejs.org/) (建議 v18.0.0 以上版本)
-- npm 或 pnpm / yarn
+- [Node.js](https://nodejs.org/) (建議 v22.0.0 以上版本)
+- npm
 
 ### 安裝步驟 (Installation)
 
 1. **複製儲存庫 (Clone Repository)**：
    ```bash
    git clone https://github.com/Thunder1967/PokeSpeed.git
-   cd pokespeed
+   cd PokeSpeed
    ```
 
 2. **安裝依賴套件 (Install Dependencies)**：
@@ -97,62 +115,45 @@ PokeSpeed/
 ---
 
 ## 賽季名冊下載與天梯數據更新
-### 1. 下載指定(新)賽季可用寶可夢 (`npm run fetch:season`)
-當官方公布新賽季規則時，可人工手動執行以下指令以下載該賽季之合法寶可夢名單：
+
+### 1. 下載指定（新）賽季可用寶可夢 (`npm run fetch:season`)
+當官方公布新賽季規則時，可手動執行以下指令下載該賽季之合法寶可夢名單：
 ```bash
-# 預設下載 Regulation M-B 名冊
+# 預設下載 AppConfig 當前賽季名冊
 npm run fetch:season
 
-# 下載指定新賽季 (如 Regulation M-C)
-npm run fetch:season -- --format=m-c
+# 下載指定新賽季 (如 Regulation M-D)
+npm run fetch:season -- --format=m-d
 
 # 強制略過快取重新下載
-npm run fetch:season -- --format=m-c --force
+npm run fetch:season -- --format=m-d --force
 ```
-- 指令會自動將新賽季資料註冊至 `src/config/appConfig.ts`（可用賽季清單）與 `src/data/formats/index.ts`，前端頂部導覽列的賽季下拉選單將自動可選該新賽季。
+- 指令會自動產生 `src/data/formats/champion-<reg>.json` 與 `scripts/rosters/champion-<reg>.json`，並自動註冊至 `src/config/appConfig.ts`、`src/data/formats/index.ts` 與 `src/data/formats/metadata.json`。
+
 ### 2. 獨立更新單雙打天梯排名 (`npm run update:rankings`)
-自 **Smogon Stats (1500+)** 抓取單雙打天梯資料，用於更新既有名冊中寶可夢的單打 (BSS) 與雙打 (VGC) 排名與使用率數值，並將同速階層重新按雙打排名排列：
+自 **Smogon Stats (1500+)** 抓取單雙打天梯資料（Smogon 每月初發布上一個完整月份的統計資料），更新既有名冊中寶可夢的單打 (BSS) 與雙打 (VGC) 排名與使用率數值，同步記錄更新日期至 `src/data/formats/metadata.json`，並將同速階層重新按雙打排名排列：
 ```bash
-# 預設執行：自動更新 appConfig.ts 當前賽季 (如 champion-m-b) 最新天梯排名
+# 預設執行：自動更新 appConfig.ts 當前賽季最新可用天梯排名
 npm run update:rankings
 
-# 手動指定更新特定賽季 (如歷史賽季 champion-m-a)
-npm run update:rankings -- --format=m-a
+# 手動指定更新特定賽季
+npm run update:rankings -- --format=m-c
 
-# 手動指定特定天梯月份 (如 2026-08)
-npm run update:rankings -- --month=2026-08
-
-# 手動指定天梯分段門檻 (如 1760 高端分段)
-npm run update:rankings -- --cutoff=1760
-
-# 組合參數範例
-npm run update:rankings -- --format=m-b --month=2026-08 --cutoff=1500 --force
+# 手動指定特定天梯月份與分段門檻
+npm run update:rankings -- --format=m-c --month=2026-11 --cutoff=1500 --force
 ```
 
-#### 手動微調特定精靈數據
-若僅需個別微調少數寶可夢的單雙打排名或百分比，可直接編輯 json 檔，如： `src/data/formats/champion-m-b.json`：
-```json
-{
-  "id": 1003,
-  "formId": "ting-lu",
-  "nameZh": "古鼎鹿",
-  "nameEn": "Ting-Lu",
-  "baseSpeed": 45,
-  "sprite": "https://play.pokemonshowdown.com/sprites/gen5/tinglu.png",
-  "usageRankSingle": 12,        // 單打天梯排名 (數值越小越熱門)
-  "usageRankDouble": 28,        // 雙打天梯排名 (數值越小越熱門)
-  "usagePercentSingle": 8.42,   // 單打使用率百分比 (%)
-  "usagePercentDouble": 5.16    // 雙打使用率百分比 (%)
-}
-```
+#### 自動化排程與部署 (CI/CD)
+- **每週天梯排程** (`.github/workflows/update-rankings.yml`)：每週日 UTC 00:00 自動執行 `npm run update:rankings`，若偵測到 `src/data/formats/` 有數據更新，將自動提交並呼叫 `deploy.yml` 重新部署至 GitHub Pages。
+- **推送自動部署** (`.github/workflows/deploy.yml`)：推送至 `main` 分支時自動執行單元測試、TypeScript 型別檢驗、Production 依賴安全稽核與打包部署。
 
-#### 繁體中文特殊譯名微調
-如需強制指定特定型態或新寶可夢之中文譯名，可至 `scripts/lib/name-override.json` 進行編輯。
+#### 手動微調特定精靈數據與中文譯名
+- 個別微調排名或使用率可直接編輯對應賽季檔（如 `src/data/formats/champion-m-d.json`）。
+- 強制指定特定型態或新寶可夢之繁體中文譯名，可編輯 `scripts/lib/name-override.json`。
 
 ---
 
 ## 測試與品質檢查 (Testing & Quality)
-專案具備完整的自動化品質檢查體系：
 
 ```bash
 # 執行所有單元測試 (Vitest)
@@ -166,16 +167,14 @@ npm run build
 ```
 
 ### 測試覆蓋範疇 (Test Suites)
-專案涵蓋 12 個測試套件、100 項自動化單元測試，確保核心算式、狀態連動與介面穩定：
+專案涵蓋 14 個測試檔案，確保核心算式、狀態連動與介面穩定：
 - **速度計算公式** (`speedCalc.test.ts`)：性格修正、努力值換算、特性加成、能力階級、順風與圍巾疊加。
 - **圖釘分割線演算法** (`pinDividerCalc.test.ts`)：超越最高速、低於最低速、區間定位、同速合併。
-- **安全防護機制** (`security.test.ts`)：XSS 防禦、跳脫字元、非法 URL 攔截與值域安全 clamp。
+- **安全防護與工具** (`security.test.ts`, `timing.test.ts`)：XSS 防禦、跳脫字元、非法 URL 攔截、值域 clamp 與 debounce。
 - **搜尋引擎與多語系** (`pokemonSearch.test.ts`, `i18n.test.ts`)：中英文雙向模糊匹配、語系切換與動態渲染。
-- **UI 元件渲染** (`SpeedTable.test.ts`, `AboutPage.test.ts`, `Header.test.ts`)：DOM 結構渲染、折疊展開、賽季下拉選單與事件響應。
-- **狀態管理與廣播** (`battleState.test.ts`)：對戰設定 Store 變更、Slot 狀態管理與 rAF 批次通知。
-- **全域配置與自適應** (`appConfig.test.ts`)：網路省流量 (SaveData) 判定與多螢幕寬度自適應斷點。
-- **賽季速線資料庫** (`formats.test.ts`)：多賽季速線資料正確載入與 fallback 回退容錯。
-- **天梯數據解析器** (`smogon-stats.test.ts`)：Smogon 賽制代號動態轉換 (`toSmogonRegCode`) 與天梯統計文字報表解析。
+- **UI 元件渲染** (`SpeedTable.test.ts`, `AboutPage.test.ts`, `Header.test.ts`, `Footer.test.ts`)：DOM 渲染、折疊展開、賽季下拉選單、版本號與排名更新日期連動。
+- **狀態管理與全域配置** (`battleState.test.ts`, `appConfig.test.ts`)：對戰設定 Store、rAF 批次通知與視口/省流量自適應。
+- **賽季速線資料庫與爬蟲** (`formats.test.ts`, `smogon-stats.test.ts`)：多賽季載入、metadata 查詢、fallback 容錯與 Smogon 報表解析。
 
 ---
 

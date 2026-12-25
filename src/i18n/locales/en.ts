@@ -20,6 +20,9 @@ export const en: TranslationSchema = {
     aboutSubtitle: 'VGC Speed Tier & Battle Benchmark Tool',
     appTitleFull: 'PokéSpeed Champion - Pokémon Speed Tier & Battle Benchmark Tool',
     metaDescription: 'PokéSpeed Champion — Pokémon Speed Tier and Battle Benchmark Tool, supporting Singles and Doubles settings.',
+    rankingsUpdatedLabel: 'Rankings Updated',
+    rankingsMonthSuffix: (month: string) => `${month} data`,
+    rankingsPending: 'Pending data',
   },
   drawer: {
     title: 'Battle Settings',

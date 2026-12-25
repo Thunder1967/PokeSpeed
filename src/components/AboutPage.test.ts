@@ -72,6 +72,7 @@ describe('AboutPage & Markdown Parser', () => {
       const cleanup = renderAboutPage(container);
 
       expect(container.querySelector('#btn-back-to-table')).not.toBeNull();
+      expect(container.querySelector('#about-app-version')?.textContent?.trim()).toMatch(/^v\d+\.\d+\.\d+/);
       expect(container.querySelectorAll('article').length).toBe(aboutInfo['zh-TW'].length);
 
       // Check clicking back button changes hash to #/

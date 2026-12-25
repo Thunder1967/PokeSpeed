@@ -1,6 +1,7 @@
 import { aboutInfo, InfoBlock } from '../data/aboutInfo';
 import { getLocale, t, subscribeLocale } from '../i18n';
 import { escapeHtml, sanitizeUrl } from '../utils/security';
+import { getAppVersion } from './Footer';
 
 /**
  * Parses markdown-style links [text](url) and bold **text** securely.
@@ -80,9 +81,14 @@ export function renderAboutPage(container: HTMLElement): () => void {
 
           <div class="flex items-center gap-2 text-right">
             <div class="flex flex-col items-end">
-              <h2 class="text-lg sm:text-xl font-bold text-white tracking-wide">
-                ${dict.common.aboutTitle}
-              </h2>
+              <div class="flex items-center gap-2">
+                <h2 class="text-lg sm:text-xl font-bold text-white tracking-wide">
+                  ${dict.common.aboutTitle}
+                </h2>
+                <span id="about-app-version" class="px-2 py-0.5 rounded-full bg-blue-500/15 border border-blue-500/25 font-mono text-xs text-blue-300">
+                  v${escapeHtml(getAppVersion())}
+                </span>
+              </div>
               <span class="text-xs text-gray-400 font-medium">
                 ${dict.common.aboutSubtitle}
               </span>
