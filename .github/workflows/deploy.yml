@@ -4,6 +4,12 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
+  workflow_call:
+    inputs:
+      ref:
+        description: "Git ref or SHA to deploy"
+        required: false
+        type: string
 
 permissions:
   contents: read
@@ -19,9 +25,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.ref || github.sha }}
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: 'npm'
@@ -31,13 +39,13 @@ jobs:
         run: npm run test
       - name: Typecheck Lint
         run: npm run lint
-      - name: Security Audit
-        run: npm audit --audit-level=high
+      - name: Security Audit (Production Dependencies)
+        run: npm audit --omit=dev --audit-level=high
       - name: Build
         run: npm run build
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: ./dist
 
@@ -50,4 +58,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

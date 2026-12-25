@@ -5,9 +5,6 @@ on:
     - cron: '0 0 * * 0' # 每週日 UTC 00:00 (每 7 天自動執行一次)
   workflow_dispatch:
 
-permissions:
-  contents: write
-
 concurrency:
   group: "rankings-update"
   cancel-in-progress: true
@@ -15,12 +12,17 @@ concurrency:
 jobs:
   update-rankings:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.git_diff.outputs.changed }}
+      sha: ${{ steps.commit_push.outputs.sha }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: 'npm'
@@ -44,6 +46,7 @@ jobs:
           fi
 
       - name: Commit and Push changes
+        id: commit_push
         if: steps.git_diff.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
@@ -51,3 +54,15 @@ jobs:
           git add src/data/formats/
           git commit -m "chore(data): auto-update ladder rankings for current season [skip ci]"
           git push origin main
+          echo "sha=$(git rev-parse HEAD)" >> $GITHUB_OUTPUT
+
+  deploy-pages:
+    needs: update-rankings
+    if: needs.update-rankings.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml
+    with:
+      ref: ${{ needs.update-rankings.outputs.sha }}
