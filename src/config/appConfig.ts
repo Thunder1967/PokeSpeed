@@ -86,8 +86,14 @@ export interface AppConfigType {
 
 export const AppConfig: AppConfigType = {
   season: {
-    currentSeason: 'champion-m-c',
+    currentSeason: 'champion-m-d',
     availableSeasons: [
+      {
+        id: 'champion-m-d',
+        regulation: 'm-d',
+        nameZh: 'Regulation M-D',
+        nameEn: 'Regulation M-D',
+      },
       {
         id: 'champion-m-c',
         regulation: 'm-c',

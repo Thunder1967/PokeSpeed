@@ -1,11 +1,13 @@
+import championMD from './champion-m-d.json';
 import championMC from './champion-m-c.json';
 import { SpeedTableData } from '../../types/pokemon';
 import championMB from './champion-m-b.json';
 import { AppConfig } from '../../config/appConfig';
 
-export { championMC, championMB };
+export { championMD, championMC, championMB };
 
 export const formatDataRegistry: Record<string, SpeedTableData> = {
+  'champion-m-d': championMD as unknown as SpeedTableData,
   'champion-m-c': championMC as unknown as SpeedTableData,
   'champion-m-b': championMB as unknown as SpeedTableData,
 };
