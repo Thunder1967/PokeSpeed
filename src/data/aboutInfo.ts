@@ -36,7 +36,7 @@ export const aboutInfo: AboutData = {
       id: 'features',
       title: '功能介紹',
       tag: '功能',
-      content: '**速線比較介紹：**可在 "對戰設定" 中設置要比較的敵方狀態和我方寶可夢狀態。敵方狀態會被套用至所有種族值，計算出對應的速度實數，也就是 "敵方實數" 項 ; 比較器會依照我方寶可夢速度實數標示出指定敵方狀態下比我方快的寶可夢。此外，比較器支援雙打比較。\n**搜尋框介紹：**可用寶可夢中文名、英文名、速度種族值進行查詢。\n**備註：**站上顯示的寶可夢排名僅供參考，不一定是最新資料'
+      content: '**速線比較介紹：**可在 "對戰設定" 中設置敵方基準狀態，並自由新增多個我方比較槽位同步標示各寶可夢在速線表上的位置。點擊速線表任一列可將該列與其上方較快列標色，再次點擊同一列即可取消。\n**排名切換與搜尋框：**頂部「單打／雙打」切換僅調整寶可夢使用率排名排序；搜尋框可用寶可夢中文名、英文名、速度種族值進行查詢。\n**備註：**站上顯示的寶可夢排名僅供參考，不一定是最新資料'
     },
     {
       id: 'github',
@@ -75,13 +75,13 @@ export const aboutInfo: AboutData = {
       id: 'features',
       title: 'Features',
       tag: 'Features',
-      content: '**Speed Tier Comparison:** In "Battle Settings", you can configure battle modifiers for both the enemy benchmark and your own Pokémon. The enemy modifiers are applied across all base speed tiers to calculate corresponding actual speed stats (shown in the "Enemy Speed" column). The comparator marks Pokémon that outspeed yours under the specified enemy conditions. In addition, the comparator fully supports Doubles comparison.\n**Search Bar:** Search instantly by Pokémon Chinese name, English name, or base speed stat.\n**Note:** The Pokémon usage rankings displayed on the site are for reference and may not always reflect real-time live ladder data.'
+      content: '**Speed Tier Comparison:** In "Battle Settings", configure the enemy benchmark modifiers and freely add as many comparison slots as you need to pin your Pokémon directly on the speed table. Click any row in the speed table to highlight that row and all faster rows above it; click the same row again to clear.\n**Rankings & Search Bar:** The Singles/Doubles toggle switches usage ranking sort order only. Search instantly by Pokémon Chinese name, English name, or base speed stat.\n**Note:** The Pokémon usage rankings displayed on the site are for reference and may not always reflect real-time live ladder data.'
     },
     {
       id: 'github',
       title: 'GitHub',
       tag: 'Open Source',
-      content: '[GitHub Link](https://github.com/Thunder1967/PokéSpeed)'
+      content: '[GitHub Link](https://github.com/Thunder1967/PokeSpeed)'
     },
     {
       id: 'sources',

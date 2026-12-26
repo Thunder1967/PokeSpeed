@@ -5,7 +5,7 @@
 
 線上網站 -> https://thunder1967.github.io/PokeSpeed/
 
-[![Version](https://img.shields.io/badge/Version-v1.1.0-informational)](./package.json)
+[![Version](https://img.shields.io/badge/Version-v1.2.0-informational)](./package.json)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue?logo=typescript)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-8.x-646CFF?logo=vite)](https://vitejs.dev/)
 [![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.x-38B2AC?logo=tailwind-css)](https://tailwindcss.com/)
@@ -21,11 +21,13 @@
 - 搜尋框可用寶可夢中文名、英文名、速度種族值進行即時查詢並自動捲動聚焦。
 - 依螢幕寬度與省流量模式 (`saveData`) 自動調整顯示隻數，並提供一鍵展開全部同速寶可夢。
 
-### 速線比較器與動態圖釘
-可在「對戰設定」中設置要比較的敵方狀態和我方寶可夢狀態：
+### 速線比較器、動態圖釘與手動列標色
+可在「對戰設定」中設置敵方基準狀態，並自由新增多個我方比較槽位進行同步分析：
 - 敵方狀態會套用至所有種族值，計算出對應的速度實數（即「敵方實數」欄）。
-- 支援單打 / 雙打模式切換，並完整支援努力值 (0~32)、性格修正、能力階級 (-6~+6)、順風、講究圍巾、特性加速 (1.5x / 2.0x) 與麻痺等 Lv.50 逐步向下取整算式。
-- 比較器會依我方寶可夢實數標示威脅警戒，並以動態向量圖釘分割線標定速線分水嶺（雙打同速自動合併）。
+- **比較槽位與單雙打分離**：頂部「單打 / 雙打」切換僅調整使用率排名排序（速線表同種族值排序與搜尋建議排序）；比較槽位預設 1 槽、最少保留 1 槽、不設上限，並支援一鍵新增與刪除。
+- 完整支援努力值 (0~32)、性格修正、能力階級 (-6~+6)、順風、講究圍巾、特性加速 (1.5x / 2.0x) 與麻痺等 Lv.50 逐步向下取整算式。
+- 各比較槽位透過專屬色動態向量圖釘分割線標定速線分水嶺（多人同速自動合併，4 隻以上自動折疊為 `+N` 徽章並提供可捲動詳情 Tooltip）。
+- **整列點擊標色**：點擊速線表任一列可將該列（附基準下邊框）與其上方較快列標記為柔和紅，再次點擊同一基準列即可取消。
 
 ### 雙語切換與狀態資訊
 - 支援繁體中文 (`zh-TW`) 與英文 (`en`) 即時切換。
@@ -70,11 +72,12 @@ PokeSpeed/
 │   │   └── pokemon.ts      # 寶可夢、速線、Slot 型別定義
 │   ├── utils/
 │   │   ├── imageFallback.ts    # 圖片破損自動替換為替身頭像
-│   │   ├── pinDividerCalc.ts   # 圖釘分割線相對排序與合併邏輯
+│   │   ├── pinDividerCalc.ts   # 圖釘分割線相對排序與多人同速合併邏輯
 │   │   ├── pokemonSearch.ts    # 寶可夢搜尋、快取與下拉選單渲染器
 │   │   ├── security.ts         # escapeHtml, sanitizeUrl, clamp 安全防護
+│   │   ├── slotColors.ts       # 無上限比較槽位色票系統（前 8 組精選色 + 黃金角 HSL）
 │   │   ├── speedCalc.ts        # 寶可夢 Lv.50 速度實數核心計算公式
-│   │   └── timing.ts           # 防抖動 (debounce) 工具
+│   │   └── timing.ts           # 防抖動 (debounce + cancel) 工具
 │   ├── main.ts             # 應用程式入口點與 SPA 路由掛載
 │   └── vite-env.d.ts       # Vite 全域常數型別宣告 (__APP_VERSION__)
 ├── index.html
@@ -167,13 +170,13 @@ npm run build
 ```
 
 ### 測試覆蓋範疇 (Test Suites)
-專案涵蓋 14 個測試檔案，確保核心算式、狀態連動與介面穩定：
+專案涵蓋 17 個測試檔案，確保核心算式、狀態連動與介面穩定：
 - **速度計算公式** (`speedCalc.test.ts`)：性格修正、努力值換算、特性加成、能力階級、順風與圍巾疊加。
-- **圖釘分割線演算法** (`pinDividerCalc.test.ts`)：超越最高速、低於最低速、區間定位、同速合併。
-- **安全防護與工具** (`security.test.ts`, `timing.test.ts`)：XSS 防禦、跳脫字元、非法 URL 攔截、值域 clamp 與 debounce。
+- **圖釘分割線與色票演算法** (`pinDividerCalc.test.ts`, `slotColors.test.ts`)：超越最高速、低於最低速、區間定位、多人同速合併、8 組精選色與無上限黃金角 HSL 色彩生成。
+- **安全防護與工具** (`security.test.ts`, `timing.test.ts`)：XSS 防禦、跳脫字元、非法 URL 攔截、值域 clamp 與可取消 debounce。
 - **搜尋引擎與多語系** (`pokemonSearch.test.ts`, `i18n.test.ts`)：中英文雙向模糊匹配、語系切換與動態渲染。
-- **UI 元件渲染** (`SpeedTable.test.ts`, `AboutPage.test.ts`, `Header.test.ts`, `Footer.test.ts`)：DOM 渲染、折疊展開、賽季下拉選單、版本號與排名更新日期連動。
-- **狀態管理與全域配置** (`battleState.test.ts`, `appConfig.test.ts`)：對戰設定 Store、rAF 批次通知與視口/省流量自適應。
+- **UI 元件渲染** (`SpeedTable.test.ts`, `Drawer.test.ts`, `PinDivider.test.ts`, `AboutPage.test.ts`, `Header.test.ts`, `Footer.test.ts`)：DOM 渲染、動態槽位增刪與重編、手動整列點擊標色、同速圖釘釘選與溢位徽章、折疊展開、賽季下拉選單與版本號連動。
+- **狀態管理與全域配置** (`battleState.test.ts`, `appConfig.test.ts`)：對戰設定 Store、無上限動態槽位、rAF 批次通知與視口/省流量自適應。
 - **賽季速線資料庫與爬蟲** (`formats.test.ts`, `smogon-stats.test.ts`)：多賽季載入、metadata 查詢、fallback 容錯與 Smogon 報表解析。
 
 ---

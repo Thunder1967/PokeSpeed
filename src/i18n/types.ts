@@ -5,6 +5,7 @@ export interface TranslationSchema {
     appTitle: string;
     singleBattle: string;
     doubleBattle: string;
+    rankingModeTooltip: string;
     seasonAria: string;
     battleSettings: string;
     searchPlaceholder: string;
@@ -27,11 +28,11 @@ export interface TranslationSchema {
   drawer: {
     title: string;
     close: string;
-    modeDoublesBadge: string;
-    modeSinglesBadge: string;
+    addSlot: string;
     enemyBenchmarkTitle: string;
-    playerATitle: string;
-    playerBTitle: string;
+    comparisonSlotTitle: (index: number) => string;
+    removeSlotAria: string;
+    removeSlotMinHint: string;
     speedBenchmarkBadge: string;
     realSpeedBadge: (speed: number | string) => string;
     selectedPokemon: string;
@@ -71,8 +72,7 @@ export interface TranslationSchema {
     rankTooltipDoubles: string;
   };
   pinDivider: {
-    playerA: string;
-    playerB: string;
+    slotLabel: (index: number) => string;
     speedTieTitle: string;
     speedLabel: (speed: number) => string;
     slotPosition: string;

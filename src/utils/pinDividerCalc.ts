@@ -1,6 +1,7 @@
-import { SlotState } from '../types/pokemon';
+import { ComparisonSlot, SlotColorTheme, SlotState } from '../types/pokemon';
 import { DEFAULT_SUBSTITUTE_SPRITE } from '../config/appConfig';
 import { t, getLocale, SupportedLocale } from '../i18n';
+import { calcFinalSpeed } from './speedCalc';
 
 export interface RowSpeedInfo {
   baseSpeed: number;
@@ -15,48 +16,33 @@ export interface DividerPosition {
   afterBase?: number;
 }
 
-export interface PlayerPinInfo {
-  slotKey: 'playerA' | 'playerB';
+export interface SlotPinPokemonInfo {
+  formId: string;
+  nameZh: string;
+  nameEn: string;
+  sprite: string;
+  baseSpeed: number;
+}
+
+export interface SlotPinEntry {
+  slotId: string;
+  /** 1-based visual slot index (e.g. 1 -> 我方 1 / Slot 1) */
+  displayIndex: number;
+  color: SlotColorTheme;
   label: string;
   speed: number;
-  color: 'emerald' | 'violet';
-  position: DividerPosition;
-  pokemon: {
-    nameZh: string;
-    nameEn: string;
-    sprite: string;
-    baseSpeed: number;
-  };
+  pokemon: SlotPinPokemonInfo;
   slotState: SlotState;
   tooltip: string;
 }
 
-export interface MergedPinInfo {
-  isMerged: true;
-  label: string;
+export interface PinDividerGroup {
   speed: number;
   position: DividerPosition;
-  pokemonA: {
-    nameZh: string;
-    nameEn: string;
-    sprite: string;
-    baseSpeed: number;
-  };
-  slotStateA: SlotState;
-  tooltipA: string;
-  pokemonB: {
-    nameZh: string;
-    nameEn: string;
-    sprite: string;
-    baseSpeed: number;
-  };
-  slotStateB: SlotState;
-  tooltipB: string;
+  isMerged: boolean;
+  label: string;
+  entries: SlotPinEntry[];
 }
-
-export type PinDividerItem = 
-  | ({ isMerged: false } & PlayerPinInfo)
-  | MergedPinInfo;
 
 /**
  * Formats EVs count (0-32) to actual EV value (0-252).
@@ -103,8 +89,13 @@ export function formatSlotBuffs(slot: SlotState, locale: SupportedLocale = getLo
 /**
  * Normalizes Pokemon info from a SlotState with fallbacks.
  */
-export function getSlotPokemonInfo(slot: SlotState, defaultZh: string, defaultEn: string) {
+export function getSlotPokemonInfo(
+  slot: SlotState,
+  defaultZh: string,
+  defaultEn: string
+): SlotPinPokemonInfo {
   return {
+    formId: slot.pokemon?.formId ?? '',
     nameZh: slot.pokemon?.nameZh ?? defaultZh,
     nameEn: slot.pokemon?.nameEn ?? defaultEn,
     sprite: (slot.pokemon?.sprite && slot.pokemon.sprite.trim() !== '') ? slot.pokemon.sprite : DEFAULT_SUBSTITUTE_SPRITE,
@@ -159,8 +150,8 @@ export function formatSlotTooltip(slot: SlotState, label: string, realSpeed: num
   const stageText = slot.stages !== 0 ? `${dict.pinDivider.stageLabel}: ${slot.stages > 0 ? '+' : ''}${slot.stages}` : null;
   const buffStr = formatSlotBuffs(slot, locale);
   const stageStr = stageText ? ` | ${stageText}` : '';
-  const pokeName = slot.pokemon 
-    ? (isEn ? `${slot.pokemon.nameEn} (${slot.pokemon.nameZh})` : `${slot.pokemon.nameZh} (${slot.pokemon.nameEn})`) 
+  const pokeName = slot.pokemon
+    ? (isEn ? `${slot.pokemon.nameEn} (${slot.pokemon.nameZh})` : `${slot.pokemon.nameZh} (${slot.pokemon.nameEn})`)
     : label;
   const baseSpeed = slot.pokemon?.baseSpeed ?? slot.baseSpeed ?? 100;
   const baseLabel = isEn ? 'Base' : '種族';
@@ -174,94 +165,59 @@ ${evLabel}: ${actualEv} (${slot.evs}) | ${natureLabel}: ${natureText}${stageStr}
 ${statusLabel}: ${buffStr}`;
 }
 
-function createSinglePin(
-  slotKey: 'playerA' | 'playerB',
-  poke: ReturnType<typeof getSlotPokemonInfo>,
-  slot: SlotState,
-  speed: number,
-  color: 'emerald' | 'violet',
-  rows: RowSpeedInfo[],
-  fallbackLabel: string,
-  locale: SupportedLocale = getLocale()
-): PinDividerItem {
-  const isEn = locale === 'en';
-  return {
-    isMerged: false,
-    slotKey,
-    label: isEn ? poke.nameEn : poke.nameZh,
-    speed,
-    color,
-    position: findDividerPosition(rows, speed),
-    pokemon: poke,
-    slotState: slot,
-    tooltip: formatSlotTooltip(slot, fallbackLabel, speed, locale)
-  };
-}
-
 /**
- * Calculates pin divider items for battle slots.
- * Handles single/double battle modes and merges pins when speeds tie.
- * If a slot has no pokemon/baseSpeed selected, it generates no pin.
+ * Calculates pin divider groups for an arbitrary number of comparison slots.
+ * Slots with identical speed and divider position are automatically merged into a group.
+ * Results are sorted descending by speed (fastest divider at top).
  */
 export function calcPinDividers(
   rows: RowSpeedInfo[],
-  isDouble: boolean,
-  slotA: SlotState,
-  speedA: number,
-  slotB: SlotState,
-  speedB: number,
+  comparisonSlots: readonly ComparisonSlot[],
   locale: SupportedLocale = getLocale()
-): PinDividerItem[] {
-  const hasA = slotA.baseSpeed !== undefined;
-  const hasB = isDouble && slotB.baseSpeed !== undefined;
-
-  if (!hasA && !hasB) {
-    return [];
-  }
-
+): PinDividerGroup[] {
   const isEn = locale === 'en';
-  const labelA = isEn ? 'Player A' : '我方 A';
-  const labelB = isEn ? 'Player B' : '我方 B';
+  const groupMap = new Map<string, PinDividerGroup>();
 
-  const pokeA = getSlotPokemonInfo(slotA, '我方 A', 'Player A');
-  const pokeB = getSlotPokemonInfo(slotB, '我方 B', 'Player B');
+  comparisonSlots.forEach((slot, index) => {
+    if (slot.baseSpeed === undefined) return;
 
-  if (hasA && !hasB) {
-    return [createSinglePin('playerA', pokeA, slotA, speedA, 'emerald', rows, labelA, locale)];
-  }
+    const displayIndex = index + 1;
+    const defaultZh = `我方 ${displayIndex}`;
+    const defaultEn = `Slot ${displayIndex}`;
+    const fallbackLabel = isEn ? defaultEn : defaultZh;
 
-  if (!hasA && hasB) {
-    return [createSinglePin('playerB', pokeB, slotB, speedB, 'violet', rows, labelB, locale)];
-  }
+    const speed = calcFinalSpeed(slot.baseSpeed, slot);
+    const position = findDividerPosition(rows, speed);
+    const poke = getSlotPokemonInfo(slot, defaultZh, defaultEn);
+    const entryLabel = isEn ? poke.nameEn : poke.nameZh;
 
-  // Both A and B are active
-  const posA = findDividerPosition(rows, speedA);
-  const posB = findDividerPosition(rows, speedB);
+    const entry: SlotPinEntry = {
+      slotId: slot.id,
+      displayIndex,
+      color: slot.color,
+      label: entryLabel,
+      speed,
+      pokemon: poke,
+      slotState: slot,
+      tooltip: formatSlotTooltip(slot, fallbackLabel, speed, locale),
+    };
 
-  // Check if speeds tie and positions are identical
-  const isSamePos = posA.type === posB.type && posA.afterBase === posB.afterBase;
-  if (speedA === speedB && isSamePos) {
-    const nameA = isEn ? pokeA.nameEn : pokeA.nameZh;
-    const nameB = isEn ? pokeB.nameEn : pokeB.nameZh;
-    return [
-      {
-        isMerged: true,
-        label: `${nameA} & ${nameB}`,
-        speed: speedA,
-        position: posA,
-        pokemonA: pokeA,
-        slotStateA: slotA,
-        tooltipA: formatSlotTooltip(slotA, labelA, speedA, locale),
-        pokemonB: pokeB,
-        slotStateB: slotB,
-        tooltipB: formatSlotTooltip(slotB, labelB, speedB, locale)
-      }
-    ];
-  }
+    const groupKey = `${speed}|${position.type}|${position.afterBase ?? ''}`;
+    const existing = groupMap.get(groupKey);
+    if (existing) {
+      existing.entries.push(entry);
+      existing.isMerged = existing.entries.length > 1;
+      existing.label = existing.entries.map(e => e.label).join(' & ');
+    } else {
+      groupMap.set(groupKey, {
+        speed,
+        position,
+        isMerged: false,
+        label: entryLabel,
+        entries: [entry],
+      });
+    }
+  });
 
-  return [
-    createSinglePin('playerA', pokeA, slotA, speedA, 'emerald', rows, labelA, locale),
-    createSinglePin('playerB', pokeB, slotB, speedB, 'violet', rows, labelB, locale)
-  ];
+  return Array.from(groupMap.values()).sort((a, b) => b.speed - a.speed);
 }
-

@@ -11,11 +11,12 @@ describe('i18n module', () => {
     expect(getLocale()).toBe('zh-TW');
     expect(t().common.battleSettings).toBe('對戰設定');
     expect(t().table.colDynamic).toBe('敵方實數');
-    expect(t().drawer.modeDoublesBadge).toBe('雙打 3 基準');
-    expect(t().drawer.modeSinglesBadge).toBe('單打 2 基準');
+    expect(t().drawer.addSlot).toBe('新增槽位');
+    expect(t().drawer.comparisonSlotTitle(1)).toBe('我方 1');
     expect(t().drawer.abilityNone).toBe('無 (1.0x)');
     expect(t().drawer.abilityProtoQuark).toContain('1.5x');
     expect(t().drawer.abilityWeather).toContain('2.0x');
+    expect(t().pinDivider.speedTieTitle).toBe('同速分水嶺');
   });
 
   it('switches to en and updates dictionary', () => {
@@ -24,11 +25,12 @@ describe('i18n module', () => {
     expect(t().common.battleSettings).toBe('Battle Settings');
     expect(t().table.colDynamic).toBe('Enemy Speed');
     expect(t().drawer.enemyBenchmarkTitle).toBe('Enemy Benchmark');
-    expect(t().drawer.modeDoublesBadge).toBe('Doubles (3 Slots)');
-    expect(t().drawer.modeSinglesBadge).toBe('Singles (2 Slots)');
+    expect(t().drawer.addSlot).toBe('Add Slot');
+    expect(t().drawer.comparisonSlotTitle(1)).toBe('Slot 1');
     expect(t().drawer.abilityNone).toBe('None (1.0x)');
     expect(t().drawer.abilityProtoQuark).toContain('1.5x');
     expect(t().drawer.abilityWeather).toContain('2.0x');
+    expect(t().pinDivider.speedTieTitle).toBe('Speed Tie Threshold');
   });
 
   it('notifies subscribers upon locale switch', () => {
@@ -47,7 +49,7 @@ describe('i18n module', () => {
 
   it('provides correct Pokemon primary and secondary names based on locale', () => {
     const poke = { nameZh: '烈咬陸鯊', nameEn: 'Garchomp' };
-    
+
     setLocale('zh-TW');
     expect(getPokemonDisplayNames(poke)).toEqual({
       primary: '烈咬陸鯊',

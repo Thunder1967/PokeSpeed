@@ -19,7 +19,7 @@ function renderSeasonOptions(locale: SupportedLocale, activeId: string): string 
     .join('');
 }
 
-export function renderHeader(container: HTMLElement) {
+export function renderHeader(container: HTMLElement): () => void {
   const currentLang = getLocale();
   const dict = t(currentLang);
   const currentFormat = battleStore.get().activeFormat;
@@ -46,9 +46,9 @@ export function renderHeader(container: HTMLElement) {
             </svg>
           </div>
           <!-- Mobile Mode Toggle -->
-          <div class="flex gap-1 bg-black/40 p-1 rounded-lg border border-white/5">
-            <button id="btn-mode-single-m" class="px-2.5 py-1 rounded text-xs font-bold bg-white/10 text-white shadow transition-colors">${dict.common.singleBattle}</button>
-            <button id="btn-mode-double-m" class="px-2.5 py-1 rounded text-xs font-bold text-gray-400 hover:text-white transition-colors">${dict.common.doubleBattle}</button>
+          <div id="ranking-mode-group-m" title="${escapeHtml(dict.common.rankingModeTooltip)}" aria-label="${escapeHtml(dict.common.rankingModeTooltip)}" class="flex gap-1 bg-black/40 p-1 rounded-lg border border-white/5">
+            <button id="btn-mode-single-m" title="${escapeHtml(dict.common.rankingModeTooltip)}" class="px-2.5 py-1 rounded text-xs font-bold bg-white/10 text-white shadow transition-colors">${dict.common.singleBattle}</button>
+            <button id="btn-mode-double-m" title="${escapeHtml(dict.common.rankingModeTooltip)}" class="px-2.5 py-1 rounded text-xs font-bold text-gray-400 hover:text-white transition-colors">${dict.common.doubleBattle}</button>
           </div>
         </div>
       </div>
@@ -74,10 +74,10 @@ export function renderHeader(container: HTMLElement) {
           </svg>
         </div>
 
-        <!-- Desktop Battle Mode Toggle -->
-        <div class="hidden md:flex gap-2 bg-black/40 p-1 rounded-lg border border-white/5">
-          <button id="btn-mode-single" class="px-3 py-1 rounded text-sm font-bold bg-white/10 text-white shadow transition-colors">${dict.common.singleBattle}</button>
-          <button id="btn-mode-double" class="px-3 py-1 rounded text-sm font-bold text-gray-400 hover:text-white transition-colors">${dict.common.doubleBattle}</button>
+        <!-- Desktop Ranking Mode Toggle -->
+        <div id="ranking-mode-group" title="${escapeHtml(dict.common.rankingModeTooltip)}" aria-label="${escapeHtml(dict.common.rankingModeTooltip)}" class="hidden md:flex gap-2 bg-black/40 p-1 rounded-lg border border-white/5">
+          <button id="btn-mode-single" title="${escapeHtml(dict.common.rankingModeTooltip)}" class="px-3 py-1 rounded text-sm font-bold bg-white/10 text-white shadow transition-colors">${dict.common.singleBattle}</button>
+          <button id="btn-mode-double" title="${escapeHtml(dict.common.rankingModeTooltip)}" class="px-3 py-1 rounded text-sm font-bold text-gray-400 hover:text-white transition-colors">${dict.common.doubleBattle}</button>
         </div>
         
         <div class="flex items-center gap-2 w-full md:w-auto justify-between md:justify-end">
@@ -151,26 +151,31 @@ export function renderHeader(container: HTMLElement) {
   const btnDouble = document.getElementById('btn-mode-double')!;
   const btnSingleM = document.getElementById('btn-mode-single-m');
   const btnDoubleM = document.getElementById('btn-mode-double-m');
+  const rankingGroup = document.getElementById('ranking-mode-group');
+  const rankingGroupM = document.getElementById('ranking-mode-group-m');
 
-  const setBattleMode = (isDouble: boolean) => {
+  const setRankingMode = (isDouble: boolean) => {
     ensureTableView();
-    battleStore.set(state => state.isDoubleBattle = isDouble);
+    battleStore.setRankingMode(isDouble ? 'double' : 'single');
   };
 
-  btnSingle.addEventListener('click', () => setBattleMode(false));
-  btnSingleM?.addEventListener('click', () => setBattleMode(false));
-  btnDouble.addEventListener('click', () => setBattleMode(true));
-  btnDoubleM?.addEventListener('click', () => setBattleMode(true));
+  btnSingle.addEventListener('click', () => setRankingMode(false));
+  btnSingleM?.addEventListener('click', () => setRankingMode(false));
+  btnDouble.addEventListener('click', () => setRankingMode(true));
+  btnDoubleM?.addEventListener('click', () => setRankingMode(true));
 
   // Update UI on state change
   const updateModeButtons = (isDouble: boolean) => {
     const activeClass = "px-3 py-1 rounded text-sm font-bold bg-white/10 text-white shadow transition-colors";
     const inactiveClass = "px-3 py-1 rounded text-sm font-bold text-gray-400 hover:text-white transition-colors";
+    const activeClassM = "px-2.5 py-1 rounded text-xs font-bold bg-white/10 text-white shadow transition-colors";
+    const inactiveClassM = "px-2.5 py-1 rounded text-xs font-bold text-gray-400 hover:text-white transition-colors";
     btnSingle.className = isDouble ? inactiveClass : activeClass;
     btnDouble.className = isDouble ? activeClass : inactiveClass;
-    if (btnSingleM) btnSingleM.className = isDouble ? inactiveClass : activeClass;
-    if (btnDoubleM) btnDoubleM.className = isDouble ? activeClass : inactiveClass;
+    if (btnSingleM) btnSingleM.className = isDouble ? inactiveClassM : activeClassM;
+    if (btnDoubleM) btnDoubleM.className = isDouble ? activeClassM : inactiveClassM;
   };
+  updateModeButtons(battleStore.get().rankingMode === 'double');
 
   // Season Select Event Listeners
   const seasonSelect = document.getElementById('season-select') as HTMLSelectElement | null;
@@ -178,9 +183,7 @@ export function renderHeader(container: HTMLElement) {
 
   const onSeasonChange = (newFormatId: string) => {
     ensureTableView();
-    battleStore.set(state => {
-      state.activeFormat = newFormatId;
-    });
+    battleStore.setActiveFormat(newFormatId);
   };
 
   seasonSelect?.addEventListener('change', (e) => {
@@ -215,8 +218,9 @@ export function renderHeader(container: HTMLElement) {
   };
 
   // Update UI on battleStore state change
-  battleStore.subscribe(state => {
-    updateModeButtons(state.isDoubleBattle);
+  const unsubscribeStore = battleStore.subscribe(state => {
+    const isDouble = state.rankingMode === 'double';
+    updateModeButtons(isDouble);
     if (state.activeFormat !== currentFormatId) {
       currentFormatId = state.activeFormat;
       if (seasonSelect && seasonSelect.value !== currentFormatId) {
@@ -227,20 +231,21 @@ export function renderHeader(container: HTMLElement) {
       }
       allPokemon = getAllPokemon(getFormatData(currentFormatId));
       if (searchInput && searchInput.value.trim()) {
-        currentMatches = searchPokemon(allPokemon, searchInput.value.trim(), state.isDoubleBattle, 6);
+        currentMatches = searchPokemon(allPokemon, searchInput.value.trim(), isDouble, 6);
         renderSearchResults();
       }
     }
   });
 
   const handleSearchInput = debounce((term: string) => {
-    if (!term.trim()) {
+    const liveTerm = searchInput.value;
+    if (!liveTerm.trim()) {
       currentMatches = [];
       searchResults.classList.add('hidden');
       return;
     }
 
-    const isDouble = battleStore.get().isDoubleBattle;
+    const isDouble = battleStore.get().rankingMode === 'double';
     currentMatches = searchPokemon(allPokemon, term, isDouble, 6);
     renderSearchResults();
   }, 120);
@@ -248,6 +253,7 @@ export function renderHeader(container: HTMLElement) {
   searchInput.addEventListener('input', (e) => {
     const term = (e.target as HTMLInputElement).value;
     if (!term.trim()) {
+      handleSearchInput.cancel();
       currentMatches = [];
       searchResults.classList.add('hidden');
       return;
@@ -260,6 +266,7 @@ export function renderHeader(container: HTMLElement) {
     if (e.key === 'Enter') {
       if (currentMatches.length > 0) {
         e.preventDefault();
+        handleSearchInput.cancel();
         ensureTableView();
         const top = currentMatches[0];
         focusAndHighlightPokemon(top.formId, top.baseSpeed.toString());
@@ -274,6 +281,7 @@ export function renderHeader(container: HTMLElement) {
   searchResults.addEventListener('click', (e) => {
     const item = (e.target as HTMLElement).closest('.search-item') as HTMLElement;
     if (item) {
+      handleSearchInput.cancel();
       ensureTableView();
       const base = item.getAttribute('data-base');
       const formId = item.getAttribute('data-form-id');
@@ -287,14 +295,15 @@ export function renderHeader(container: HTMLElement) {
   });
 
   // Close search when clicking outside
-  document.addEventListener('click', (e) => {
+  const onDocClick = (e: MouseEvent) => {
     if (!searchInput.contains(e.target as Node) && !searchResults.contains(e.target as Node)) {
       searchResults.classList.add('hidden');
     }
-  });
+  };
+  document.addEventListener('click', onDocClick);
 
   // Subscribe to locale changes for reactive header updates
-  subscribeLocale((newLocale, newDict) => {
+  const unsubscribeLocale = subscribeLocale((newLocale, newDict) => {
     if (langSelect && langSelect.value !== newLocale) {
       langSelect.value = newLocale;
     }
@@ -307,10 +316,30 @@ export function renderHeader(container: HTMLElement) {
     if (searchInput) {
       searchInput.placeholder = newDict.common.searchPlaceholder;
     }
-    if (btnSingle) btnSingle.textContent = newDict.common.singleBattle;
-    if (btnDouble) btnDouble.textContent = newDict.common.doubleBattle;
-    if (btnSingleM) btnSingleM.textContent = newDict.common.singleBattle;
-    if (btnDoubleM) btnDoubleM.textContent = newDict.common.doubleBattle;
+    if (btnSingle) {
+      btnSingle.textContent = newDict.common.singleBattle;
+      btnSingle.title = newDict.common.rankingModeTooltip;
+    }
+    if (btnDouble) {
+      btnDouble.textContent = newDict.common.doubleBattle;
+      btnDouble.title = newDict.common.rankingModeTooltip;
+    }
+    if (btnSingleM) {
+      btnSingleM.textContent = newDict.common.singleBattle;
+      btnSingleM.title = newDict.common.rankingModeTooltip;
+    }
+    if (btnDoubleM) {
+      btnDoubleM.textContent = newDict.common.doubleBattle;
+      btnDoubleM.title = newDict.common.rankingModeTooltip;
+    }
+    if (rankingGroup) {
+      rankingGroup.title = newDict.common.rankingModeTooltip;
+      rankingGroup.setAttribute('aria-label', newDict.common.rankingModeTooltip);
+    }
+    if (rankingGroupM) {
+      rankingGroupM.title = newDict.common.rankingModeTooltip;
+      rankingGroupM.setAttribute('aria-label', newDict.common.rankingModeTooltip);
+    }
     
     const settingsText = document.getElementById('open-settings-btn-text');
     if (settingsText) settingsText.textContent = newDict.common.battleSettings;
@@ -334,13 +363,22 @@ export function renderHeader(container: HTMLElement) {
   };
 
   // Observe container size changes (e.g. responsive wrap, window resize, content changes)
+  let resizeObserver: ResizeObserver | null = null;
   if (typeof ResizeObserver !== 'undefined') {
-    const ro = new ResizeObserver(() => {
+    resizeObserver = new ResizeObserver(() => {
       updateHeaderHeight();
     });
-    ro.observe(container);
+    resizeObserver.observe(container);
   }
 
   // Initial measurement
   updateHeaderHeight();
+
+  return function cleanup() {
+    handleSearchInput.cancel();
+    unsubscribeStore();
+    unsubscribeLocale();
+    document.removeEventListener('click', onDocClick);
+    resizeObserver?.disconnect();
+  };
 }

@@ -51,7 +51,7 @@
 }
 
 .speed-table-row {
-  @apply hover:bg-white/5 transition-colors relative;
+  @apply hover:bg-white/5 transition-colors relative cursor-pointer;
 }
 
 /* SECTION 1: Base Speed (Sticky Left) */
@@ -226,18 +226,76 @@
   @apply text-xs md:text-sm text-gray-500 py-2;
 }
 
-/* Multi-threat Row Colors */
-.threat-a {
-  @apply bg-blue-900/30;
-  border-left-color: #3b82f6 !important;
+/* ========================================================
+   SECTION: Manual Row Click Highlight (Soft Red, Rule A)
+   ======================================================== */
+
+.speed-table-row.row-highlight-above {
+  background-color: rgba(153, 27, 27, 0.24);
+  border-left-color: rgba(239, 68, 68, 0.72) !important;
 }
-.threat-b {
-  @apply bg-yellow-900/30;
-  border-left-color: #eab308 !important;
+
+.speed-table-row.row-highlight-above:hover {
+  background-color: rgba(153, 27, 27, 0.32);
 }
-.threat-both {
-  @apply bg-red-900/40;
+
+.speed-table-row.row-highlight-anchor {
+  background-color: rgba(185, 28, 28, 0.34);
   border-left-color: #ef4444 !important;
+  box-shadow: inset 0 -2px 0 0 rgba(248, 113, 113, 0.85);
+}
+
+.speed-table-row.row-highlight-anchor:hover {
+  background-color: rgba(185, 28, 28, 0.42);
+}
+
+.speed-table-row.row-highlight-above .col-base,
+.speed-table-row.row-highlight-above .col-dynamic {
+  background-color: rgba(45, 19, 27, 0.92);
+}
+
+.speed-table-row.row-highlight-anchor .col-base,
+.speed-table-row.row-highlight-anchor .col-dynamic {
+  background-color: rgba(56, 20, 29, 0.95);
+  box-shadow: inset 0 -2px 0 0 rgba(248, 113, 113, 0.85);
+}
+
+/* ========================================================
+   SECTION: Dynamic Slot CSS Variable Theming
+   ======================================================== */
+
+.slot-card-themed {
+  border-color: var(--slot-border, rgba(16, 185, 129, 0.35));
+}
+
+.slot-card-themed .slot-card-header,
+.slot-card-themed .slot-selected-box {
+  border-color: var(--slot-border, rgba(16, 185, 129, 0.35));
+}
+
+.slot-color-dot {
+  background-color: var(--slot-color, #10b981);
+}
+
+.slot-title-themed {
+  color: var(--slot-text, #34d399);
+}
+
+.slot-badge-themed {
+  background-color: var(--slot-bg-soft, rgba(16, 185, 129, 0.2));
+  color: var(--slot-text, #34d399);
+  border-color: var(--slot-border, rgba(16, 185, 129, 0.35));
+}
+
+.slot-range-themed,
+.slot-check-themed {
+  accent-color: var(--slot-color, #10b981);
+}
+
+.slot-nature-btn[data-active="true"] {
+  border-color: var(--slot-color, #10b981);
+  background-color: var(--slot-bg-soft, rgba(16, 185, 129, 0.2));
+  color: var(--slot-text, #34d399);
 }
 
 /* ========================================================
@@ -258,12 +316,10 @@
   background: rgba(15, 23, 42, 0.3);
 }
 
-.speed-pin-divider.pin-emerald {
-  border-left-color: #10b981 !important;
+.speed-pin-divider.pin-themed {
+  border-left-color: var(--slot-color, #10b981) !important;
 }
-.speed-pin-divider.pin-violet {
-  border-left-color: #8b5cf6 !important;
-}
+
 .speed-pin-divider.pin-merged {
   border-left-color: #f59e0b !important;
 }
@@ -287,14 +343,16 @@
   z-index: 10; /* strictly below drawer (z-50) */
 }
 
-.speed-pin-divider .divider-line.line-emerald {
-  background: linear-gradient(90deg, transparent 0%, rgba(16, 185, 129, 0.3) 15%, #10b981 50%, rgba(16, 185, 129, 0.3) 85%, transparent 100%);
-  box-shadow: 0 0 10px rgba(16, 185, 129, 0.8), 0 0 2px #34d399;
-}
-
-.speed-pin-divider .divider-line.line-violet {
-  background: linear-gradient(90deg, transparent 0%, rgba(139, 92, 246, 0.3) 15%, #8b5cf6 50%, rgba(139, 92, 246, 0.3) 85%, transparent 100%);
-  box-shadow: 0 0 10px rgba(139, 92, 246, 0.8), 0 0 2px #a78bfa;
+.speed-pin-divider .divider-line.line-themed {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--slot-border, rgba(16, 185, 129, 0.35)) 15%,
+    var(--slot-color, #10b981) 50%,
+    var(--slot-border, rgba(16, 185, 129, 0.35)) 85%,
+    transparent 100%
+  );
+  box-shadow: 0 0 10px var(--slot-glow, rgba(16, 185, 129, 0.8)), 0 0 2px var(--slot-text, #34d399);
 }
 
 .speed-pin-divider .divider-line.line-merged {
@@ -335,6 +393,11 @@
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
+.pin-avatar-themed {
+  border-color: var(--slot-color, #10b981);
+  box-shadow: 0 0 12px var(--slot-glow, rgba(16, 185, 129, 0.8)), 0 0 0 2px var(--slot-border, rgba(16, 185, 129, 0.35));
+}
+
 /* Embedded template kept hidden; displayed via #floating-pin-tooltip portal */
 .pin-badge .pin-tooltip {
   display: none !important;
@@ -346,7 +409,7 @@
   z-index: 100; /* strictly above #settings-drawer (z-50) */
   width: 290px;
   max-width: 90vw;
-  padding: 12px 14px;
+  overflow: visible; /* keeps ::after arrow unclipped; inner body handles scrolling */
   background: rgba(15, 20, 29, 0.98);
   backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 255, 255, 0.2);
@@ -360,6 +423,13 @@
   text-align: left;
 }
 
+#floating-pin-tooltip .floating-pin-tooltip-body {
+  padding: 12px 14px;
+  max-height: 70vh;
+  overflow-y: auto;
+  border-radius: 12px;
+}
+
 #floating-pin-tooltip.pin-tooltip-merged {
   width: 320px;
 }
@@ -368,6 +438,10 @@
   opacity: 1;
   visibility: visible;
   transform: translateY(0);
+}
+
+#floating-pin-tooltip.is-pinned {
+  pointer-events: auto;
 }
 
 #floating-pin-tooltip::after {
@@ -397,10 +471,19 @@
   overflow-x: hidden;
 }
 
+#settings-drawer.drawer-compact-header #close-drawer-text {
+  display: none;
+}
+
+@media (max-width: 420px) {
+  #close-drawer-text {
+    display: none;
+  }
+}
+
 #slots-container,
 .auto-fit-slots {
   display: grid !important;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important;
   gap: 1rem !important;
 }
-

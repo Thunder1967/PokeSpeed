@@ -1,113 +1,131 @@
-import { 
-  PinDividerItem, 
+import {
+  PinDividerGroup,
+  SlotPinEntry,
   formatEvs,
   formatNature,
   formatSlotBuffs
 } from '../utils/pinDividerCalc';
-import { SlotState } from '../types/pokemon';
+import { Icons } from '../assets/icons';
 import { DEFAULT_SUBSTITUTE_SPRITE } from '../config/appConfig';
 import { escapeHtml, sanitizeUrl } from '../utils/security';
 import { t, getLocale, getPokemonDisplayNames } from '../i18n';
+import { getSlotColorStyle } from '../utils/slotColors';
 
-function renderSlotDetailHTML(
-  pokemon: { nameZh: string; nameEn: string; sprite: string; baseSpeed: number },
-  slot: SlotState,
-  speed: number,
-  isEmerald: boolean
-): string {
+function renderSlotDetailHTML(entry: SlotPinEntry): string {
   const locale = getLocale();
   const dict = t(locale);
-  const { actualEv } = formatEvs(slot.evs);
-  const { natureText, colorClass: natureColorClass } = formatNature(slot.nature, locale);
-  const stageText = slot.stages !== 0 ? `${dict.pinDivider.stageLabel}: ${slot.stages > 0 ? '+' : ''}${slot.stages}` : null;
-  const buffStr = formatSlotBuffs(slot, locale);
+  const { pokemon, slotState, speed, displayIndex, color } = entry;
+  const { actualEv } = formatEvs(slotState.evs);
+  const { natureText, colorClass: natureColorClass } = formatNature(slotState.nature, locale);
+  const stageText = slotState.stages !== 0 ? `${dict.pinDivider.stageLabel}: ${slotState.stages > 0 ? '+' : ''}${slotState.stages}` : null;
+  const buffStr = formatSlotBuffs(slotState, locale);
 
-  const badgeColor = isEmerald 
-    ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/30' 
-    : 'bg-purple-500/20 text-purple-300 border-purple-500/30';
-  const roleTitle = isEmerald ? dict.pinDivider.playerA : dict.pinDivider.playerB;
+  const roleTitle = dict.pinDivider.slotLabel(displayIndex);
   const safeSprite = sanitizeUrl(pokemon.sprite, DEFAULT_SUBSTITUTE_SPRITE);
+  const colorStyle = getSlotColorStyle(color);
 
   const { primary, secondary } = getPokemonDisplayNames(pokemon, locale);
   const safePrimary = escapeHtml(primary);
   const safeSecondary = escapeHtml(secondary);
 
   return `
-    <div class="flex items-center gap-2.5 pb-2 border-b border-white/10 mb-2">
-      <img src="${safeSprite}" alt="${safePrimary}" class="w-10 h-10 object-contain p-0.5 rounded-lg bg-black/50 border border-white/10 filter drop-shadow flex-shrink-0" />
-      <div class="flex flex-col flex-1 min-w-0">
-        <div class="flex items-center justify-between gap-1.5">
-          <span class="font-bold text-sm text-white truncate">${safePrimary}</span>
-          <span class="text-xs font-mono font-bold px-2 py-0.5 rounded border ${badgeColor} whitespace-nowrap">
-            ${dict.pinDivider.speedLabel(speed)}
-          </span>
+    <div style="${colorStyle}">
+      <div class="flex items-center gap-2.5 pb-2 border-b border-white/10 mb-2">
+        <img src="${safeSprite}" alt="${safePrimary}" class="w-10 h-10 object-contain p-0.5 rounded-lg bg-black/50 border border-white/10 filter drop-shadow flex-shrink-0" />
+        <div class="flex flex-col flex-1 min-w-0">
+          <div class="flex items-center justify-between gap-1.5">
+            <span class="font-bold text-sm text-white truncate">${safePrimary}</span>
+            <span class="slot-badge-themed text-xs font-mono font-bold px-2 py-0.5 rounded border whitespace-nowrap">
+              ${escapeHtml(dict.pinDivider.speedLabel(speed))}
+            </span>
+          </div>
+          <div class="flex items-center justify-between text-[11px] text-gray-400 gap-2">
+            <span class="truncate">${safeSecondary}</span>
+            <span class="font-mono text-gray-400 whitespace-nowrap">${escapeHtml(dict.common.searchSpeedLabel)} ${pokemon.baseSpeed}</span>
+          </div>
         </div>
-        <div class="flex items-center justify-between text-[11px] text-gray-400 gap-2">
-          <span class="truncate">${safeSecondary}</span>
-          <span class="font-mono text-gray-400 whitespace-nowrap">${dict.common.searchSpeedLabel} ${pokemon.baseSpeed}</span>
+      </div>
+
+      <div class="space-y-1.5 text-xs">
+        <div class="flex justify-between items-center text-gray-300">
+          <span class="text-gray-400 font-medium">${escapeHtml(dict.pinDivider.slotPosition)}</span>
+          <span class="slot-title-themed font-semibold">${escapeHtml(roleTitle)}</span>
         </div>
-      </div>
-    </div>
-    
-    <div class="space-y-1.5 text-xs">
-      <div class="flex justify-between items-center text-gray-300">
-        <span class="text-gray-400 font-medium">${dict.pinDivider.slotPosition}</span>
-        <span class="font-semibold ${isEmerald ? 'text-emerald-400' : 'text-purple-400'}">${roleTitle}</span>
-      </div>
-      <div class="flex justify-between items-center text-gray-300">
-        <span class="text-gray-400 font-medium">${dict.pinDivider.evsLabel}</span>
-        <span class="font-mono font-bold text-gray-200">${actualEv} (${slot.evs})</span>
-      </div>
-      <div class="flex justify-between items-center text-gray-300">
-        <span class="text-gray-400 font-medium">${dict.pinDivider.natureLabel}</span>
-        <span class="font-medium ${natureColorClass}">${natureText}</span>
-      </div>
-      ${stageText ? `
-      <div class="flex justify-between items-center text-gray-300">
-        <span class="text-gray-400 font-medium">${dict.pinDivider.stageLabel}</span>
-        <span class="font-mono font-bold ${slot.stages > 0 ? 'text-emerald-400' : 'text-red-400'}">${slot.stages > 0 ? '+' : ''}${slot.stages}</span>
-      </div>` : ''}
-      <div class="flex justify-between items-center text-gray-300 pt-1 border-t border-white/5">
-        <span class="text-gray-400 font-medium">${dict.pinDivider.buffsLabel}</span>
-        <span class="text-[11px] text-amber-300 font-medium">${buffStr}</span>
+        <div class="flex justify-between items-center text-gray-300">
+          <span class="text-gray-400 font-medium">${escapeHtml(dict.pinDivider.evsLabel)}</span>
+          <span class="font-mono font-bold text-gray-200">${actualEv} (${slotState.evs})</span>
+        </div>
+        <div class="flex justify-between items-center text-gray-300">
+          <span class="text-gray-400 font-medium">${escapeHtml(dict.pinDivider.natureLabel)}</span>
+          <span class="font-medium ${natureColorClass}">${escapeHtml(natureText)}</span>
+        </div>
+        ${stageText ? `
+        <div class="flex justify-between items-center text-gray-300">
+          <span class="text-gray-400 font-medium">${escapeHtml(dict.pinDivider.stageLabel)}</span>
+          <span class="font-mono font-bold ${slotState.stages > 0 ? 'text-emerald-400' : 'text-red-400'}">${slotState.stages > 0 ? '+' : ''}${slotState.stages}</span>
+        </div>` : ''}
+        <div class="flex justify-between items-center text-gray-300 pt-1 border-t border-white/5">
+          <span class="text-gray-400 font-medium">${escapeHtml(dict.pinDivider.buffsLabel)}</span>
+          <span class="text-[11px] text-amber-300 font-medium">${escapeHtml(buffStr)}</span>
+        </div>
       </div>
     </div>
   `;
 }
 
+function renderMergedAvatarsHTML(entries: SlotPinEntry[], locale: ReturnType<typeof getLocale>): string {
+  // Show up to 3 avatars directly; for 4+, show first 2 avatars + "+M" badge so it fits .col-dynamic (80px–112px)
+  const overflow = entries.length >= 4 ? entries.length - 2 : 0;
+  const visibleEntries = overflow > 0 ? entries.slice(0, 2) : entries;
+  const overlapClass = visibleEntries.length >= 3 || overflow > 0 ? '-space-x-3' : '-space-x-2.5';
+
+  const avatarHtml = visibleEntries
+    .map((entry, idx) => {
+      const name = getPokemonDisplayNames(entry.pokemon, locale).primary;
+      const safeSprite = sanitizeUrl(entry.pokemon.sprite, DEFAULT_SUBSTITUTE_SPRITE);
+      const colorStyle = getSlotColorStyle(entry.color);
+      const zIndex = 10 + idx * 5;
+      return `
+        <img src="${safeSprite}" alt="${escapeHtml(name)}"
+             style="${colorStyle} z-index: ${zIndex};"
+             class="pin-avatar-img pin-avatar-themed w-8 h-8 sm:w-9 sm:h-9 rounded-full object-contain p-0.5 bg-black/80 border-2 filter drop-shadow" />
+      `;
+    })
+    .join('');
+
+  const overflowBadge = overflow > 0
+    ? `<span style="z-index: 30;" class="pin-overflow-badge w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-slate-900/95 border-2 border-amber-400 text-amber-200 text-[11px] font-mono font-bold flex items-center justify-center shadow-[0_0_10px_rgba(245,158,11,0.7)] flex-shrink-0">+${overflow}</span>`
+    : '';
+
+  return `<div class="flex items-center ${overlapClass} hover:space-x-0.5 transition-all">${avatarHtml}${overflowBadge}</div>`;
+}
 
 /**
  * Creates the HTML string for a Pokemon Avatar PinDivider element.
  */
-export function createPinDividerHTML(item: PinDividerItem): string {
-  const dict = t();
+export function createPinDividerHTML(group: PinDividerGroup): string {
+  const locale = getLocale();
+  const dict = t(locale);
 
-  if (item.isMerged) {
-    const locale = getLocale();
-    const nameA = getPokemonDisplayNames(item.pokemonA, locale).primary;
-    const nameB = getPokemonDisplayNames(item.pokemonB, locale).primary;
+  if (group.isMerged) {
+    const detailsHtml = group.entries
+      .map(entry => renderSlotDetailHTML(entry))
+      .join('<div class="border-t border-white/10 my-2.5"></div>');
 
     return `
-      <div class="speed-pin-divider pin-merged" data-pin="merged">
+      <div class="speed-pin-divider pin-merged" data-pin="merged" data-pin-count="${group.entries.length}">
         <div class="divider-line line-merged"></div>
         <div class="col-base divider-cell"></div>
         <div class="col-sprites-container divider-cell"></div>
         <div class="col-dynamic divider-cell">
           <div class="pin-badge badge-merged group" tabindex="0">
-            <div class="flex items-center -space-x-2.5 hover:space-x-1 transition-all">
-              <img src="${sanitizeUrl(item.pokemonA.sprite, DEFAULT_SUBSTITUTE_SPRITE)}" alt="${escapeHtml(nameA)}"
-                   class="pin-avatar-img w-9 h-9 sm:w-10 sm:h-10 rounded-full object-contain p-0.5 bg-black/80 border-2 border-emerald-400 shadow-[0_0_12px_rgba(16,185,129,0.8)] ring-2 ring-emerald-500/40 filter drop-shadow z-10" />
-              <img src="${sanitizeUrl(item.pokemonB.sprite, DEFAULT_SUBSTITUTE_SPRITE)}" alt="${escapeHtml(nameB)}"
-                   class="pin-avatar-img w-9 h-9 sm:w-10 sm:h-10 rounded-full object-contain p-0.5 bg-black/80 border-2 border-purple-400 shadow-[0_0_12px_rgba(168,85,247,0.8)] ring-2 ring-purple-500/40 filter drop-shadow z-20" />
-            </div>
+            ${renderMergedAvatarsHTML(group.entries, locale)}
             <div class="pin-tooltip pin-tooltip-merged">
-              <div class="text-xs font-bold text-amber-300 pb-1.5 mb-2 border-b border-amber-500/30 flex items-center justify-between">
-                <span>${dict.pinDivider.speedTieTitle}</span>
-                <span class="font-mono text-amber-200">${dict.pinDivider.speedLabel(item.speed)}</span>
+              <div class="text-xs font-bold text-amber-300 pb-1.5 mb-2 border-b border-amber-500/30 flex items-center justify-between gap-2">
+                <span class="flex items-center gap-1.5">${Icons.pin} ${escapeHtml(dict.pinDivider.speedTieTitle)} (${group.entries.length})</span>
+                <span class="font-mono text-amber-200 whitespace-nowrap">${escapeHtml(dict.pinDivider.speedLabel(group.speed))}</span>
               </div>
-              ${renderSlotDetailHTML(item.pokemonA, item.slotStateA, item.speed, true)}
-              <div class="border-t border-white/10 my-2.5"></div>
-              ${renderSlotDetailHTML(item.pokemonB, item.slotStateB, item.speed, false)}
+              ${detailsHtml}
             </div>
           </div>
         </div>
@@ -116,23 +134,21 @@ export function createPinDividerHTML(item: PinDividerItem): string {
     `;
   }
 
-  const isEmerald = item.color === 'emerald';
-  const colorClass = isEmerald ? 'pin-emerald' : 'pin-violet';
-  const lineClass = isEmerald ? 'line-emerald' : 'line-violet';
-  const badgeClass = isEmerald ? 'badge-emerald' : 'badge-violet';
-  const primaryName = getPokemonDisplayNames(item.pokemon, getLocale()).primary;
+  const entry = group.entries[0];
+  const primaryName = getPokemonDisplayNames(entry.pokemon, locale).primary;
+  const colorStyle = getSlotColorStyle(entry.color);
 
   return `
-    <div class="speed-pin-divider ${colorClass}" data-pin="${item.slotKey}">
-      <div class="divider-line ${lineClass}"></div>
+    <div class="speed-pin-divider pin-themed" data-pin="${escapeHtml(entry.slotId)}" style="${colorStyle}">
+      <div class="divider-line line-themed"></div>
       <div class="col-base divider-cell"></div>
       <div class="col-sprites-container divider-cell"></div>
       <div class="col-dynamic divider-cell">
-        <div class="pin-badge ${badgeClass} group" tabindex="0">
-          <img src="${sanitizeUrl(item.pokemon.sprite, DEFAULT_SUBSTITUTE_SPRITE)}" alt="${escapeHtml(primaryName)}"
-               class="pin-avatar-img w-9 h-9 sm:w-10 sm:h-10 rounded-full object-contain p-0.5 bg-black/80 ${isEmerald ? 'border-2 border-emerald-400 shadow-[0_0_12px_rgba(16,185,129,0.8)] ring-2 ring-emerald-500/40' : 'border-2 border-purple-400 shadow-[0_0_12px_rgba(168,85,247,0.8)] ring-2 ring-purple-500/40'} filter drop-shadow cursor-pointer transition-transform hover:scale-115" />
+        <div class="pin-badge badge-themed group" tabindex="0">
+          <img src="${sanitizeUrl(entry.pokemon.sprite, DEFAULT_SUBSTITUTE_SPRITE)}" alt="${escapeHtml(primaryName)}"
+               class="pin-avatar-img pin-avatar-themed w-9 h-9 sm:w-10 sm:h-10 rounded-full object-contain p-0.5 bg-black/80 border-2 filter drop-shadow cursor-pointer transition-transform hover:scale-115" />
           <div class="pin-tooltip">
-            ${renderSlotDetailHTML(item.pokemon, item.slotState, item.speed, isEmerald)}
+            ${renderSlotDetailHTML(entry)}
           </div>
         </div>
       </div>
@@ -141,31 +157,61 @@ export function createPinDividerHTML(item: PinDividerItem): string {
   `;
 }
 
-
 let activeBadge: HTMLElement | null = null;
+let pinnedBadge: HTMLElement | null = null;
 let floatingTooltip: HTMLElement | null = null;
+let floatingTooltipBody: HTMLElement | null = null;
+let tooltipManagerInitialized = false;
+
+/**
+ * Forces the floating pin tooltip closed and clears pinned/active badge state.
+ * Call before replacing or tearing down `.speed-pin-divider` elements so detached
+ * badges never leave a stale tooltip frozen on screen.
+ */
+export function hidePinTooltip() {
+  activeBadge = null;
+  pinnedBadge = null;
+  if (floatingTooltip) {
+    floatingTooltip.classList.remove('is-visible', 'is-pinned');
+  }
+}
 
 export function initPinTooltipManager() {
-  if (typeof document === 'undefined') return;
+  if (typeof document === 'undefined' || tooltipManagerInitialized) return;
+  tooltipManagerInitialized = true;
 
-  function ensureFloatingTooltip(): HTMLElement {
+  function ensureFloatingTooltip(): { root: HTMLElement; body: HTMLElement } {
     let el = document.getElementById('floating-pin-tooltip');
+    let body = el?.querySelector<HTMLElement>('.floating-pin-tooltip-body') ?? null;
     if (!el) {
       el = document.createElement('div');
       el.id = 'floating-pin-tooltip';
       el.className = 'floating-pin-tooltip';
+      body = document.createElement('div');
+      body.className = 'floating-pin-tooltip-body';
+      el.appendChild(body);
       document.body.appendChild(el);
+    } else if (!body) {
+      body = document.createElement('div');
+      body.className = 'floating-pin-tooltip-body';
+      el.innerHTML = '';
+      el.appendChild(body);
     }
-    return el;
+    return { root: el, body };
   }
 
-  function showTooltipForBadge(badge: HTMLElement) {
+  function showTooltipForBadge(badge: HTMLElement, isPinned = false) {
     const template = badge.querySelector('.pin-tooltip');
     if (!template) return;
 
-    floatingTooltip = ensureFloatingTooltip();
+    const ensured = ensureFloatingTooltip();
+    floatingTooltip = ensured.root;
+    floatingTooltipBody = ensured.body;
     activeBadge = badge;
-    floatingTooltip.innerHTML = template.innerHTML;
+    if (isPinned) {
+      pinnedBadge = badge;
+    }
+    floatingTooltipBody.innerHTML = template.innerHTML;
 
     if (badge.classList.contains('badge-merged')) {
       floatingTooltip.classList.add('pin-tooltip-merged');
@@ -173,77 +219,140 @@ export function initPinTooltipManager() {
       floatingTooltip.classList.remove('pin-tooltip-merged');
     }
 
+    if (pinnedBadge === badge) {
+      floatingTooltip.classList.add('is-pinned');
+    } else {
+      floatingTooltip.classList.remove('is-pinned');
+    }
+
     floatingTooltip.classList.add('is-visible');
     updatePosition();
   }
 
-  function hideTooltip() {
+  function hideTooltip(force = false) {
+    if (!force && pinnedBadge && activeBadge === pinnedBadge) {
+      return;
+    }
     activeBadge = null;
+    if (force) {
+      pinnedBadge = null;
+    }
     if (floatingTooltip) {
-      floatingTooltip.classList.remove('is-visible');
+      floatingTooltip.classList.remove('is-visible', 'is-pinned');
+    }
+  }
+
+  function clearStalePinnedBadge() {
+    if (pinnedBadge && !document.body.contains(pinnedBadge)) {
+      hideTooltip(true);
     }
   }
 
   function updatePosition() {
-    if (!activeBadge || !floatingTooltip) return;
-    const rect = activeBadge.getBoundingClientRect();
-    if (rect.width === 0 && rect.height === 0) {
-      hideTooltip();
+    if (!activeBadge || !floatingTooltip || !floatingTooltipBody) return;
+    if (!document.body.contains(activeBadge)) {
+      hideTooltip(true);
       return;
     }
+    const rect = activeBadge.getBoundingClientRect();
+    if (rect.width === 0 && rect.height === 0) {
+      hideTooltip(true);
+      return;
+    }
+
+    const viewportH = window.innerHeight || 800;
+    const viewportW = window.innerWidth || 1280;
+    const spaceAbove = Math.max(80, rect.top - 22);
+    const spaceBelow = Math.max(80, viewportH - rect.bottom - 22);
+    const preferBottom = spaceAbove < 220 && spaceBelow > spaceAbove;
+    const availableSpace = preferBottom ? spaceBelow : spaceAbove;
+    const maxBodyHeight = Math.max(80, Math.min(Math.floor(viewportH * 0.7), Math.floor(availableSpace)));
+    floatingTooltipBody.style.maxHeight = `${maxBodyHeight}px`;
 
     const tipRect = floatingTooltip.getBoundingClientRect();
     const badgeCenter = rect.left + rect.width / 2;
     let left = badgeCenter - tipRect.width / 2;
-    left = Math.max(12, Math.min(left, window.innerWidth - tipRect.width - 12));
+    left = Math.max(12, Math.min(left, viewportW - tipRect.width - 12));
 
     const arrowOffset = Math.max(16, Math.min(badgeCenter - left, tipRect.width - 16));
     floatingTooltip.style.setProperty('--arrow-left', `${arrowOffset}px`);
 
-    let top = rect.top - tipRect.height - 12;
-    if (top < 10) {
+    let top: number;
+    if (preferBottom) {
       top = rect.bottom + 12;
       floatingTooltip.classList.add('tooltip-bottom');
     } else {
-      floatingTooltip.classList.remove('tooltip-bottom');
+      top = rect.top - tipRect.height - 12;
+      if (top < 10 && spaceBelow > spaceAbove) {
+        top = rect.bottom + 12;
+        floatingTooltip.classList.add('tooltip-bottom');
+      } else {
+        floatingTooltip.classList.remove('tooltip-bottom');
+      }
     }
+
+    // Clamp vertically within viewport so tall tooltips never overflow off-screen
+    top = Math.max(10, Math.min(top, Math.max(10, viewportH - tipRect.height - 10)));
 
     floatingTooltip.style.left = `${left}px`;
     floatingTooltip.style.top = `${top}px`;
   }
 
   document.addEventListener('mouseover', (e) => {
+    clearStalePinnedBadge();
     const target = e.target as HTMLElement | null;
     const badge = target?.closest('.pin-badge') as HTMLElement | null;
-    if (badge) {
-      showTooltipForBadge(badge);
+    if (badge && !pinnedBadge) {
+      showTooltipForBadge(badge, false);
     }
   });
 
   document.addEventListener('mouseout', (e) => {
     const target = e.target as HTMLElement | null;
     const badge = target?.closest('.pin-badge') as HTMLElement | null;
-    if (badge && activeBadge === badge) {
+    if (badge && activeBadge === badge && pinnedBadge !== badge) {
       const related = (e as MouseEvent).relatedTarget as HTMLElement | null;
       if (!badge.contains(related)) {
-        hideTooltip();
+        hideTooltip(false);
       }
     }
   });
 
-  document.addEventListener('focusin', (e) => {
+  document.addEventListener('click', (e) => {
+    clearStalePinnedBadge();
     const target = e.target as HTMLElement | null;
+    if (floatingTooltip && target && floatingTooltip.contains(target)) {
+      return;
+    }
     const badge = target?.closest('.pin-badge') as HTMLElement | null;
     if (badge) {
-      showTooltipForBadge(badge);
+      e.stopPropagation();
+      if (pinnedBadge === badge) {
+        hideTooltip(true);
+      } else {
+        showTooltipForBadge(badge, true);
+      }
+      return;
+    }
+    if (pinnedBadge) {
+      hideTooltip(true);
+    }
+  });
+
+  document.addEventListener('focusin', (e) => {
+    clearStalePinnedBadge();
+    const target = e.target as HTMLElement | null;
+    const badge = target?.closest('.pin-badge') as HTMLElement | null;
+    if (badge && !pinnedBadge) {
+      showTooltipForBadge(badge, false);
     }
   });
 
   document.addEventListener('focusout', (e) => {
     const target = e.target as HTMLElement | null;
     const badge = target?.closest('.pin-badge') as HTMLElement | null;
-    if (badge && activeBadge === badge) {
-      hideTooltip();
+    if (badge && activeBadge === badge && pinnedBadge !== badge) {
+      hideTooltip(false);
     }
   });
 
@@ -259,7 +368,6 @@ export function initPinTooltipManager() {
   };
 
   window.addEventListener('scroll', scheduleUpdatePosition, { passive: true });
-
   window.addEventListener('resize', scheduleUpdatePosition, { passive: true });
 }
 
@@ -267,4 +375,3 @@ export function initPinTooltipManager() {
 if (typeof window !== 'undefined') {
   initPinTooltipManager();
 }
-

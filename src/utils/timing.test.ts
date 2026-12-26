@@ -39,4 +39,19 @@ describe('debounce utility', () => {
 
     vi.useRealTimers();
   });
+
+  it('cancels pending invocation when cancel() is called', () => {
+    vi.useFakeTimers();
+    const fn = vi.fn();
+    const debounced = debounce(fn, 150);
+
+    debounced('hello');
+    vi.advanceTimersByTime(100);
+    debounced.cancel();
+    vi.advanceTimersByTime(200);
+
+    expect(fn).not.toHaveBeenCalled();
+
+    vi.useRealTimers();
+  });
 });

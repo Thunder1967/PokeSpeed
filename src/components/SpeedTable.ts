@@ -1,8 +1,8 @@
-import { SpeedTableData, PokemonSpeedData } from '../types/pokemon';
+import { SpeedTableData, PokemonSpeedData, RankingMode } from '../types/pokemon';
 import { calcBaseSpeedLv50, calcFinalSpeed } from '../utils/speedCalc';
 import { battleStore } from '../store/battleState';
-import { calcPinDividers, RowSpeedInfo, PinDividerItem } from '../utils/pinDividerCalc';
-import { createPinDividerHTML } from './PinDivider';
+import { calcPinDividers, RowSpeedInfo, PinDividerGroup } from '../utils/pinDividerCalc';
+import { createPinDividerHTML, hidePinTooltip } from './PinDivider';
 import { AppConfig, DEFAULT_SUBSTITUTE_SPRITE, getAdaptiveSpriteLimit } from '../config/appConfig';
 import { escapeHtml, sanitizeUrl } from '../utils/security';
 import { t, getLocale, getPokemonDisplayNames, SupportedLocale, TranslationSchema } from '../i18n';
@@ -16,6 +16,8 @@ const MINUS_1_STAGE_MULTIPLIER = 2 / 3;
 const SCROLL_RESET_DELAY_MS = 400;
 const RESIZE_DEBOUNCE_MS = 200;
 const SPRITE_GLOW_DURATION_MS = 2500;
+/** Max pointer movement (px) between pointerdown and click to count as an intentional row tap */
+const CLICK_DRAG_THRESHOLD_PX = 6;
 
 /** Persists horizontal scroll position across table re-renders (e.g. mode/season switch). */
 let lastBenchmarkScrollLeft = 0;
@@ -43,7 +45,6 @@ function renderSpriteImg(
          loading="${AppConfig.table.sprites.loadingStrategy}" decoding="async" />
   `.trim();
 }
-
 
 interface RowBenchmarkValues {
   max: number;
@@ -86,7 +87,7 @@ function renderBenchmarkCells(bench: RowBenchmarkValues): string {
   `;
 }
 
-function insertPinDividerElement(container: HTMLElement, dividerEl: HTMLElement, position: PinDividerItem['position']) {
+function insertPinDividerElement(container: HTMLElement, dividerEl: HTMLElement, position: PinDividerGroup['position']) {
   if (position.type === 'top') {
     const firstRow = container.querySelector('.speed-table-row');
     if (firstRow) {
@@ -111,10 +112,20 @@ function insertPinDividerElement(container: HTMLElement, dividerEl: HTMLElement,
   }
 }
 
+function buildPinDividerKey(groups: PinDividerGroup[], locale: SupportedLocale): string {
+  return `${locale};` + groups.map(group => {
+    const entriesKey = group.entries.map(e => {
+      const s = e.slotState;
+      return `${e.slotId}:${e.displayIndex}:${e.color.id}:${e.pokemon.formId}:${s.evs}:${s.nature}:${s.stages}:${s.isTailwind ? 1 : 0}:${s.isScarf ? 1 : 0}:${s.isAbilityBoost ? s.abilityMultiplier : 0}:${s.isParalyzed ? 1 : 0}`;
+    }).join(',');
+    return `${group.speed}|${group.position.type}|${group.position.afterBase ?? ''}|${group.isMerged}|${entriesKey}`;
+  }).join(';');
+}
+
 export function renderSpeedTable(
   container: HTMLElement,
   data: SpeedTableData,
-  mode: 'single' | 'double'
+  mode: RankingMode
 ) {
   /** Tracks the serialized key of the last rendered pin dividers for diffing within this table instance. */
   let lastPinDividerKey = '';
@@ -150,10 +161,9 @@ export function renderSpeedTable(
       </div>
   `;
 
-
   for (const base of baseSpeeds) {
-    let pokemons = data[base];
-    
+    const pokemons = data[base];
+
     // Sort by usage rank (unranked = 0 pushed to end using rawRank || Infinity)
     pokemons.sort((a, b) => {
       const rawRankA = mode === 'single' ? a.usageRankSingle : a.usageRankDouble;
@@ -254,11 +264,13 @@ export function renderSpeedTable(
     el.addEventListener('scroll', handleBenchmarkScroll, { passive: true });
   });
 
+  type RowHighlightState = '' | 'row-highlight-above' | 'row-highlight-anchor';
+
   interface CachedRow {
     row: HTMLElement;
     base: number;
     dynamicEl: HTMLElement;
-    currentThreat: string;
+    currentHighlight: RowHighlightState;
     currentSpeed: number;
   }
 
@@ -272,24 +284,17 @@ export function renderSpeedTable(
         row,
         base,
         dynamicEl,
-        currentThreat: '',
+        currentHighlight: '',
         currentSpeed: -1,
       });
     }
   });
 
-  // Add store listener to update dynamic column & pin divider
+  // Add store listener to update dynamic column, manual row highlight & pin dividers
   const updateDynamicColumn = () => {
     const state = battleStore.get();
-    const enemy = state.slots.enemy;
-    const playerA = state.slots.playerA;
-    const playerB = state.slots.playerB;
-
-    const hasPlayerA = playerA.baseSpeed !== undefined;
-    const hasPlayerB = state.isDoubleBattle && playerB.baseSpeed !== undefined;
-
-    const speedA = hasPlayerA ? calcFinalSpeed(playerA.baseSpeed!, playerA) : 0;
-    const speedB = hasPlayerB ? calcFinalSpeed(playerB.baseSpeed!, playerB) : 0;
+    const enemy = state.enemy;
+    const highlightedBase = state.highlightedBaseSpeed;
     const rowSpeedInfos: RowSpeedInfo[] = [];
 
     for (let i = 0; i < cachedRows.length; i++) {
@@ -302,76 +307,60 @@ export function renderSpeedTable(
       }
       rowSpeedInfos.push({ baseSpeed: item.base, dynamicSpeed: enemySpeed });
 
-      // Apply threat classes with diff check to avoid unnecessary DOM classList mutations
-      const threatA = hasPlayerA && enemySpeed > speedA;
-      const threatB = hasPlayerB && enemySpeed > speedB;
-      const targetThreat = (threatA && threatB) ? 'threat-both' : threatA ? 'threat-a' : threatB ? 'threat-b' : '';
+      // Rule A: highlight clicked anchor row + all rows above it (baseSpeed >= highlightedBase)
+      let targetHighlight: RowHighlightState = '';
+      if (highlightedBase !== null) {
+        if (item.base === highlightedBase) {
+          targetHighlight = 'row-highlight-anchor';
+        } else if (item.base > highlightedBase) {
+          targetHighlight = 'row-highlight-above';
+        }
+      }
 
-      if (item.currentThreat !== targetThreat) {
-        if (item.currentThreat) {
-          item.row.classList.remove(item.currentThreat);
+      if (item.currentHighlight !== targetHighlight) {
+        if (item.currentHighlight) {
+          item.row.classList.remove(item.currentHighlight);
         }
-        if (targetThreat) {
-          item.row.classList.add(targetThreat);
+        if (targetHighlight) {
+          item.row.classList.add(targetHighlight);
         }
-        item.currentThreat = targetThreat;
+        item.currentHighlight = targetHighlight;
       }
     }
 
-    // Update Speed Watershed Pin Dividers (with diff check to skip redundant DOM work)
+    // Update Speed Watershed Pin Dividers (decoupled from Singles/Doubles ranking mode)
     if (tableContainer) {
-      const pinItems = calcPinDividers(
+      const locale = getLocale();
+      const sortedPins = calcPinDividers(
         rowSpeedInfos,
-        state.isDoubleBattle,
-        playerA,
-        speedA,
-        playerB,
-        speedB
+        state.comparisonSlots,
+        locale
       );
 
-      // Sort descending by speed so faster divider appears above slower
-      const sortedPins = [...pinItems].sort((a, b) => b.speed - a.speed);
+      const pinKey = buildPinDividerKey(sortedPins, locale);
 
-      // Build a serialized key to diff against last render (include locale)
-      const pinKey = `${getLocale()};` + sortedPins.map(p =>
-        `${p.speed}|${p.position.type}|${p.position.afterBase ?? ''}|${p.isMerged}`
-      ).join(';');
-
-      // Only rebuild pin divider DOM when the layout actually changed
+      // Only rebuild pin divider DOM when the layout or slot details actually changed
       if (pinKey !== lastPinDividerKey) {
         lastPinDividerKey = pinKey;
+
+        // Clear any pinned/active floating tooltip before detaching old pin badges
+        hidePinTooltip();
 
         // Remove previous pin dividers
         tableContainer.querySelectorAll('.speed-pin-divider').forEach(el => el.remove());
 
-        sortedPins.forEach(item => {
-          const dividerHtml = createPinDividerHTML(item);
+        sortedPins.forEach(group => {
+          const dividerHtml = createPinDividerHTML(group);
           const tempDiv = document.createElement('div');
           tempDiv.innerHTML = dividerHtml.trim();
           const dividerEl = tempDiv.firstElementChild as HTMLElement;
           if (!dividerEl) return;
 
-          insertPinDividerElement(tableContainer, dividerEl, item.position);
-
-          // Add touch/click listener on badge to toggle tooltip on mobile
-          const badge = dividerEl.querySelector('.pin-badge');
-          badge?.addEventListener('click', (e) => {
-            e.stopPropagation();
-            const wasActive = badge.classList.contains('active-tooltip');
-            tableContainer.querySelectorAll('.pin-badge.active-tooltip').forEach(b => b.classList.remove('active-tooltip'));
-            if (!wasActive) {
-              badge.classList.add('active-tooltip');
-            }
-          });
+          insertPinDividerElement(tableContainer, dividerEl, group.position);
         });
       }
     }
   };
-
-  const onDocClick = () => {
-    container.querySelectorAll('.pin-badge.active-tooltip').forEach(b => b.classList.remove('active-tooltip'));
-  };
-  document.addEventListener('click', onDocClick);
 
   // Lazy population helper for deferred hidden sprites
   const populateHiddenSprites = (base: number | string) => {
@@ -382,9 +371,18 @@ export function renderSpeedTable(
     }
   };
 
-  // Click listener for .more-btn expansion
+  // Track pointerdown coordinates to avoid triggering row highlight during horizontal drag/scroll
+  let pointerDownPos: { x: number; y: number } | null = null;
+  const onPointerDown = (e: PointerEvent) => {
+    pointerDownPos = { x: e.clientX, y: e.clientY };
+  };
+  container.addEventListener('pointerdown', onPointerDown, { passive: true });
+
+  // Click listener for .more-btn expansion and manual row highlighting
   const onTableClick = (e: MouseEvent) => {
-    const btn = (e.target as HTMLElement).closest('.more-btn') as HTMLElement;
+    const target = e.target as HTMLElement;
+
+    const btn = target.closest('.more-btn') as HTMLElement | null;
     if (btn) {
       e.stopPropagation();
       const base = btn.dataset.base;
@@ -406,31 +404,39 @@ export function renderSpeedTable(
           btn.textContent = t().common.morePokemon(Number(count));
         }
       }
+      return;
+    }
+
+    const row = target.closest<HTMLElement>('.speed-table-row');
+    if (row && row.dataset.base) {
+      if (pointerDownPos) {
+        const dist = Math.hypot(e.clientX - pointerDownPos.x, e.clientY - pointerDownPos.y);
+        pointerDownPos = null;
+        if (dist > CLICK_DRAG_THRESHOLD_PX) return;
+      }
+      if (typeof window !== 'undefined' && window.getSelection?.()?.toString()) {
+        return;
+      }
+      const base = parseInt(row.dataset.base, 10);
+      if (!Number.isNaN(base)) {
+        battleStore.toggleRowHighlight(base);
+        updateDynamicColumn();
+      }
     }
   };
   container.addEventListener('click', onTableClick);
 
   // Resize listener to re-evaluate sprite limits if window crosses adaptive breakpoints
-  let currentLimit = limit;
-  let resizeTimer: any = null;
-  const onResize = () => {
-    clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(() => {
-      const newLimit = getAdaptiveSpriteLimit();
-      if (newLimit !== currentLimit) {
-        currentLimit = newLimit;
-        renderSpeedTable(container, data, mode);
-      }
-    }, RESIZE_DEBOUNCE_MS);
-  };
-  window.addEventListener('resize', onResize);
+  const currentLimit = limit;
+  let resizeTimer: ReturnType<typeof setTimeout> | undefined;
+  let nestedCleanup: (() => void) | null = null;
 
   const unsubscribe = battleStore.subscribe(updateDynamicColumn);
-  updateDynamicColumn(); // Initial calculation
 
-  return function cleanup() {
+  const cleanupSelf = () => {
     unsubscribe();
-    document.removeEventListener('click', onDocClick);
+    hidePinTooltip();
+    container.removeEventListener('pointerdown', onPointerDown);
     container.removeEventListener('click', onTableClick);
     window.removeEventListener('resize', onResize);
     clearTimeout(scrollTimeout);
@@ -438,6 +444,29 @@ export function renderSpeedTable(
     benchmarkContainers.forEach(el => {
       el.removeEventListener('scroll', handleBenchmarkScroll);
     });
+  };
+
+  const onResize = () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      const newLimit = getAdaptiveSpriteLimit();
+      if (newLimit !== currentLimit) {
+        cleanupSelf();
+        nestedCleanup = renderSpeedTable(container, data, mode);
+      }
+    }, RESIZE_DEBOUNCE_MS);
+  };
+  window.addEventListener('resize', onResize);
+
+  updateDynamicColumn(); // Initial calculation
+
+  return function cleanup() {
+    if (nestedCleanup) {
+      nestedCleanup();
+      nestedCleanup = null;
+    } else {
+      cleanupSelf();
+    }
   };
 }
 
@@ -458,7 +487,10 @@ export function focusAndHighlightPokemon(formId: string, baseSpeed: number | str
     hiddenContainer.innerHTML = list.map(p => renderSpriteImg(p)).join('');
   }
 
-  const targetImg = row.querySelector(`img[data-form-id="${formId}"]`) as HTMLElement;
+  const safeFormId = (typeof CSS !== 'undefined' && typeof CSS.escape === 'function')
+    ? CSS.escape(formId)
+    : formId.replace(/"/g, '\\"');
+  const targetImg = row.querySelector(`img[data-form-id="${safeFormId}"]`) as HTMLElement;
 
   if (hiddenContainer && hiddenContainer.contains(targetImg) && hiddenContainer.classList.contains('is-hidden')) {
     hiddenContainer.classList.remove('is-hidden');
@@ -506,4 +538,3 @@ export function focusAndHighlightPokemon(formId: string, baseSpeed: number | str
     }, SPRITE_GLOW_DURATION_MS);
   }
 }
-

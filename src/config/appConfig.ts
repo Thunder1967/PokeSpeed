@@ -36,6 +36,10 @@ export interface BattleDefaultsConfig {
   defaultLevel: number;
   /** 官方標準頂個體值 (31 IV，無隨機或自訂時的速線基準常數) */
   defaultIv: number;
+  /** 初始預設比較槽位數 */
+  defaultComparisonSlotCount: number;
+  /** 最少需保留的比較槽位數 */
+  minComparisonSlots: number;
 }
 
 export interface SeasonDefinition {
@@ -130,6 +134,8 @@ export const AppConfig: AppConfigType = {
     defaultNature: 1.1,
     defaultLevel: 50,
     defaultIv: 31,
+    defaultComparisonSlotCount: 1,
+    minComparisonSlots: 1,
   },
   smogon: {
     defaultCutoff: 1500,

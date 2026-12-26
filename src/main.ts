@@ -8,6 +8,7 @@ import { battleStore } from './store/battleState';
 import { getFormatData } from './data/formats';
 import { initImageFallback } from './utils/imageFallback';
 import { subscribeLocale } from './i18n';
+import { RankingMode } from './types/pokemon';
 
 initImageFallback();
 
@@ -26,18 +27,22 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
 let cleanupTable: (() => void) | undefined;
 let cleanupAbout: (() => void) | null = null;
 let currentFormat = battleStore.get().activeFormat;
-let currentMode = battleStore.get().isDoubleBattle; // false = single, true = double
+let currentMode: RankingMode = battleStore.get().rankingMode;
 
 const tableMount = document.getElementById('speed-table-mount')!;
 const aboutMount = document.getElementById('about-mount')!;
 
-function updateTable(formatId: string, isDouble: boolean) {
+function updateTable(formatId: string, rankingMode: RankingMode) {
   if (cleanupTable) cleanupTable();
   const formatData = getFormatData(formatId);
+  const highlighted = battleStore.get().highlightedBaseSpeed;
+  if (highlighted !== null && !(highlighted in formatData)) {
+    battleStore.clearRowHighlight();
+  }
   cleanupTable = renderSpeedTable(
     tableMount,
     formatData,
-    isDouble ? 'double' : 'single'
+    rankingMode
   );
   updateDrawerBounds();
 }
@@ -75,10 +80,10 @@ renderDrawer(document.getElementById('drawer-mount')!);
 window.addEventListener('hashchange', handleRoute);
 handleRoute();
 
-// Listen for mode or season changes
+// Listen for ranking mode or season changes
 battleStore.subscribe(state => {
-  if (state.isDoubleBattle !== currentMode || state.activeFormat !== currentFormat) {
-    currentMode = state.isDoubleBattle;
+  if (state.rankingMode !== currentMode || state.activeFormat !== currentFormat) {
+    currentMode = state.rankingMode;
     currentFormat = state.activeFormat;
     updateTable(currentFormat, currentMode);
   }
@@ -87,5 +92,5 @@ battleStore.subscribe(state => {
 // Listen for locale changes to re-render table with new language
 subscribeLocale(() => {
   const state = battleStore.get();
-  updateTable(state.activeFormat, state.isDoubleBattle);
+  updateTable(state.activeFormat, state.rankingMode);
 });
